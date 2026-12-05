@@ -1214,7 +1214,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842310",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-013",
@@ -1294,7 +1296,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842317",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-020",
@@ -1319,7 +1323,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: 메모리를 +3한다. 이 턴 종료시 메모리를 -3한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842318",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-021",
@@ -1371,7 +1377,9 @@
   "dp": 10000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842257",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-024",
@@ -1396,7 +1404,10 @@
   "dp": 11000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "진화시: 이 턴 동안 이 디지몬은 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)를 얻는다.",
+   "내 턴: 이 디지몬의 DP가 12000 이상인 동안, 이 디지몬은 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)를 얻는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842258",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-025",
@@ -1529,7 +1540,9 @@
   "dp": 1000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "효과: 《블로커》(상대 디지몬이 어택했을 때, 이 디지몬이 액티브 상태라면 레스트시켜 어택 대상을 이 디지몬으로 한다)"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842264",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-031",
@@ -1608,7 +1621,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842271",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-038",
@@ -1633,7 +1648,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: [턴에 2회] 자신의 패를 3장 파기해 이 디지몬을 액티브로 한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842272",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-039",
@@ -1658,7 +1675,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: 메모리를 +3한다. 이 턴 종료시 메모리를 -3한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842273",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-040",
@@ -1683,7 +1702,10 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "등장시: 《2드로우》(자신의 덱에서 카드를 2장 뽑는다).",
+   "진화원 효과: [어택시] 진화원을 가지지 않은 상대 디지몬이 있을 때 메모리를 +1한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842274",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-041",
@@ -1762,7 +1784,9 @@
   "dp": 1000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: 자신의 패가 4장 이하일 때 《1드로우》(자신의 덱에서 카드를 1장 뽑는다)."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842279",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-046",
@@ -1869,7 +1893,9 @@
   "dp": 3000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "등장시: 이 턴 동안 상대 디지몬 1체의 DP를 -3000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841917",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-055",
@@ -1976,7 +2002,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "등장시: 이 턴 동안 상대 디지몬 2체의 DP를 -3000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841923",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-061",
@@ -2303,7 +2331,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "진화원 효과: [내 턴] 이 디지몬이 배틀에서 상대 디지몬만 소멸시켰을 때 메모리를 +1한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841909",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-077",
@@ -2328,7 +2358,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: 자신의 덱 위에서 3장을 오픈한다. 그 중 녹색 Lv.6 디지몬 카드 1장으로 이 디지몬에서 코스트를 지불하지 않고 진화할 수 있다. 남은 카드는 원하는 순서로 덱 아래에 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841910",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-078",
@@ -2353,7 +2385,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 【어택시】≪블로커≫를 가지지 않은 상대 디지몬 1마리를 레스트시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841911",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-079",
@@ -2576,7 +2610,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "메인: 녹색 Lv.5 이상의 자신의 디지몬이 있을 때, 이 테이머를 레스트시켜 자신의 덱 위에서 1장을 오픈한다. 그 카드가 디지몬 카드라면 패에 넣는다. 남은 카드는 덱 아래에 되돌린다.",
+   "시큐리티: 이 카드를 코스트를 지불하지 않고 등장시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842861",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-088",
@@ -2658,7 +2695,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "메인: 《2드로우》(자신의 덱에서 카드를 2장 뽑는다). 그 후, 이 턴 동안 자신의 디지몬 1체의 DP를 +2000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842933",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-092",
@@ -2683,7 +2722,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안 자신의 디지몬 1체의 DP를 +2000하고, 그 디지몬은 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)를 얻는다.",
+   "시큐리티: 이 카드를 패에 넣는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842934",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-093",
@@ -2708,7 +2750,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안 자신의 디지몬 1체의 DP를 +3000한다.",
+   "시큐리티: 《1드로우》(자신의 덱에서 카드를 1장 뽑는다). 그 후 이 카드를 패에 넣는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842937",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-096",
@@ -2817,7 +2862,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안, 다음에 녹색의 자신의 디지몬이 Lv.5에서 Lv.6으로 진화할 때 지불하는 진화 코스트를 -4한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842950",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-109",
@@ -2870,7 +2917,10 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-01 뉴 에볼루션",
-  "effect": [],
+  "effect": [
+   "어택시: [턴에 1회] 자신의 테이머가 있을 때, 이 디지몬을 액티브로 한다.",
+   "진화원 효과: 【서로의 턴】청색 자신의 테이머가 있는 동안, 이 디지몬의 DP를 +1000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841837",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-115",
@@ -3006,7 +3056,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "진화원 효과: [내 턴] 이 디지몬과 같은 명칭의 다른 자신의 디지몬이 있는 동안, 이 디지몬의 DP를 +2000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842976",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-006",
@@ -3251,7 +3303,9 @@
   "dp": 11000,
   "rarity": "R",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "어택시: 플레이어에게 어택했을 때 메모리를 +1한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842452",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-019",
@@ -4075,7 +4129,10 @@
   "dp": 7000,
   "rarity": "C",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "효과: 《재기동》(상대의 액티브 페이즈에 이 디지몬을 액티브로 한다)",
+   "진화원 효과: [내 턴] 이 디지몬이 《재기동》을 가진 동안, 이 디지몬은 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)를 얻는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842358",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-063",
@@ -4182,7 +4239,9 @@
   "dp": 1000,
   "rarity": "C",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "소멸시: 자신의 덱 위에서 3장 파기한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842362",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-068",
@@ -4400,7 +4459,10 @@
   "dp": 10000,
   "rarity": "SR",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "효과: 《길동무》(배틀에서 이 디지몬만 소멸했을 때, 배틀한 상대 디지몬을 소멸시킨다)",
+   "등장시: 자신의 트래시에서 자색 Lv.4 이하의 디지몬 카드 2장까지를 코스트를 지불하지 않고 등장시킬 수 있다. 이 효과로 등장한 디지몬의 [등장시] 효과는 발휘하지 않는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842300",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-080",
@@ -4480,7 +4542,10 @@
   "dp": null,
   "rarity": "R",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "내 턴: 청색의 자신의 디지몬이 어택했을 때, 이 테이머를 레스트시켜 이 턴 동안 그 디지몬의 DP를 +1000한다.",
+   "등장시: 자신의 덱 위에서 3장을 오픈한다. 그 중 명칭에 「브이」를 포함하는 디지몬 카드 1장을 패에 넣는다. 남은 카드는 원하는 순서로 덱 아래에 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842852",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-086",
@@ -4589,7 +4654,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안, 자신의 디지몬 2마리까지는 ≪시큐리티 어택+1≫(이 디지몬이 체크하는 시큐리티 매수+1)을 얻는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842912",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-092",
@@ -4725,7 +4792,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "메인: 레스트 상태의 상대 디지몬 1체를 덱 아래에 되돌린다. 그 디지몬이 가진 진화원은 파기한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842922",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-102",
@@ -4750,7 +4819,9 @@
   "dp": null,
   "rarity": "U",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 1체를 《퇴화 1》(상대 디지몬에 겹쳐진 카드를 위에서 1장 파기한다. 진화원이 없어지거나 Lv.3 디지몬이 되면 그 이상 파기할 수 없다)한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842925",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-105",
@@ -4775,7 +4846,9 @@
   "dp": null,
   "rarity": "R",
   "pack": "BD-02 얼티밋 파워",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 1체를 《퇴화 4》(상대 디지몬에 겹쳐진 카드를 위에서 4장까지 파기한다. 진화원이 없어지거나 Lv.3 디지몬이 되면 그 이상 파기할 수 없다)한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842926",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-106",
@@ -5049,7 +5122,9 @@
   "dp": 1000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 덱 위에서 5장을 오픈한다. 그중 「라그나로드몬」과 특징에 「Legend-Arms」를 가진 디지몬 카드를 1장씩 패에 더한다. 남은 카드는 원하는 순서로 덱 아래로 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842772",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-008",
@@ -5186,7 +5261,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842784",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-020",
@@ -5238,7 +5315,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "시큐리티: 배틀 종료시, 이 카드를 코스트를 지불하지 않고 등장시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842788",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-024",
@@ -5318,7 +5397,9 @@
   "dp": 8000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842792",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-028",
@@ -5372,7 +5453,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842796",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-032",
@@ -6031,7 +6114,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "시큐리티: 배틀 종료시, 이 카드를 코스트를 지불하지 않고 등장시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842829",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-065",
@@ -6056,7 +6141,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "진화원 효과: [상대 턴] 이 디지몬의 DP를 +1000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842830",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-066",
@@ -6274,7 +6361,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 【소멸시】메모리를 +1한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842414",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-081",
@@ -6435,7 +6524,9 @@
   "dp": 12000,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842427",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-089",
@@ -6544,7 +6635,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "내 턴 시작시: 《블로커》를 가진 자신의 디지몬이 있을 때 메모리를 +1한다.",
+   "시큐리티: 이 카드를 코스트를 지불하지 않고 등장시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/841982",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-095",
@@ -6597,7 +6691,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안 자신의 디지몬 1체는 「이 디지몬이 체크한 옵션 카드의 [시큐리티] 효과는 발휘하지 않는다」 효과를 얻는다.",
+   "시큐리티: 이 카드를 패에 넣는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842898",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-097",
@@ -6706,7 +6803,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-03 유니온 임팩트",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안 《블로커》나 《재기동》을 가진 자신의 디지몬 전부는 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)를 얻는다.",
+   "시큐리티: 이 카드를 패에 넣는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842907",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-106",
@@ -6843,7 +6943,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 【어택시】Lv.4 이하의 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842960",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-002",
@@ -6923,7 +7025,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화원 효과: [내 턴] 이 디지몬이 특징에 「D-브리가드」를 가지는 동안, 이 디지몬의 DP를 +1000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842963",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-005",
@@ -6976,7 +7080,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842683",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-007",
@@ -7055,7 +7161,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화원 효과: ≪시큐리티 어택+1≫(이 디지몬이 체크하는 시큐리티 매수+1)"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842691",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-015",
@@ -7080,7 +7188,10 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)",
+   "내 턴: 이 디지몬의 진화원에 특징에 「하이브리드체」를 가진 디지몬 카드나 적색 테이머 카드가 있는 동안, 이 디지몬의 DP를 +4000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842692",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-016",
@@ -7161,7 +7272,9 @@
   "dp": 12000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화시: 《디지버스트 2》(이 디지몬의 진화원을 2장 골라 파기해 다음 효과를 발휘한다) ・DP 8000 이하의 상대 디지몬 1체를 소멸시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842695",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-019",
@@ -7186,7 +7299,9 @@
   "dp": 11000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "자신의 턴: 적색이나 황색의 자신의 테이머가 레스트했을 때, 이 턴 동안 이 디지몬은 ≪시큐리티 어택+1≫(이 디지몬이 체크하는 시큐리티 매수+1)을 얻는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842696",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-020",
@@ -7211,7 +7326,9 @@
   "dp": 2000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 【자신의 턴】이 디지몬이 발휘한 ≪디지버스트≫로 이 카드가 파기되었을 때, 이 카드를 패로 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842697",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-021",
@@ -7344,7 +7461,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "메인: ≪디지버스트 2≫(이 디지몬의 진화원을 2장 골라 파기하면 다음 효과를 발휘한다)・≪1드로≫(자신의 덱에서 카드를 1장 뽑는다)"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842702",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-026",
@@ -7369,7 +7488,10 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: 패의 이 카드는 청색의 자신의 테이머를 청색 Lv.3 디지몬으로 취급하여 진화할 수 있다.",
+   "어택시: Lv.3의 상대 디지몬 1마리를 패로 되돌린다. 그 디지몬이 가진 진화원은 파기한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842703",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-027",
@@ -7394,7 +7516,10 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: ≪재밍≫(이 디지몬은 시큐리티 디지몬과의 배틀에서는 소멸하지 않는다)",
+   "상대의 턴: 이 디지몬의 진화원에 특징 「하이브리드체」를 가진 디지몬 카드나 청색 테이머 카드가 있는 동안, 이 디지몬은 어택받지 않는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842706",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-030",
@@ -7474,7 +7599,10 @@
   "dp": 12000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화시: 상대의 패 4장마다 메모리를 +1한다.",
+   "자신의 턴: 이 디지몬은 블록되지 않는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842711",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-035",
@@ -7499,7 +7627,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842712",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-036",
@@ -7578,7 +7708,9 @@
   "dp": 4000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 【자신의 턴】자신의 시큐리티가 3장 이하인 동안, 이 디지몬의 DP를 +1000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842715",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-039",
@@ -7685,7 +7817,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "어택시: 자신의 시큐리티가 3장 이하일 때, 이 턴 동안 상대 디지몬 1마리의 DP를 -3000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842720",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-044",
@@ -7928,7 +8062,9 @@
   "dp": 6000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842732",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-056",
@@ -8008,7 +8144,9 @@
   "dp": 12000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "서로의 턴: Lv.4 이하의 자신의 디지몬이나 상대의 디지몬이 등장했을 때, 그 디지몬을 레스트시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842736",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-060",
@@ -8033,7 +8171,9 @@
   "dp": 11000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "소멸시: 상대 디지몬을 2마리까지 레스트시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842737",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-061",
@@ -8085,7 +8225,9 @@
   "dp": 1000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "소멸시: 자신의 덱 위에서 3장을 오픈한다. 그중 「코만드라몬」 1장을 코스트를 지불하지 않고 등장시킬 수 있다. 남은 카드는 원하는 순서로 덱 아래로 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842739",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-063",
@@ -8138,7 +8280,9 @@
   "dp": 7000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: 특징에 「D-브리게이드」를 가진 다른 자신의 디지몬이 소멸했을 때, 자신의 덱 위에서 2장을 오픈한다. 그중 「코만드라몬」 1장을 코스트를 지불하지 않고 등장시킬 수 있다. 남은 카드는 원하는 순서로 덱 아래로 되돌린다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842747",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-071",
@@ -8191,7 +8335,10 @@
   "dp": 11000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: ≪블로커≫(상대 디지몬이 어택했을 때, 이 디지몬이 액티브 상태라면 레스트시켜 어택 대상을 이 디지몬으로 한다)",
+   "상대의 턴: 상대의 디지몬이 3마리 이상 있는 동안, 이 디지몬의 DP를 +3000한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842749",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-073",
@@ -8216,7 +8363,10 @@
   "dp": 11000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "효과: ≪속공≫(이 디지몬은 등장한 턴에도 어택할 수 있다)",
+   "등장시: 자신의 트래시에서 특징에 「D-브리게이드」를 가진 디지몬 카드를 5장까지 원하는 순서로 덱 위로 되돌리고, 되돌린 카드 1장마다 메모리를 +2한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842750",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-074",
@@ -8268,7 +8418,9 @@
   "dp": 5000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "메인: ≪디지버스트 2≫(이 디지몬의 진화원을 2장 골라 파기하면 다음 효과를 발휘한다)・Lv.3의 상대 디지몬 1마리를 소멸시킨다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842757",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-081",
@@ -8320,7 +8472,9 @@
   "dp": 10000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842761",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-085",
@@ -8401,7 +8555,10 @@
   "dp": 12000,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "상대의 턴: [턴에 1회] 자신의 시큐리티가 줄었을 때, 상대의 시큐리티를 위에서 1장 파기한다.",
+   "소멸시: 상대는 상대의 패를 2장 파기한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842764",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-088",
@@ -8537,7 +8694,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "등장시: ≪1드로≫(자신의 덱에서 카드를 1장 뽑는다)",
+   "메인: 상대의 패가 8장 이상일 때, 이 테이머를 레스트시켜 이름에 「가오」를 포함한 자신의 디지몬 1마리를 액티브로 한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842842",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-093",
@@ -8645,7 +8805,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안, 특징에 「하이브리드체」를 가진 자신의 디지몬 1마리의 DP를 +3000하고, ≪시큐리티 어택+1≫(이 디지몬이 체크하는 시큐리티 매수+1)과 「이 디지몬이 블록되었을 때, 메모리를 +3한다.」 효과를 얻는다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842883",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-098",
@@ -8752,7 +8914,10 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "메인: Lv.5 이하의 상대 디지몬 1마리를 패로 되돌린다. 상대의 패가 8장 이상일 때는 대신 Lv.5 이하의 상대 디지몬 1마리를 덱 아래로 되돌린다. 그 디지몬이 가진 진화원은 파기한다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842888",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-103",
@@ -8886,7 +9051,9 @@
   "dp": null,
   "rarity": null,
   "pack": "BD-04 그레이트 레전드",
-  "effect": [],
+  "effect": [
+   "메인: 등장 코스트 3 이하의 상대 디지몬 1마리를 소멸시킨다. 특징에 「D-브리게이드」를 가진 자신의 디지몬 1마리마다, 이 효과로 고를 수 있는 등장 코스트를 +1한다."
+  ],
   "links": {
    "game8": "https://game8.jp/digimonalysion/842895",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-110",
@@ -9023,9 +9190,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: [턴에 1회] 상대 디지몬의 진화원을 파기했을 때, 메모리 +1."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844283",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-004",
    "image": "https://cardnexus.app/digimon-cards/small/P-004.webp?v=en"
   }
@@ -9048,9 +9217,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 시큐리티가 1장 이하일 때, 《리커버리 +1 《덱》》(자신의 덱 위에서 카드 1장을 시큐리티 위에 놓는다)."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844284",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-005",
    "image": "https://cardnexus.app/digimon-cards/small/P-005.webp?v=en"
   }
@@ -9073,9 +9244,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: 이 디지몬의 명칭에 「그레이몬」이 포함되는 동안, 이 디지몬의 DP +2000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844288",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-009",
    "image": "https://cardnexus.app/digimon-cards/small/P-009.webp?v=en"
   }
@@ -9098,9 +9271,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "내 턴: 이 디지몬의 진화원에 「아구몬」이 있는 동안, 이 디지몬은 《시큐리티 어택 +1》(이 디지몬이 시큐리티에 어택했을 때 체크하는 매수 +1)을 얻는다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844289",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-010",
    "image": "https://cardnexus.app/digimon-cards/small/P-010.webp?v=en"
   }
@@ -9123,9 +9298,12 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "메인: 명칭에 「브이드라몬」을 포함하는 자신의 디지몬이 있을 때, 이 테이머를 레스트하여 다음 효과 중 하나를 발휘한다. ・《1 드로우》(자신의 덱에서 카드를 1장 뽑는다) ・이 턴 동안 자신의 디지몬 1마리의 DP +1000.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844303",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-012",
    "image": "https://cardnexus.app/digimon-cards/small/P-012.webp?v=en"
   }
@@ -9148,9 +9326,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 상대의 턴: 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844291",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-013",
    "image": "https://cardnexus.app/digimon-cards/small/P-013.webp?v=en"
   }
@@ -9173,9 +9353,12 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "《블로커》(상대 디지몬이 어택했을 때, 이 디지몬을 레스트하여 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844292",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-014",
    "image": "https://cardnexus.app/digimon-cards/small/P-014.webp?v=en"
   }
@@ -9198,9 +9381,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 덱 위에서 2장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844295",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-017",
    "image": "https://cardnexus.app/digimon-cards/small/P-017.webp?v=en"
   }
@@ -9223,9 +9408,11 @@
   "dp": null,
   "rarity": null,
   "pack": "프로모 (P)",
-  "effect": [],
+  "effect": [
+   "메인: 《디지버스트 2》(이 디지몬의 진화원을 2장 골라 파기하여 다음 효과를 발휘한다) ・자신의 패에서 사용 코스트 7 이하의 자색 옵션 카드 1장을 코스트 지불 없이 사용한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844301",
    "cardnexus": "https://cardnexus.app/digimon/cards/P-027",
    "image": "https://cardnexus.app/digimon-cards/small/P-027.webp?v=en"
   }
@@ -9248,9 +9435,11 @@
   "dp": null,
   "rarity": null,
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: 특징에 「알리시온」을 가진 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845346",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-01",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-01.webp?v=en"
   }
@@ -9273,9 +9462,12 @@
   "dp": 1000,
   "rarity": "C",
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 덱 위에서 5장을 오픈한다. 그 중 특징에 「알리시온」을 가진 적색 카드 1장을 패에 넣는다. 나머지는 덱 아래로 되돌린다.",
+   "진화원 효과: 자신의 턴: 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845349",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-02",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-02.webp?v=en"
   }
@@ -9298,9 +9490,12 @@
   "dp": 5000,
   "rarity": "C",
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화시: 턴 종료까지 이 디지몬의 DP +2000.",
+   "진화원 효과: 자신의 턴: 특징에 「알리시온」을 가진 이 디지몬의 DP 소멸 효과 상한 +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845355",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-03",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-03.webp?v=en"
   }
@@ -9323,9 +9518,12 @@
   "dp": 7000,
   "rarity": "U",
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "어택시: DP 4000 이하의 상대 디지몬 1마리를 소멸시킨다.",
+   "진화원 효과: 자신의 턴: 특징에 「알리시온」을 가진 이 디지몬은 《시큐리티 어택 +1》(이 디지몬이 체크하는 매수 +1)을 얻는다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845356",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-04",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-04.webp?v=en"
   }
@@ -9348,9 +9546,11 @@
   "dp": 12000,
   "rarity": "SR",
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화시: DP 6000 이하의 상대 디지몬 1마리를 소멸시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845357",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-05",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-05.webp?v=en"
   }
@@ -9373,9 +9573,13 @@
   "dp": null,
   "rarity": "R",
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "자신의 턴 개시시: 메모리가 2 이하라면 3으로 한다.",
+   "내 턴: 특징에 「알리시온」을 가진 자신의 디지몬의 DP 소멸 효과 상한 +2000.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845353",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-06",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-06.webp?v=en"
   }
@@ -9398,9 +9602,12 @@
   "dp": null,
   "rarity": null,
   "pack": "SD-01 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "메인: 턴 종료까지 특징에 「알리시온」을 가진 자신의 디지몬 1마리는 액티브 상태의 상대 디지몬에게도 어택할 수 있다.",
+   "시큐리티: 이 카드를 패에 넣는다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845348",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD01-07",
    "image": "https://cardnexus.app/digimon-cards/small/SD01-07.webp?v=en"
   }
@@ -9423,9 +9630,11 @@
   "dp": null,
   "rarity": null,
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 어택시: [턴에 1회] 이 디지몬이 특징에 「알리시온」을 가진 경우, 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845362",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-01",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-01.webp?v=en"
   }
@@ -9448,9 +9657,12 @@
   "dp": 1000,
   "rarity": "C",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "등장시: 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다.",
+   "진화원 효과: 어택시: [턴에 1회] 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845358",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-02",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-02.webp?v=en"
   }
@@ -9473,9 +9685,12 @@
   "dp": 5000,
   "rarity": "C",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화시: 《1 드로우》(자신의 덱에서 카드를 1장 뽑는다).",
+   "진화원 효과: 자신의 턴: 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845359",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-03",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-03.webp?v=en"
   }
@@ -9498,9 +9713,12 @@
   "dp": 6000,
   "rarity": "U",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "진화시: 상대 디지몬 1마리의 진화원을 아래에서 2장 파기한다.",
+   "진화원 효과: 어택시: [턴에 1회] 이 디지몬이 특징에 「알리시온」을 가진 경우, 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845360",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-04",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-04.webp?v=en"
   }
@@ -9523,9 +9741,12 @@
   "dp": 10000,
   "rarity": "SR",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "내 턴: 이 디지몬은 진화원 매수가 이 디지몬보다 적은 액티브 상태의 상대 디지몬에게도 어택할 수 있다.",
+   "내 턴: 이 디지몬의 시큐리티 디지몬 이외와의 배틀에서는 DP가 아닌 진화원 매수를 비교한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845361",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-05",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-05.webp?v=en"
   }
@@ -9548,9 +9769,13 @@
   "dp": null,
   "rarity": "R",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "자신의 턴 개시시: 메모리가 2 이하라면 3으로 한다.",
+   "메인: 특징에 「알리시온」을 가진 자신의 디지몬이 있으면, 이 테이머를 레스트하여 상대 디지몬 1마리의 진화원을 1장 파기한다.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845364",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-06",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-06.webp?v=en"
   }
@@ -9573,9 +9798,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "SD-02 스타터 덱 (디지아리 전용)",
-  "effect": [],
+  "effect": [
+   "메인: Lv.4 이하의 상대 디지몬 1마리를 패로 되돌린다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/845363",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-07",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-07.webp?v=en"
   }
@@ -9598,9 +9826,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844396",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-02",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-02.webp?v=en"
   }
@@ -9623,9 +9853,11 @@
   "dp": 2000,
   "rarity": "U",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844397",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-03.webp?v=en"
   }
@@ -9648,9 +9880,12 @@
   "dp": 6000,
   "rarity": "C",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "《블로커》(상대 디지몬이 어택했을 때, 이 디지몬을 레스트하여 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844400",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-06",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-06.webp?v=en"
   }
@@ -9673,9 +9908,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844401",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-07",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-07.webp?v=en"
   }
@@ -9698,9 +9935,11 @@
   "dp": 12000,
   "rarity": "R",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844404",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-10",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-10.webp?v=en"
   }
@@ -9723,9 +9962,12 @@
   "dp": null,
   "rarity": "R",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "내 턴: 자신의 디지몬 전부의 DP +1000.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844390",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-12",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-12.webp?v=en"
   }
@@ -9748,9 +9990,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: DP 4000 이하의 상대 디지몬을 2마리까지 소멸시킨다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844464",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-15",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-15.webp?v=en"
   }
@@ -9773,9 +10018,12 @@
   "dp": null,
   "rarity": "U",
   "pack": "ST-01 가이아 레드 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 1마리를 소멸시킨다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844465",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST1-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST1-16.webp?v=en"
   }
@@ -9798,9 +10046,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: 진화원이 없는 상대 디지몬과 배틀하는 동안, 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844481",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-01",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-01.webp?v=en"
   }
@@ -9823,9 +10073,11 @@
   "dp": 3000,
   "rarity": "C",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844406",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-02",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-02.webp?v=en"
   }
@@ -9848,9 +10100,11 @@
   "dp": 2000,
   "rarity": "U",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 어택시: Lv.5 이하의 상대 디지몬 1마리의 진화원을 아래에서 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844407",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-03.webp?v=en"
   }
@@ -9873,9 +10127,12 @@
   "dp": 6000,
   "rarity": "C",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "《블로커》(상대 디지몬이 어택했을 때, 이 디지몬을 레스트하여 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844411",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-07",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-07.webp?v=en"
   }
@@ -9898,9 +10155,11 @@
   "dp": 12000,
   "rarity": "R",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844414",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-10",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-10.webp?v=en"
   }
@@ -9923,9 +10182,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 메모리 +1.",
+   "시큐리티: 메모리 +2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844466",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-13",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-13.webp?v=en"
   }
@@ -9948,9 +10210,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 자신의 디지몬 1마리의 진화원에 있는 디지몬 카드 1장을 골라, 그 카드를 코스트 지불 없이 다른 디지몬으로 등장시킨다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844468",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-15",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-15.webp?v=en"
   }
@@ -9973,9 +10238,12 @@
   "dp": null,
   "rarity": "U",
   "pack": "ST-02 코퀴투스 블루 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 1마리를 패로 되돌린다. 그 디지몬의 진화원은 파기한다.",
+   "시큐리티: 이 카드의 【메인】 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844469",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-16.webp?v=en"
   }
@@ -9998,9 +10266,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: [턴에 1회] 상대 디지몬이 DP 0이 되어 소멸했을 때, 이 턴 동안 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844482",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-01",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-01.webp?v=en"
   }
@@ -10023,9 +10293,11 @@
   "dp": 3000,
   "rarity": "C",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844416",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-02",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-02.webp?v=en"
   }
@@ -10048,9 +10320,11 @@
   "dp": 4000,
   "rarity": "C",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844417",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-03.webp?v=en"
   }
@@ -10073,9 +10347,11 @@
   "dp": 1000,
   "rarity": "U",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: [턴에 1회] 상대 디지몬이 DP 0이 되어 소멸했을 때, 메모리 +1."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844418",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-04",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-04.webp?v=en"
   }
@@ -10098,9 +10374,12 @@
   "dp": 6000,
   "rarity": "C",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "《블로커》(상대 디지몬이 어택했을 때, 이 디지몬을 레스트하여 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844421",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-07",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-07.webp?v=en"
   }
@@ -10123,9 +10402,11 @@
   "dp": 7000,
   "rarity": "R",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 어택시: 이 턴 동안 상대 디지몬 1마리의 DP -1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844422",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-08",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-08.webp?v=en"
   }
@@ -10148,9 +10429,11 @@
   "dp": 7000,
   "rarity": "U",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화시: 자신의 시큐리티가 3장 이하일 때, 《리커버리 +1 《덱》》(자신의 덱 위에서 카드 1장을 시큐리티 위에 놓는다)."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844423",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-09",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-09.webp?v=en"
   }
@@ -10173,9 +10456,11 @@
   "dp": 12000,
   "rarity": "R",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844424",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-10",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-10.webp?v=en"
   }
@@ -10198,9 +10483,12 @@
   "dp": null,
   "rarity": "R",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "상대의 턴: 자신의 시큐리티 디지몬 전부의 DP +2000.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844392",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-12",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-12.webp?v=en"
   }
@@ -10523,9 +10811,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 자신의 턴: 이 디지몬이 《블로커》를 가진 동안, 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844484",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-01",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-01.webp?v=en"
   }
@@ -10773,9 +11063,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 소멸시: 자신의 덱 위에서 2장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844485",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-01",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-01.webp?v=en"
   }
