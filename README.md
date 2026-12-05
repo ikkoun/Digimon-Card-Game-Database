@@ -33,11 +33,14 @@ python -m http.server 8000
 
 ## 데이터 갱신
 
-아티팩트 HTML을 저장한 뒤 실행하면 `data/`가 새로 만들어져요.
+아티팩트 HTML과 아티팩트 DB 덤프(`data/db/decks.jsonl`, `data/db/cards.jsonl`)로 `data/`를 새로 만들어요.
+DB 덤프는 한 줄에 `{"id": ..., "data": {...}}` 형식이에요. 아티팩트의 일일 동기화는 새 덱과 카드 효과를 DB에만 쓰기 때문에 DB 덤프까지 합쳐야 최신 상태가 돼요.
 
 ```bash
-python scripts/extract_from_artifact.py path/to/index.html data
+python scripts/extract_from_artifact.py path/to/index.html data --db data/db
 ```
+
+매일 오후 6시 40분(KST)에 예약 작업이 아티팩트를 읽어 이 과정을 돌리고, 바뀐 게 있으면 PR을 만들어 `main`에 머지해요.
 
 ## 데이터 출처와 주의
 
