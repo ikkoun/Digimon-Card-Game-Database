@@ -2,88 +2,136 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>알리시온 카드 데이터베이스</title>
-<meta name="description" content="디지몬 알리시온 카드 검색과 마스터 덱 목록">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>알리시온 카드 DB · 마스터 덱 티어와 카드 검색</title>
+<meta name="description" content="디지몬 알리시온 마스터 달성 덱으로 만든 티어표, 덱 가이드, 최신 마스터 덱, 카드 검색. 매일 오후 갱신.">
+<meta name="theme-color" content="#0c1426">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="top"><div class="top-in">
-  <a class="logo" href="#cards">ALYSION <b>CARD</b> DB</a>
-  <nav class="nav">
-    <a href="#cards" data-tab="cards">카드 검색</a>
-    <a href="#decks" data-tab="decks">마스터 덱</a>
-    <a href="#about" data-tab="about">데이터 안내</a>
-  </nav>
-</div></header>
+<header class="hero">
+  <div class="wrap hero-top">
+    <a class="brand" href="#tier"><span class="brand-mark"></span>ALYSION CARD DB</a>
+    <a class="gh" href="https://github.com/ikkoun/Digimon-Card-Game-Database" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="wrap hero-body">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="live"></span>DIGIMON ALYSION · 마스터 랭크 데이터</p>
+      <h1>알리시온 카드 DB</h1>
+      <p class="lede">마스터를 달성한 덱을 모아 만든 티어표와 덱 가이드, 최신 마스터 덱, 카드 검색까지. 매일 오후 6시 40분에 새 데이터로 다시 정리해요.</p>
+      <div class="stats" id="hero-stats"></div>
+      <div class="cta">
+        <a class="btn btn-light" href="#tier">티어표 보기</a>
+        <a class="btn btn-ghost" href="#cards">카드 검색</a>
+        <a class="btn btn-ghost" href="#decks">최신 마스터 덱</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="fcard c1"></div><div class="fcard c2"></div><div class="fcard c3"></div><div class="fcard c4"></div>
+    </div>
+  </div>
+</header>
 
-<main>
-  <section id="tab-cards" class="tab">
-    <h1>카드 검색</h1>
-    <p class="sub" id="card-count">카드 데이터를 불러오는 중…</p>
-    <div class="filters">
-      <input id="q" class="search" type="search" placeholder="이름, 카드 번호, 효과 문구로 검색 (예: 블로커, 메모리 +1)" autocomplete="off">
-      <div class="row" id="f-color" role="group" aria-label="색"></div>
-      <div class="row" id="f-type" role="group" aria-label="종류"></div>
-      <div class="row" id="f-level" role="group" aria-label="레벨"></div>
-      <div class="row selects">
-        <label>팩 <select id="f-pack"><option value="">전체</option></select></label>
-        <label>코스트 <select id="f-cost"><option value="">전체</option></select></label>
-        <label>정렬 <select id="f-sort">
+<nav class="snav" aria-label="섹션">
+  <div class="wrap snav-in">
+    <a href="#tier" data-sec="tier"><i>◆</i>티어표</a>
+    <a href="#decks" data-sec="decks"><i>▤</i>최신 마스터 덱</a>
+    <a href="#arch" data-sec="arch"><i>◇</i>계열 가이드</a>
+    <a href="#cards" data-sec="cards"><i>⌕</i>카드 검색</a>
+    <a href="#about" data-sec="about"><i>ⓘ</i>자료·안내</a>
+  </div>
+</nav>
+
+<main class="wrap" id="app">
+  <section id="sec-tier" class="sec">
+    <div class="sec-h"><h2>티어표</h2><small id="tier-asof"></small></div>
+    <details class="basis">
+      <summary>티어를 정한 기준</summary>
+      <div id="tier-basis"></div>
+    </details>
+    <div class="chips" id="tier-colors"></div>
+    <div id="tiers"></div>
+    <p class="hint">덱을 누르면 운영법, 채용률 높은 카드, 대표 레시피, 마스터 달성 덱 목록이 열려요.</p>
+    <div class="panel" id="hist-panel">
+      <h3>티어 변동 기록</h3>
+      <p class="hint">일일 갱신 때 티어가 바뀐 날과 무엇이 바뀌었는지 남겨요.</p>
+      <div id="hist"></div>
+    </div>
+  </section>
+
+  <section id="sec-decks" class="sec" hidden>
+    <div class="sec-h"><h2>최신 마스터 덱</h2><small id="deck-count"></small></div>
+    <div class="searchbox"><span>⌕</span><input id="dq" type="search" placeholder="덱 이름, 플레이어, 들어간 카드 이름으로 검색" autocomplete="off"></div>
+    <div class="chips" id="d-period"></div>
+    <div class="chips" id="d-color"></div>
+    <div class="chips" id="d-arch"></div>
+    <div class="chips"><label class="chip chk"><input type="checkbox" id="d-list"> 덱 리스트 있는 덱만</label><label class="chip chk"><input type="checkbox" id="d-dia"> 다이아 참고 덱 포함</label></div>
+    <div class="tablewrap"><table class="dtable"><thead><tr><th>게시일</th><th>덱</th><th>계열</th><th>플레이어</th><th class="r">리스트</th></tr></thead><tbody id="deck-rows"></tbody></table></div>
+    <button type="button" class="more" id="deck-more" hidden></button>
+  </section>
+
+  <section id="sec-arch" class="sec" hidden>
+    <div class="sec-h"><h2>계열 가이드</h2><small>마스터 달성 덱을 운영 방식으로 나눈 7계열</small></div>
+    <div class="agrid" id="arch-list"></div>
+  </section>
+
+  <section id="sec-cards" class="sec" hidden>
+    <div class="sec-h"><h2>카드 검색</h2><small id="card-total"></small></div>
+    <div class="searchbox"><span>⌕</span><input id="q" type="search" placeholder="카드 이름·번호·효과로 검색 (예: 블로커, 메모리 +1)" autocomplete="off"></div>
+    <div class="chips" id="c-quick"></div>
+    <details class="basis adv">
+      <summary>상세 필터</summary>
+      <div class="advrow" id="c-level"></div>
+      <div class="advrow selects">
+        <label>팩 <select id="c-pack"><option value="">전체</option></select></label>
+        <label>코스트 <select id="c-cost"><option value="">전체</option></select></label>
+        <label>정렬 <select id="c-sort">
           <option value="id">카드 번호</option>
           <option value="use">마스터 덱 채용 많은 순</option>
           <option value="cost">코스트 낮은 순</option>
           <option value="lv">레벨 순</option>
           <option value="name">이름 순</option>
         </select></label>
-        <label class="chk"><input type="checkbox" id="f-used"> 마스터 덱 채용 카드만</label>
-        <label class="chk"><input type="checkbox" id="f-img" checked> 카드 이미지</label>
-        <button class="reset" id="reset" type="button">초기화</button>
+        <label class="chk"><input type="checkbox" id="c-used"> 마스터 덱 채용 카드만</label>
+        <button type="button" class="linkbtn" id="c-reset">초기화</button>
       </div>
-    </div>
-    <div id="card-grid" class="grid"></div>
-    <p id="card-empty" class="empty" hidden>조건에 맞는 카드가 없어요.</p>
+    </details>
+    <p class="count" id="card-count"></p>
+    <div class="cgrid" id="card-grid"></div>
+    <button type="button" class="more" id="card-more" hidden></button>
   </section>
 
-  <section id="tab-decks" class="tab" hidden>
-    <h1>마스터 덱</h1>
-    <p class="sub" id="deck-count"></p>
-    <div class="filters">
-      <input id="dq" class="search" type="search" placeholder="덱 이름, 플레이어, 들어간 카드 이름으로 검색" autocomplete="off">
-      <div class="row" id="d-arch" role="group" aria-label="계열"></div>
-      <div class="row" id="d-color" role="group" aria-label="색"></div>
-      <div class="row selects">
-        <label>랭크 <select id="d-rank"><option value="">전체</option></select></label>
-        <label class="chk"><input type="checkbox" id="d-list"> 덱 리스트 있는 덱만</label>
-      </div>
-    </div>
-    <div id="deck-list"></div>
-  </section>
-
-  <section id="tab-about" class="tab" hidden>
-    <h1>데이터 안내</h1>
-    <div class="panel">
-      <h3>어디서 온 데이터인가요</h3>
-      <ul>
-        <li>카드와 덱 데이터는 Claude 아티팩트 「알리시온 마스터 덱 티어」에 모아 둔 데이터를 JSON으로 옮긴 거예요.</li>
-        <li>카드 효과는 일본어 원문(Game8)을 한국어로 옮긴 번역이라 공식 한국어 표기와 다를 수 있어요. 효과가 비어 있는 카드는 아직 수집하지 못한 카드예요.</li>
-        <li>카드 이미지는 Card Nexus에서 불러오고, 이미지가 없으면 색과 이름으로 된 카드 틀이 보여요.</li>
-        <li>마스터 덱은 X, 디시인사이드, Card Nexus 등에 공개된 마스터 달성 덱이에요. 각 덱의 원문 링크에서 확인할 수 있어요.</li>
-      </ul>
-      <h3>JSON 파일</h3>
-      <ul>
+  <section id="sec-about" class="sec" hidden>
+    <div class="sec-h"><h2>자료·안내</h2></div>
+    <div class="agrid">
+      <div class="panel"><h3>데이터는 어디서 오나요</h3><ul class="ul">
+        <li>X, 디시인사이드, Card Nexus 등에 공개된 <b>마스터 달성 덱</b>을 모아 둔 Claude 아티팩트 「알리시온 마스터 덱 티어」가 원본이에요.</li>
+        <li>그 아티팩트는 매일 오후 6시에 새 덱과 카드 효과를 보완하고, 이 사이트는 오후 6시 40분에 그 결과를 받아 다시 만들어요.</li>
+        <li>카드 효과는 일본어 원문(Game8)을 한국어로 옮긴 번역이라 공식 한국어 표기와 다를 수 있어요.</li>
+        <li>운영법은 카드 효과와 리스트 채용 통계로 정리한 분석이에요. 덱 작성자의 설명이 아니에요.</li>
+      </ul></div>
+      <div class="panel"><h3>티어 기준</h3><div id="about-basis"></div></div>
+      <div class="panel"><h3>JSON 파일</h3><ul class="ul">
         <li><a href="data/cards.json">data/cards.json</a> 카드 목록</li>
-        <li><a href="data/decks.json">data/decks.json</a> 마스터 덱 목록과 계열 설명</li>
-      </ul>
+        <li><a href="data/decks.json">data/decks.json</a> 마스터 덱 목록</li>
+        <li><a href="data/tiers.json">data/tiers.json</a> 티어 묶음과 채용 통계</li>
+        <li><a href="data/tier-history.json">data/tier-history.json</a> 티어 변동 기록</li>
+      </ul></div>
     </div>
   </section>
 </main>
 
-<div id="mdl" class="mdl" role="dialog" aria-modal="true" aria-label="카드 정보"></div>
-<footer class="foot">디지몬 알리시온 팬 데이터베이스 · 카드 이미지와 명칭의 권리는 각 권리자에게 있어요.</footer>
+<footer class="foot"><div class="wrap">
+  <h4>고지 및 권리 표기</h4>
+  <p>비공식·비상업 팬 데이터베이스예요. 「디지몬」, 「DIGIMON ALYSION」과 관련 캐릭터명·카드명·카드 효과의 권리는 각 권리사에 있어요. 카드 이미지는 Card Nexus에서 불러오고, 덱 정보는 각 원문 링크로 확인할 수 있어요.</p>
+</div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden></div>
+<button type="button" class="totop" id="totop" aria-label="맨 위로">↑</button>
 <script src="assets/app.js"></script>
 </body>
 </html>
