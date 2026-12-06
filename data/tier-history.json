@@ -2,6 +2,35 @@
  {
   "date": "2026-12-06",
   "start": 31,
-  "changes": []
+  "changes": [
+   {
+    "key": "0|청녹",
+    "name": "청녹 어그로",
+    "color": "청녹",
+    "from": "A",
+    "to": "S"
+   },
+   {
+    "key": "0|청",
+    "name": "청 루키 러시",
+    "color": "청",
+    "from": null,
+    "to": "C"
+   },
+   {
+    "key": "0|흑",
+    "name": "흑 D-브리게이드",
+    "color": "흑",
+    "from": null,
+    "to": "C"
+   },
+   {
+    "key": "3|녹",
+    "name": "녹 OTK 그랑쿠와가몬",
+    "color": "녹",
+    "from": null,
+    "to": "C"
+   }
+  ]
  }
 ]
