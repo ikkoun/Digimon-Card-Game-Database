@@ -195,6 +195,34 @@
   }
  },
  {
+  "id": "BD01-09",
+  "name": {
+   "ko": "",
+   "ja": "リリモン",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "진화시: 다음 상대 턴 종료 시까지 상대 디지몬 1체는 액티브가 되지 않는다.",
+   "진화원 효과(양 턴): 레스트 상태의 상대 디지몬이 2체 이상인 동안 이 디지몬의 DP +2000."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842682",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BD01-09",
+   "image": "https://cardnexus.app/digimon-cards/small/BD01-09.webp?v=en"
+  }
+ },
+ {
   "id": "BD01-10",
   "name": {
    "ko": "혼도 카나타",
@@ -1249,6 +1277,33 @@
    "game8": "https://game8.jp/digimonalysion/842312",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-015",
    "image": "https://cardnexus.app/digimon-cards/small/BT1-015.webp?v=en"
+  }
+ },
+ {
+  "id": "BT1-016",
+  "name": {
+   "ko": "",
+   "ja": "ティラノモン",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 4,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "《재밍》(이 디지몬은 시큐리티 디지몬과의 배틀에서 소멸하지 않는다)"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842313",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-016",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-016.webp?v=en"
   }
  },
  {
@@ -2733,6 +2788,62 @@
   }
  },
  {
+  "id": "BT1-094",
+  "name": {
+   "ko": "",
+   "ja": "オブリビオンバード",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 《블로커》를 가진 상대 디지몬 1체를 소멸시킨다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842935",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-094",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-094.webp?v=en"
+  }
+ },
+ {
+  "id": "BT1-095",
+  "name": {
+   "ko": "",
+   "ja": "ブレイブシールド",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 자신의 디지몬 1체를 액티브로 한다. 다음 상대 턴 종료 시까지 그 디지몬은 블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)을 얻는다.",
+   "시큐리티: 자신의 디지몬 1체를 액티브로 한다. 이 턴 동안 그 디지몬은 블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)을 얻는다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842936",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-095",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-095.webp?v=en"
+  }
+ },
+ {
   "id": "BT1-096",
   "name": {
    "ko": "헬 파이어",
@@ -2786,6 +2897,34 @@
    "game8": "https://game8.jp/digimonalysion/842938",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-097",
    "image": "https://cardnexus.app/digimon-cards/small/BT1-097.webp?v=en"
+  }
+ },
+ {
+  "id": "BT1-100",
+  "name": {
+   "ko": "",
+   "ja": "グレイスクロスフリーザー",
+   "en": null
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 다음 상대 턴 종료 시까지 상대는 진화원이 없는 디지몬으로는 어택할 수 없다.",
+   "시큐리티: 이 턴 동안 상대는 진화원이 없는 디지몬으로는 어택할 수 없다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842941",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-100",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-100.webp?v=en"
   }
  },
  {
@@ -2845,6 +2984,34 @@
   }
  },
  {
+  "id": "BT1-108",
+  "name": {
+   "ko": "",
+   "ja": "ホーンバスター",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 이 턴 동안 자신의 디지몬 1체의 DP를 +3000.",
+   "시큐리티: 상대 디지몬 1체를 레스트시킨다. 그 후 이 카드를 패에 넣는다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842949",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-108",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-108.webp?v=en"
+  }
+ },
+ {
   "id": "BT1-109",
   "name": {
    "ko": "스매시 포테이토",
@@ -2897,6 +3064,34 @@
    "game8": "https://game8.jp/digimonalysion/842951",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT1-110",
    "image": "https://cardnexus.app/digimon-cards/small/BT1-110.webp?v=en"
+  }
+ },
+ {
+  "id": "BT1-112",
+  "name": {
+   "ko": "",
+   "ja": "ディメンションシザー",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 이 턴 동안 자신의 디지몬 1체는 「이 디지몬이 배틀에서 상대 디지몬만 소멸시켰을 때, 이 디지몬을 액티브로 한다.」 효과를 얻는다.",
+   "시큐리티: 이 카드를 패에 넣는다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842953",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-112",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-112.webp?v=en"
   }
  },
  {
@@ -3365,6 +3560,33 @@
    "game8": "https://game8.jp/digimonalysion/842456",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-021",
    "image": "https://cardnexus.app/digimon-cards/small/BT2-021.webp?v=en"
+  }
+ },
+ {
+  "id": "BT2-022",
+  "name": {
+   "ko": "",
+   "ja": "ベタモン",
+   "en": null
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 3,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842457",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT2-022",
+   "image": "https://cardnexus.app/digimon-cards/small/BT2-022.webp?v=en"
   }
  },
  {
@@ -4167,6 +4389,34 @@
   }
  },
  {
+  "id": "BT2-065",
+  "name": {
+   "ko": "",
+   "ja": "ウォーグレイモン",
+   "en": null
+  },
+  "color": "Black",
+  "colorKo": "흑",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 6,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)",
+   "《재기동》: 상대의 액티브 페이즈에 이 디지몬을 액티브로 한다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842360",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT2-065",
+   "image": "https://cardnexus.app/digimon-cards/small/BT2-065.webp?v=en"
+  }
+ },
+ {
   "id": "BT2-066",
   "name": {
    "ko": "무겐드라몬",
@@ -4442,6 +4692,33 @@
   }
  },
  {
+  "id": "BT2-078",
+  "name": {
+   "ko": "",
+   "ja": "ワーガルルモン",
+   "en": null
+  },
+  "color": "Purple",
+  "colorKo": "자",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "진화원 효과: 어택시 [턴에 1회] 자신의 다른 디지몬 1체를 소멸시키면 이 디지몬을 액티브로 한다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842298",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT2-078",
+   "image": "https://cardnexus.app/digimon-cards/small/BT2-078.webp?v=en"
+  }
+ },
+ {
   "id": "BT2-080",
   "name": {
    "ko": "피에몬",
@@ -4689,6 +4966,33 @@
    "game8": "https://game8.jp/digimonalysion/842913",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT2-093",
    "image": "https://cardnexus.app/digimon-cards/small/BT2-093.webp?v=en"
+  }
+ },
+ {
+  "id": "BT2-095",
+  "name": {
+   "ko": "",
+   "ja": "アルティメットストリーム",
+   "en": null
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: Lv.3의 상대 디지몬 3체까지를 패로 되돌린다. 그 디지몬이 가진 진화원은 파기한다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842915",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT2-095",
+   "image": "https://cardnexus.app/digimon-cards/small/BT2-095.webp?v=en"
   }
  },
  {
@@ -5105,6 +5409,33 @@
   }
  },
  {
+  "id": "BT3-007",
+  "name": {
+   "ko": "",
+   "ja": "アグモン",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 3,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842771",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-007",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-007.webp?v=en"
+  }
+ },
+ {
   "id": "BT3-008",
   "name": {
    "ko": "즈바몬",
@@ -5295,6 +5626,33 @@
    "game8": "https://game8.jp/digimonalysion/842785",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-021",
    "image": "https://cardnexus.app/digimon-cards/small/BT3-021.webp?v=en"
+  }
+ },
+ {
+  "id": "BT3-022",
+  "name": {
+   "ko": "",
+   "ja": "ペンモン",
+   "en": null
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 3,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842786",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-022",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-022.webp?v=en"
   }
  },
  {
@@ -5820,6 +6178,33 @@
   }
  },
  {
+  "id": "BT3-049",
+  "name": {
+   "ko": "",
+   "ja": "フライモン",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 4,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "시큐리티: 배틀 종료 시 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842813",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-049",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-049.webp?v=en"
+  }
+ },
+ {
   "id": "BT3-050",
   "name": {
    "ko": "스팅몬",
@@ -5873,6 +6258,33 @@
    "game8": "https://game8.jp/digimonalysion/842816",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-052",
    "image": "https://cardnexus.app/digimon-cards/small/BT3-052.webp?v=en"
+  }
+ },
+ {
+  "id": "BT3-053",
+  "name": {
+   "ko": "",
+   "ja": "ジュエルビーモン",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842817",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-053",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-053.webp?v=en"
   }
  },
  {
@@ -6231,6 +6643,34 @@
    "game8": "https://game8.jp/digimonalysion/842403",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-072",
    "image": "https://cardnexus.app/digimon-cards/small/BT3-072.webp?v=en"
+  }
+ },
+ {
+  "id": "BT3-073",
+  "name": {
+   "ko": "",
+   "ja": "クーレスガルルモン",
+   "en": null
+  },
+  "color": "Black",
+  "colorKo": "흑",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 6,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "《재기동》: 상대의 액티브 페이즈에 이 디지몬을 액티브로 한다.",
+   "진화시: 상대 디지몬 1체마다 자신의 덱 위에서 1장을 오픈한다. 그 중 흑 또는 적의 Lv.5 이하 디지몬 카드 1장을 코스트 지불 없이 등장시킬 수 있다. 남은 카드는 원하는 순서로 덱 아래에 되돌린다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842404",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-073",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-073.webp?v=en"
   }
  },
  {
@@ -6702,6 +7142,34 @@
   }
  },
  {
+  "id": "BT3-098",
+  "name": {
+   "ko": "",
+   "ja": "プラズマステーク",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: DP 13000 이상의 상대 디지몬 1체를 소멸시킨다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842899",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-098",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-098.webp?v=en"
+  }
+ },
+ {
   "id": "BT3-103",
   "name": {
    "ko": "숨겨진 힘의 발현!!",
@@ -6926,6 +7394,33 @@
   }
  },
  {
+  "id": "BT4-001",
+  "name": {
+   "ko": "",
+   "ja": "サクットモン",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "egg",
+  "typeKo": "디지타마",
+  "level": 2,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "진화원 효과: 어택시 [턴에 1회] 이 디지몬이 Lv.7일 때 메모리 +1."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842959",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT4-001",
+   "image": "https://cardnexus.app/digimon-cards/small/BT4-001.webp?v=en"
+  }
+ },
+ {
   "id": "BT4-002",
   "name": {
    "ko": "푸카몬",
@@ -7114,6 +7609,33 @@
    "game8": "https://game8.jp/digimonalysion/842685",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-009",
    "image": "https://cardnexus.app/digimon-cards/small/BT4-009.webp?v=en"
+  }
+ },
+ {
+  "id": "BT4-010",
+  "name": {
+   "ko": "",
+   "ja": "フーガモン",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 4,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842686",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT4-010",
+   "image": "https://cardnexus.app/digimon-cards/small/BT4-010.webp?v=en"
   }
  },
  {
@@ -8232,6 +8754,33 @@
    "game8": "https://game8.jp/digimonalysion/842739",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-063",
    "image": "https://cardnexus.app/digimon-cards/small/BT4-063.webp?v=en"
+  }
+ },
+ {
+  "id": "BT4-065",
+  "name": {
+   "ko": "",
+   "ja": "ゴツモン",
+   "en": null
+  },
+  "color": "Black",
+  "colorKo": "흑",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 3,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "카드 효과 없음"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/842741",
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT4-065",
+   "image": "https://cardnexus.app/digimon-cards/small/BT4-065.webp?v=en"
   }
  },
  {
@@ -9391,6 +9940,33 @@
   }
  },
  {
+  "id": "P-025",
+  "name": {
+   "ko": "",
+   "ja": "グランクワガーモン",
+   "en": null
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 6,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 《디지버스트 2》(이 디지몬의 진화원을 2장 골라 파기하면 발휘) ・이 턴 동안 자신의 디지몬 1체는 《시큐리티 어택 +1》(이 디지몬이 체크하는 시큐리티 매수 +1)을 얻는다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/844299",
+   "cardnexus": "https://cardnexus.app/digimon/cards/P-025",
+   "image": "https://cardnexus.app/digimon-cards/small/P-025.webp?v=en"
+  }
+ },
+ {
   "id": "P-027",
   "name": {
    "ko": "메탈가루몬",
@@ -9806,6 +10382,33 @@
    "game8": "https://game8.jp/digimonalysion/845363",
    "cardnexus": "https://cardnexus.app/digimon/cards/SD02-07",
    "image": "https://cardnexus.app/digimon-cards/small/SD02-07.webp?v=en"
+  }
+ },
+ {
+  "id": "ST1-01",
+  "name": {
+   "ko": "",
+   "ja": "コロモン",
+   "en": null
+  },
+  "color": "Red",
+  "colorKo": "적",
+  "type": "egg",
+  "typeKo": "디지타마",
+  "level": 2,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "진화원 효과(내 턴): 이 디지몬이 진화원을 4장 이상 가진 동안 이 디지몬의 DP +1000."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/844480",
+   "cardnexus": "https://cardnexus.app/digimon/cards/ST1-01",
+   "image": "https://cardnexus.app/digimon-cards/small/ST1-01.webp?v=en"
   }
  },
  {
@@ -10494,6 +11097,34 @@
   }
  },
  {
+  "id": "ST3-15",
+  "name": {
+   "ko": "",
+   "ja": "ホーリーフレイム",
+   "en": null
+  },
+  "color": "Yellow",
+  "colorKo": "황",
+  "type": "option",
+  "typeKo": "옵션",
+  "level": null,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "메인: 다음 상대 턴 종료 시까지 상대 디지몬 1체에 《시큐리티 어택 -3》(이 디지몬이 체크하는 시큐리티 매수 -3)을 준다.",
+   "시큐리티: 이 턴 동안 상대 디지몬 전체에 《시큐리티 어택 -1》(이 디지몬이 체크하는 시큐리티 매수 -1)을 준다."
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/844472",
+   "cardnexus": "https://cardnexus.app/digimon/cards/ST3-15",
+   "image": "https://cardnexus.app/digimon-cards/small/ST3-15.webp?v=en"
+  }
+ },
+ {
   "id": "ST3-16",
   "name": {
    "ko": "세븐 헤븐즈",
@@ -10511,9 +11142,12 @@
   "dp": null,
   "rarity": "U",
   "pack": "ST-03 헤븐즈 옐로 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 이 턴 동안 상대 디지몬 1체의 DP를 -10000.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844473",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST3-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST3-16.webp?v=en"
   }
@@ -10536,9 +11170,11 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과(내 턴): 이 디지몬이 Lv.6 이상인 동안 이 디지몬의 DP +1000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844483",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-01",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-01.webp?v=en"
   }
@@ -10561,9 +11197,11 @@
   "dp": 4000,
   "rarity": "C",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844426",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-02",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-02.webp?v=en"
   }
@@ -10586,9 +11224,11 @@
   "dp": 2000,
   "rarity": "U",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 덱 위에서 1장을 오픈한다. 그 카드가 녹색 디지몬 카드면 패에 넣는다. 남은 카드는 덱 아래에 되돌린다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844427",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-03.webp?v=en"
   }
@@ -10611,9 +11251,11 @@
   "dp": 2000,
   "rarity": "C",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 어택시 상대 디지몬에게 어택했을 때, 이 턴 동안 이 디지몬의 DP +2000."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844428",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-04",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-04.webp?v=en"
   }
@@ -10636,9 +11278,12 @@
   "dp": 5000,
   "rarity": "U",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844432",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-08",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-08.webp?v=en"
   }
@@ -10661,9 +11306,11 @@
   "dp": 7000,
   "rarity": "U",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화시: 자신의 덱 위에서 5장을 오픈한다. 그 중 Lv.6 이상의 디지몬 카드 1장을 패에 넣는다. 남은 카드는 원하는 순서로 덱 아래에 되돌린다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844434",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-10",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-10.webp?v=en"
   }
@@ -10686,9 +11333,11 @@
   "dp": 7000,
   "rarity": "R",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과(내 턴): [턴에 1회] 이 디지몬이 배틀에서 상대 디지몬만 소멸시켰을 때, 상대 시큐리티를 위에서 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844435",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-11",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-11.webp?v=en"
   }
@@ -10711,9 +11360,11 @@
   "dp": 11000,
   "rarity": "R",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화시: 다음 상대 턴 종료 시까지 상대 디지몬 1체는 어택과 블록을 할 수 없다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844436",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-12",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-12.webp?v=en"
   }
@@ -10736,9 +11387,12 @@
   "dp": 12000,
   "rarity": "SR",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "《관통》(이 디지몬이 어택한 배틀에서 상대 디지몬만 소멸시켰을 때, 이 디지몬은 시큐리티를 체크한다)",
+   "메인: 《디지버스트 2》(이 디지몬의 진화원을 2장 골라 파기하면 발휘) ・상대 디지몬 1체를 레스트시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844437",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-13",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-13.webp?v=en"
   }
@@ -10761,9 +11415,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 1체를 레스트시킨다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다. 그 후 이 카드를 패에 넣는다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844474",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-15",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-15.webp?v=en"
   }
@@ -10786,9 +11443,12 @@
   "dp": null,
   "rarity": "U",
   "pack": "ST-04 기가 그린 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 레스트 상태의 상대 디지몬 1체를 패로 되돌린다. 그 디지몬이 가진 진화원은 파기한다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844475",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST4-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST4-16.webp?v=en"
   }
@@ -10831,16 +11491,18 @@
   "colorKo": "흑",
   "type": "digimon",
   "typeKo": "디지몬",
-  "level": null,
+  "level": 3,
   "form": null,
   "playCost": null,
   "evoCost": null,
   "dp": null,
   "rarity": null,
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844438",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-02",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-02.webp?v=en"
   }
@@ -10863,9 +11525,11 @@
   "dp": 1000,
   "rarity": "U",
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844439",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-03.webp?v=en"
   }
@@ -10888,9 +11552,11 @@
   "dp": 2000,
   "rarity": "C",
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 상대 턴 종료 시 이 턴에 상대 디지몬이 한 번도 어택하지 않았다면 《1드로》(자신의 덱에서 카드를 1장 뽑는다)."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844440",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-04",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-04.webp?v=en"
   }
@@ -10906,16 +11572,18 @@
   "colorKo": "흑",
   "type": "digimon",
   "typeKo": "디지몬",
-  "level": null,
+  "level": 3,
   "form": null,
   "playCost": null,
   "evoCost": null,
   "dp": null,
   "rarity": null,
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "카드 효과 없음"
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844441",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-05",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-05.webp?v=en"
   }
@@ -10938,11 +11606,41 @@
   "dp": 5000,
   "rarity": "U",
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844444",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-08",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-08.webp?v=en"
+  }
+ },
+ {
+  "id": "ST5-11",
+  "name": {
+   "ko": "",
+   "ja": "メガドラモン",
+   "en": null
+  },
+  "color": "Black",
+  "colorKo": "흑",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [
+   "진화원 효과: 블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)"
+  ],
+  "links": {
+   "game8": "https://game8.jp/digimonalysion/844448",
+   "cardnexus": "https://cardnexus.app/digimon/cards/ST5-11",
+   "image": "https://cardnexus.app/digimon-cards/small/ST5-11.webp?v=en"
   }
  },
  {
@@ -10988,9 +11686,12 @@
   "dp": null,
   "rarity": "R",
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "상대 턴: 자신의 디지몬이 《블로커》를 사용해 레스트했을 때, 이 테이머를 레스트시켜 자신의 디지몬 1체를 액티브로 한다.",
+   "시큐리티: 이 카드를 코스트 지불 없이 등장시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844394",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-14",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-14.webp?v=en"
   }
@@ -11013,9 +11714,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 상대 디지몬 2체까지에 《퇴화 1》(상대 디지몬에 겹쳐진 카드를 위에서 1장 파기. 진화원이 없어지거나 Lv.3이 되면 더 파기할 수 없다)을 적용한다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844476",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-15",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-15.webp?v=en"
   }
@@ -11038,9 +11742,12 @@
   "dp": null,
   "rarity": null,
   "pack": "ST-05 머신 블랙 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 등장 코스트 7 이하의 상대 디지몬 1체를 소멸시킨다.",
+   "시큐리티: 이 카드의 [메인] 효과를 발휘한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844477",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST5-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST5-16.webp?v=en"
   }
@@ -11090,9 +11797,11 @@
   "dp": 2000,
   "rarity": "C",
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "진화원 효과: 어택시 《1드로》(자신의 덱에서 카드를 1장 뽑는다). 그 후 자신의 패를 1장 파기한다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844452",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-03",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-03.webp?v=en"
   }
@@ -11115,9 +11824,11 @@
   "dp": 2000,
   "rarity": "U",
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "등장시: 자신의 트래시에서 보라색 사용 코스트 1 또는 7인 옵션 카드 1장을 패로 되돌릴 수 있다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844453",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-04",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-04.webp?v=en"
   }
@@ -11140,9 +11851,12 @@
   "dp": 5000,
   "rarity": "U",
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "블로커(상대 디지몬이 어택했을 때, 이 디지몬이 액티브면 레스트해서 어택 대상을 이 디지몬으로 한다)",
+   "어택시: 메모리 -2."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844457",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-08",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-08.webp?v=en"
   }
@@ -11165,9 +11879,12 @@
   "dp": null,
   "rarity": "C",
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 자신의 디지몬 1체를 소멸시키면 Lv.4 이하의 상대 디지몬 1체를 소멸시킨다.",
+   "시큐리티: Lv.4 이하의 상대 디지몬 1체를 소멸시킨다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844478",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-15",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-15.webp?v=en"
   }
@@ -11190,9 +11907,12 @@
   "dp": null,
   "rarity": "U",
   "pack": "ST-06 베놈 바이올렛 (스타터 덱)",
-  "effect": [],
+  "effect": [
+   "메인: 자신의 트래시에서 보라색 Lv.3 디지몬 카드 1장과 보라색 Lv.4 디지몬 카드 1장을 코스트 지불 없이 등장시킬 수 있다. 이 효과로 등장한 디지몬의 [등장시] 효과는 발휘하지 않는다.",
+   "시큐리티: 자신의 트래시에서 보라색 Lv.4 이하 디지몬 카드 1장을 코스트 지불 없이 등장시킬 수 있다. 이 효과로 등장한 디지몬의 [등장시] 효과는 발휘하지 않는다."
+  ],
   "links": {
-   "game8": null,
+   "game8": "https://game8.jp/digimonalysion/844479",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST6-16",
    "image": "https://cardnexus.app/digimon-cards/small/ST6-16.webp?v=en"
   }
