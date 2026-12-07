@@ -21852,6 +21852,296 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522710",
    "note": "제목에만 '마스터 찍고' 언급, 본문에 덱 정보 없음",
    "list": null
+  },
+  {
+   "name": "궁극체 컨트롤 (홀리드라몬)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "のわーる",
+   "date": "2026-12-04",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-mega-control-magnadramon-nowaru",
+   "note": "Card Nexus 이름 '究極体コントロール ホーリードラモン', 색 표기 없음. Card Nexus 마스터 표기, 원문 Discord(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(54장). 게시일은 Card Nexus 랭크 표기(예: 마스터12/4…)에서 읽은 값(추정)",
+   "list": [
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT2-018",
+     "count": 3
+    },
+    {
+     "id": "BT2-030",
+     "count": 1
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 3
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-016",
+     "count": 3
+    },
+    {
+     "id": "BT3-019",
+     "count": 2
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 4
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    },
+    {
+     "id": "ST3-12",
+     "count": 4
+    },
+    {
+     "id": "ST3-15",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "루키 러시",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "Chemist [MDM]",
+   "date": "2026-12-06",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-rookie-rush-chemistmdm",
+   "note": "Card Nexus 이름 'Rookie Rush', 색 표기 없어 카드 구성(청·녹 카드)으로 표기, 확인 필요. Card Nexus 마스터 표기, 원문 Discord(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(54장). 게시일은 Card Nexus 랭크 표기(예: 마스터12/6…)에서 읽은 값(추정)",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-007",
+     "count": 4
+    },
+    {
+     "id": "BT1-027",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT1-065",
+     "count": 4
+    },
+    {
+     "id": "ST4-02",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-025",
+     "count": 3
+    },
+    {
+     "id": "BT2-049",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ(flower34**)",
+   "date": "2026-12-06",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522831",
+   "note": "제목 '마스터 달고 시큐컨 밧줄 수문장은 진짜 레전드 초식이네'에만 마스터 언급, 본문은 이미지와 한 줄뿐 (이미지 미확인, 덱 미확인)",
+   "list": null
+  },
+  {
+   "name": "궁컨 (덱 명칭 확인 필요)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(175.205)",
+   "date": "2026-12-06",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522864",
+   "note": "본문 확인: 일요일 7연승으로 마스터 달성, 마지막은 궁컨(정석 70%+커스텀). 초반엔 레오몬·청알리·청녹 어그로 사용 (이미지 미확인, 색 미확인)",
+   "list": null
+  },
+  {
+   "name": "'황드로' (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "황",
+   "rank": "마스터",
+   "author": "마일도(14.46)",
+   "date": "2026-12-06",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522913",
+   "note": "제목 '황드로 마스터 입갤' (본문은 소감 한 줄, 덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "궁컨 (덱 명칭 확인 필요)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "두둑(anyway61**)",
+   "date": "2026-12-06",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=522927",
+   "note": "제목 '궁컨으로만 마스터 찍었는대' (본문 이미지 미확인, 세부 덱 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(116.40)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523026",
+   "note": "제목 '드뎌 마스터다'에만 마스터 언급, 본문은 이미지 1장 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "식스타임(sixtime6**)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523060",
+   "note": "제목 '마스터 달면서 쓴 덱리', 본문에 플루토몬·리리스몬·미나 언급, 덱 코드 100732065, 덱리 스크린샷 3장 (이미지 미확인, 색 미확인, 계열은 기존 플루토몬 분류 참고)",
+   "list": null
+  },
+  {
+   "name": "여러 덱 병용 (흑 제퍼가몬·알포스브이드라몬)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ(1.236)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523120",
+   "note": "본문에 마스터 달성 이후 언급, 흑워가루몬·흑크레스가루몬 넣은 흑제퍼와 두프트몬 넣은 알포스브이드라몬 덱을 번갈아 쓴다고 함. 달성 덱은 불명확",
+   "list": null
+  },
+  {
+   "name": "시큐컨 (덱 명칭 확인 필요)",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(180.70)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523139",
+   "note": "본문 확인: 다른 갤러의 시큐컨을 참고해 없는 카드는 대체해서 마스터 (이미지 미확인, 색 미확인)",
+   "list": null
+  },
+  {
+   "name": "워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "ㅇㅇ(dnfqq1**)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523172",
+   "note": "제목 '5일차뉴비 마스터 찍은 후기+덱리', 다1까지 적알리, 이후 황워그로 전환(홀리드라몬·루체몬 혼합 언급). 덱 이미지 미확인, 계열은 기존 워그레이몬 분류 참고",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(211.106)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523381",
+   "note": "본문 '마스터 찍었는데 무슨 덱 굴릴지 고민', 달성 덱 언급 없음 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(180.182)",
+   "date": "2026-12-07",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523399",
+   "note": "제목 '마스터 달성', 본문엔 반쵸 2장 채용과 다이아 궁컨 언급만 있음 (이미지 3장 미확인)",
+   "list": null
   }
  ]
 }
