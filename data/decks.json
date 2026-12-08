@@ -22142,6 +22142,163 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523399",
    "note": "제목 '마스터 달성', 본문엔 반쵸 2장 채용과 다이아 궁컨 언급만 있음 (이미지 3장 미확인)",
    "list": null
+  },
+  {
+   "name": "케르베로스몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "anpan",
+   "date": "2026-12-04",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-cerberusmon-anpan",
+   "note": "Card Nexus 마스터 덱 (게시일은 랭크 표기 12/4로 추정)",
+   "list": [
+    {
+     "id": "ST6-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-068",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "P-017",
+     "count": 2
+    },
+    {
+     "id": "BT4-083",
+     "count": 4
+    },
+    {
+     "id": "BT4-084",
+     "count": 1
+    },
+    {
+     "id": "BT4-086",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 1
+    },
+    {
+     "id": "BT2-066",
+     "count": 1
+    },
+    {
+     "id": "BT2-111",
+     "count": 3
+    },
+    {
+     "id": "BT4-089",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 3
+    },
+    {
+     "id": "BT2-090",
+     "count": 3
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "BT3-110",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "'적알리' (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "적",
+   "rank": "마스터",
+   "author": "마일도(175.114)",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523656",
+   "note": "제목 '적알리로만 마스터 완료', 덱리 이미지 미확인",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "제셀",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523679",
+   "note": "마스터 달성 글, 덱 언급 없음 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523709",
+   "note": "마스터 달성 언급, 본인 덱은 확인 안 됨 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "마일도(211.179)",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523726",
+   "note": "본문: 주력 황색 워그레이몬, 마지막 판은 청녹러쉬로 달성 (덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "임페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(58.29)",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523748",
+   "note": "제목 '난황제드라몬으로 마스터달음', 색 미확인",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ(175.215)",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523775",
+   "note": "마스터 달성 언급. 달성 덱은 미기재 (달성 후 황제드라몬·자컨 사용)",
+   "list": null
   }
  ]
 }
