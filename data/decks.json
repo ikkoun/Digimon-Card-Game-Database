@@ -22299,6 +22299,466 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523775",
    "note": "마스터 달성 언급. 달성 덱은 미기재 (달성 후 황제드라몬·자컨 사용)",
    "list": null
+  },
+  {
+   "name": "청 알포스브이드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "ミソラ",
+   "date": "2026-11-28",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-blue-ulforceveedramon-misora",
+   "note": "Card Nexus 마스터 표기(11/28), 원문 X(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(55장). 게시일은 Card Nexus 랭크 표기에서 읽은 값(추정). 계열은 청 묶음(청·적은 1)에 맞춤",
+   "list": [
+    {
+     "id": "BT1-028",
+     "count": 3
+    },
+    {
+     "id": "BT1-029",
+     "count": 3
+    },
+    {
+     "id": "BT1-030",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 2
+    },
+    {
+     "id": "BT1-086",
+     "count": 3
+    },
+    {
+     "id": "BT2-021",
+     "count": 4
+    },
+    {
+     "id": "BT2-026",
+     "count": 4
+    },
+    {
+     "id": "BT2-028",
+     "count": 4
+    },
+    {
+     "id": "BT2-032",
+     "count": 4
+    },
+    {
+     "id": "BT2-086",
+     "count": 3
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT4-002",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 1
+    },
+    {
+     "id": "BT4-032",
+     "count": 2
+    },
+    {
+     "id": "P-011",
+     "count": 4
+    },
+    {
+     "id": "ST2-08",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬 (Pure Pluto)",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "Kyle Clements",
+   "date": "2026-11-28",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-purple-plutomon-koclem",
+   "note": "Card Nexus 마스터 표기(11/28), 원문 X(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(55장). 게시일은 Card Nexus 랭크 표기에서 읽은 값(추정). 계열은 기존 자 플루토몬 묶음에 맞춤",
+   "list": [
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 2
+    },
+    {
+     "id": "BT3-077",
+     "count": 2
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-073",
+     "count": 2
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT2-074",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 2
+    },
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 2
+    },
+    {
+     "id": "BT4-087",
+     "count": 1
+    },
+    {
+     "id": "BT3-091",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT3-096",
+     "count": 3
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "ST6-15",
+     "count": 1
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "적 루베우스드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "BABEL",
+   "date": "2026-11-29",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-red-rubeusdramon-babel",
+   "note": "Card Nexus 마스터 표기(11/29), 원문 X(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(55장). 게시일은 Card Nexus 랭크 표기에서 읽은 값(추정). 계열은 기존 적 루베우스드라몬 묶음에 맞춤",
+   "list": [
+    {
+     "id": "BT1-009",
+     "count": 3
+    },
+    {
+     "id": "BD01-02",
+     "count": 3
+    },
+    {
+     "id": "SD01-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "BD01-03",
+     "count": 2
+    },
+    {
+     "id": "ST1-06",
+     "count": 2
+    },
+    {
+     "id": "BT1-019",
+     "count": 2
+    },
+    {
+     "id": "SD01-03",
+     "count": 3
+    },
+    {
+     "id": "BD01-05",
+     "count": 2
+    },
+    {
+     "id": "SD01-04",
+     "count": 3
+    },
+    {
+     "id": "BT4-017",
+     "count": 2
+    },
+    {
+     "id": "BT3-018",
+     "count": 1
+    },
+    {
+     "id": "BD01-06",
+     "count": 2
+    },
+    {
+     "id": "SD01-05",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BD01-10",
+     "count": 2
+    },
+    {
+     "id": "SD01-06",
+     "count": 3
+    },
+    {
+     "id": "BT1-090",
+     "count": 1
+    },
+    {
+     "id": "SD01-07",
+     "count": 2
+    },
+    {
+     "id": "BT4-099",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 2
+    },
+    {
+     "id": "BT4-009",
+     "count": 3
+    },
+    {
+     "id": "BD01-01",
+     "count": 1
+    },
+    {
+     "id": "SD01-01",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "황 샤인그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "Nick Slack (Pyro Dragons)",
+   "date": "2026-11-27",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-yellow-shinegreymon-nick",
+   "note": "Card Nexus 마스터 표기(11/27), 원문 X(미확인). 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 목록은 본덱+디지타마 합산(55장). 게시일은 Card Nexus 랭크 표기에서 읽은 값(추정). 계열은 기존 같은 색 묶음에 맞춤",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT2-033",
+     "count": 4
+    },
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT2-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-017",
+     "count": 4
+    },
+    {
+     "id": "BD04-02",
+     "count": 1
+    },
+    {
+     "id": "BT4-048",
+     "count": 1
+    },
+    {
+     "id": "BT2-041",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "ST3-12",
+     "count": 4
+    },
+    {
+     "id": "BT2-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-099",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "라그나로드몬 (육성존·테이머 원샷형)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "초록이좋아",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=523990",
+   "note": "본문 확인: 다이아4~5에서 마스터, 육성존+테이머로 완전체·궁극체를 거쳐 라그나로드몬으로 원샷하는 덱. 덱 코드 100879721 (덱 이미지 미확인, 색 미확인, 계열은 판단 보류)",
+   "list": null
+  },
+  {
+   "name": "궁컨 (덱 명칭 확인 필요)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "구9",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524000",
+   "note": "본문 확인: 흑제퍼가로 플레4~5에서 궁컨에 여러 번 져 궁컨으로 갈아타 이틀 20승6패로 마스터 달성 (이미지 미확인, 색 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅅㅇㅅㅇ",
+   "date": "2026-12-08",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524032",
+   "note": "제목 '진짜 하루만에 마스터찍네', 본문에 '궁컨 개사기네' 한 줄뿐이라 달성 덱은 불명확 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "'흡수진화축 반쵸' (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(211.200)",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524367",
+   "note": "제목 '흡수진화축 반쵸로 마스터 찍었다!', 본문에 흡수진화 덱에 산해·해머스파크 추가 언급 (이미지 3장 미확인, 색 미확인)",
+   "list": null
+  },
+  {
+   "name": "'적알리' (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "적",
+   "rank": "마스터",
+   "author": "마일도(125.134)",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524369",
+   "note": "제목 '드디어 적알리로 마스터 달성했다' (본문 확인, 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "래캄",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524395",
+   "note": "제목 '마스터 달성', 본문에 플루토 상성·데드메라몬 언급만 있고 달성 덱은 미기재 (스크린샷 2장 미확인)",
+   "list": null
+  },
+  {
+   "name": "'루체벨젭아누비' (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "자",
+   "rank": "마스터",
+   "author": "이제그만",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524409",
+   "note": "제목 '루체벨젭으로 마스터 등반 겨우 완료', 본문 '자색 루체벨젭아누비' (본문 확인, 덱 이미지 미확인)",
+   "list": null
   }
  ]
 }
