@@ -17058,10 +17058,99 @@
    "color": "자",
    "rank": "마스터",
    "author": "ヴァイオラ",
-   "date": "2026-12-04",
+   "date": "2026-11-30",
    "source": "https://note.com/honest_viola3101/n/na8827acbce5d",
-   "note": "11/30 note 본인 마스터 달성, 레시피가 이미지라 전체 구성 미확인",
-   "list": null
+   "note": "11/30 note 본인 마스터 달성. 카드 목록은 Card Nexus에서 확인",
+   "list": [
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    },
+    {
+     "id": "BT2-067",
+     "count": 2
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-077",
+     "count": 2
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 2
+    },
+    {
+     "id": "BT3-088",
+     "count": 2
+    },
+    {
+     "id": "BT3-096",
+     "count": 2
+    },
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT4-087",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 3
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "P-027",
+     "count": 3
+    },
+    {
+     "id": "ST6-03",
+     "count": 4
+    },
+    {
+     "id": "ST6-06",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "ST6-15",
+     "count": 1
+    },
+    {
+     "id": "ST6-16",
+     "count": 2
+    }
+   ]
   },
   {
    "name": "'황드로' (덱 명칭 확인 필요)",
@@ -22758,6 +22847,1838 @@
    "date": "2026-12-09",
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524409",
    "note": "제목 '루체벨젭으로 마스터 등반 겨우 완료', 본문 '자색 루체벨젭아누비' (본문 확인, 덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "청녹 루키 러시",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "RavenousSix",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-green-aggro-ravenoussix",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Card Nexus 덱 유형 기준 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 3
+    },
+    {
+     "id": "BT1-003",
+     "count": 2
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "ST2-02",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-030",
+     "count": 3
+    },
+    {
+     "id": "BT4-050",
+     "count": 2
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-024",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 마스티몬·아누비몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "Haseo",
+   "date": "2026-12-05",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-mastemon-haseo",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 3
+    },
+    {
+     "id": "BT3-079",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "ST6-03",
+     "count": 2
+    },
+    {
+     "id": "BT3-083",
+     "count": 3
+    },
+    {
+     "id": "BT2-074",
+     "count": 3
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-087",
+     "count": 4
+    },
+    {
+     "id": "BT3-090",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "BT2-108",
+     "count": 1
+    },
+    {
+     "id": "ST6-16",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "chrispy77",
+   "date": "2026-12-08",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-plutomon-chrispy77",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-076",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "ST6-03",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "BT4-081",
+     "count": 4
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 4
+    },
+    {
+     "id": "BT4-111",
+     "count": 2
+    },
+    {
+     "id": "BT2-109",
+     "count": 1
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "4색 청 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "다색",
+   "rank": "마스터",
+   "author": "gu_474",
+   "date": "2026-12-07",
+   "source": "https://x.com/gu_474/status/2129901674177478800",
+   "note": "Card Nexus 마스터 표기(작성자 gu_474 / nanasakura70), 원문 X 직접 확인 안 함",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-007",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "ST2-02",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT4-036",
+     "count": 4
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "SD02-07",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "흑 궁극체 컨트롤",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "イノ",
+   "date": "2026-12-06",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-black-mega-control-matataimoto",
+   "note": "Card Nexus 마스터 표기, 색은 Card Nexus 이름 기준(청 카드 포함). 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT2-060",
+     "count": 2
+    },
+    {
+     "id": "ST5-10",
+     "count": 4
+    },
+    {
+     "id": "BT2-061",
+     "count": 4
+    },
+    {
+     "id": "P-015",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 3
+    },
+    {
+     "id": "BT2-065",
+     "count": 4
+    },
+    {
+     "id": "BT2-066",
+     "count": 4
+    },
+    {
+     "id": "BT3-075",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 4
+    },
+    {
+     "id": "BT3-112",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "ST2-15",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "흑 제파가몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "kaiware__San",
+   "date": "2026-12-07",
+   "source": "https://x.com/kaiware__San/status/2129914280942481638",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열은 기존 흑 제파가몬 묶음에 맞춤",
+   "list": [
+    {
+     "id": "BT2-005",
+     "count": 1
+    },
+    {
+     "id": "BD03-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-054",
+     "count": 3
+    },
+    {
+     "id": "BD03-03",
+     "count": 4
+    },
+    {
+     "id": "ST5-03",
+     "count": 2
+    },
+    {
+     "id": "ST5-04",
+     "count": 4
+    },
+    {
+     "id": "BT2-058",
+     "count": 4
+    },
+    {
+     "id": "BD03-04",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 4
+    },
+    {
+     "id": "BT2-061",
+     "count": 2
+    },
+    {
+     "id": "BD03-05",
+     "count": 4
+    },
+    {
+     "id": "BD02-06",
+     "count": 3
+    },
+    {
+     "id": "BT4-072",
+     "count": 1
+    },
+    {
+     "id": "BD03-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BD03-08",
+     "count": 3
+    },
+    {
+     "id": "BT2-089",
+     "count": 2
+    },
+    {
+     "id": "BT4-109",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "흑 제파가몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "taso_Duxelle",
+   "date": "2026-12-07",
+   "source": "https://x.com/taso_Duxelle/status/2129910679851458894",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열은 기존 흑 제파가몬 묶음에 맞춤",
+   "list": [
+    {
+     "id": "BT2-005",
+     "count": 1
+    },
+    {
+     "id": "BD03-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-055",
+     "count": 4
+    },
+    {
+     "id": "BD03-03",
+     "count": 4
+    },
+    {
+     "id": "ST5-03",
+     "count": 4
+    },
+    {
+     "id": "BT4-067",
+     "count": 2
+    },
+    {
+     "id": "BD03-04",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 4
+    },
+    {
+     "id": "BT2-061",
+     "count": 3
+    },
+    {
+     "id": "BD03-05",
+     "count": 3
+    },
+    {
+     "id": "BD02-06",
+     "count": 2
+    },
+    {
+     "id": "BT4-072",
+     "count": 1
+    },
+    {
+     "id": "BT2-066",
+     "count": 1
+    },
+    {
+     "id": "BD03-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT3-095",
+     "count": 3
+    },
+    {
+     "id": "BD03-08",
+     "count": 3
+    },
+    {
+     "id": "BT4-109",
+     "count": 2
+    },
+    {
+     "id": "BT3-105",
+     "count": 1
+    },
+    {
+     "id": "BT3-106",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "청녹 저코스트 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "うぃんど",
+   "date": "2026-12-06",
+   "source": "https://x.com/windman8181/status/2129469818101481586",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열·덱 이름은 Claude 판단",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 2
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-030",
+     "count": 4
+    },
+    {
+     "id": "BT1-035",
+     "count": 4
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT3-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST4-14",
+     "count": 4
+    },
+    {
+     "id": "ST4-15",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "フジだむ",
+   "date": "2026-12-06",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-blue-yukinamon-p950611hobby",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 3
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "BD02-03",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 1
+    },
+    {
+     "id": "BT1-044",
+     "count": 1
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT3-021",
+     "count": 1
+    },
+    {
+     "id": "BT3-023",
+     "count": 2
+    },
+    {
+     "id": "BT3-030",
+     "count": 1
+    },
+    {
+     "id": "BT3-093",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 1
+    },
+    {
+     "id": "P-004",
+     "count": 2
+    },
+    {
+     "id": "SD02-01",
+     "count": 2
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 2
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬+메탈가루루몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Xelda0402",
+   "date": "2026-12-07",
+   "source": "https://x.com/Xelda0402/status/2129942435241636338",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열·덱 이름은 Claude 판단",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 1
+    },
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT1-036",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 2
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "BT1-044",
+     "count": 3
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "녹 니드호그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Shiwun:Tan",
+   "date": "2026-12-07",
+   "source": "https://x.com/ShiwunTan/status/2129880991347147058",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열·덱 이름은 Claude 판단",
+   "list": [
+    {
+     "id": "BD01-09",
+     "count": 2
+    },
+    {
+     "id": "BT1-064",
+     "count": 2
+    },
+    {
+     "id": "BT1-071",
+     "count": 3
+    },
+    {
+     "id": "BT1-072",
+     "count": 2
+    },
+    {
+     "id": "BT1-080",
+     "count": 1
+    },
+    {
+     "id": "BT1-089",
+     "count": 3
+    },
+    {
+     "id": "BT1-110",
+     "count": 1
+    },
+    {
+     "id": "BT2-042",
+     "count": 3
+    },
+    {
+     "id": "BT2-043",
+     "count": 4
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-057",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 1
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-053",
+     "count": 2
+    },
+    {
+     "id": "BT4-059",
+     "count": 2
+    },
+    {
+     "id": "BT4-062",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "ST4-01",
+     "count": 4
+    },
+    {
+     "id": "ST4-04",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    },
+    {
+     "id": "ST4-11",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "maguro0824",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-mono-blue-yukinamon-maguro0824",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일 확인 안 됨",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 2
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "BD02-03",
+     "count": 2
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT1-044",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "SD02-01",
+     "count": 3
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 1
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "녹 니드호그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "yEXV7bppc3pSFa3",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-mono-green-nidhoggmon-yexv7bppc3psfa3",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일 확인 안 됨",
+   "list": [
+    {
+     "id": "BD01-09",
+     "count": 1
+    },
+    {
+     "id": "BD04-06",
+     "count": 1
+    },
+    {
+     "id": "BT1-064",
+     "count": 4
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-089",
+     "count": 3
+    },
+    {
+     "id": "BT2-004",
+     "count": 4
+    },
+    {
+     "id": "BT2-042",
+     "count": 4
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-047",
+     "count": 4
+    },
+    {
+     "id": "BT3-050",
+     "count": 4
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-058",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-052",
+     "count": 2
+    },
+    {
+     "id": "BT4-059",
+     "count": 4
+    },
+    {
+     "id": "BT4-062",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST4-01",
+     "count": 1
+    },
+    {
+     "id": "ST4-08",
+     "count": 3
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "적 루베우스드라몬+듀크몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "kamoyamakeisuke",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-mono-red-rubeusdramon-gallantmon-kamoyamakeisuke",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD01-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-009",
+     "count": 2
+    },
+    {
+     "id": "BD01-02",
+     "count": 4
+    },
+    {
+     "id": "SD01-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "BD01-03",
+     "count": 3
+    },
+    {
+     "id": "SD01-03",
+     "count": 4
+    },
+    {
+     "id": "BD01-05",
+     "count": 4
+    },
+    {
+     "id": "SD01-04",
+     "count": 4
+    },
+    {
+     "id": "BT3-018",
+     "count": 1
+    },
+    {
+     "id": "BT2-020",
+     "count": 2
+    },
+    {
+     "id": "BD01-06",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BD01-10",
+     "count": 3
+    },
+    {
+     "id": "SD01-06",
+     "count": 4
+    },
+    {
+     "id": "BT1-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-099",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "적 루베우스드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "haduki_aoi",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-mono-red-rubeusdramon-hadukiaoi",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD01-01",
+     "count": 4
+    },
+    {
+     "id": "BT1-009",
+     "count": 2
+    },
+    {
+     "id": "BT4-009",
+     "count": 2
+    },
+    {
+     "id": "BD01-02",
+     "count": 4
+    },
+    {
+     "id": "ST1-03",
+     "count": 2
+    },
+    {
+     "id": "SD01-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "BD01-03",
+     "count": 3
+    },
+    {
+     "id": "ST1-06",
+     "count": 2
+    },
+    {
+     "id": "SD01-03",
+     "count": 4
+    },
+    {
+     "id": "BD01-05",
+     "count": 3
+    },
+    {
+     "id": "SD01-04",
+     "count": 4
+    },
+    {
+     "id": "BT4-017",
+     "count": 2
+    },
+    {
+     "id": "BD01-06",
+     "count": 3
+    },
+    {
+     "id": "SD01-05",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BD01-10",
+     "count": 2
+    },
+    {
+     "id": "SD01-06",
+     "count": 3
+    },
+    {
+     "id": "SD01-07",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "자 베르제브몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "ganba0a",
+   "date": "2026-12-07",
+   "source": "https://x.com/ganba0a/status/2129870268973887843",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 계열은 Claude 판단",
+   "list": [
+    {
+     "id": "BT4-006",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 3
+    },
+    {
+     "id": "BT2-068",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 3
+    },
+    {
+     "id": "BT2-072",
+     "count": 4
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT4-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-077",
+     "count": 3
+    },
+    {
+     "id": "BT2-080",
+     "count": 2
+    },
+    {
+     "id": "BT2-111",
+     "count": 2
+    },
+    {
+     "id": "BT4-089",
+     "count": 2
+    },
+    {
+     "id": "BT3-096",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 3
+    },
+    {
+     "id": "BT4-111",
+     "count": 2
+    },
+    {
+     "id": "BT2-109",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    },
+    {
+     "id": "BT2-110",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 메탈가루루몬 (네일본)",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "pakoneko13579_g",
+   "date": "2026-12-07",
+   "source": "https://x.com/pakoneko13579_g/status/2129957540264075309",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 덱 코드 100802210. 계열·덱 이름은 Claude 판단",
+   "list": [
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 4
+    },
+    {
+     "id": "BT3-077",
+     "count": 3
+    },
+    {
+     "id": "BT2-070",
+     "count": 3
+    },
+    {
+     "id": "ST6-05",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 3
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "BT2-074",
+     "count": 1
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT2-075",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-087",
+     "count": 1
+    },
+    {
+     "id": "P-027",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 3
+    },
+    {
+     "id": "BT2-110",
+     "count": 4
+    },
+    {
+     "id": "ST6-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬 (옵션 컨트롤)",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "noginogi191031",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-purple-plutomon-option-control-noginogi191031",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 1
+    },
+    {
+     "id": "ST6-03",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-084",
+     "count": 1
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-086",
+     "count": 4
+    },
+    {
+     "id": "BT3-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT3-096",
+     "count": 4
+    },
+    {
+     "id": "BT2-090",
+     "count": 1
+    },
+    {
+     "id": "BT4-111",
+     "count": 3
+    },
+    {
+     "id": "BT3-110",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 홀리엔젤몬·홀리드라몬 컨트롤",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "Kkrs0832",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-yellow-magnaangemon-magnadramon-control-kkrs0832",
+   "note": "Card Nexus 마스터 표기. 계열·덱 이름은 Claude 판단. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-001",
+     "count": 4
+    },
+    {
+     "id": "BT1-011",
+     "count": 4
+    },
+    {
+     "id": "BT4-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT4-043",
+     "count": 4
+    },
+    {
+     "id": "BT1-057",
+     "count": 2
+    },
+    {
+     "id": "BT4-044",
+     "count": 2
+    },
+    {
+     "id": "BT1-060",
+     "count": 4
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 3
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST3-12",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 4
+    },
+    {
+     "id": "BT4-100",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "BT2-098",
+     "count": 2
+    },
+    {
+     "id": "ST3-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "shizuka200006",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-yellow-wargreymon-shizuka200006",
+   "note": "Card Nexus 마스터 표기. 덱 코드 100770138. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 2
+    },
+    {
+     "id": "BT3-003",
+     "count": 3
+    },
+    {
+     "id": "BT1-045",
+     "count": 2
+    },
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 1
+    },
+    {
+     "id": "BT3-033",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT4-104",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 1
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "ST3-09",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "여러 덱 병용 (자 플루토몬·황 워그레이몬)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(111.118)",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524555",
+   "note": "다이아에서 덱을 바꿔 마스터. 어느 덱으로 달성했는지 불명확 (이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "알포스브이드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "Parvati",
+   "date": "2026-12-10",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524651",
+   "note": "'알포스로 마스터' (본문 확인, 덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "ㅇㅇ(protein52**)",
+   "date": "2026-12-10",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524658",
+   "note": "제목 '청녹비트 마스터' (본문 확인, 덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "마일도(121.159)",
+   "date": "2026-12-10",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524674",
+   "note": "본계정 마스터 언급(부계정 녹레오 등반 글), 달성 덱 미기재",
+   "list": null
+  },
+  {
+   "name": "적황 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "적황",
+   "rank": "마스터",
+   "author": "ㅇㅇ(proverb48**)",
+   "date": "2026-12-10",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524691",
+   "note": "'어그로로 마스터' (본문 확인, 덱 이미지 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "비고정닉(southern58**)",
+   "date": "2026-12-10",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524836",
+   "note": "마스터 달성 글, 덱 명칭 없음 (이미지 미확인)",
    "list": null
   }
  ]
