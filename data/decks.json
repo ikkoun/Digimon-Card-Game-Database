@@ -24680,6 +24680,6986 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524836",
    "note": "마스터 달성 글, 덱 명칭 없음 (이미지 미확인)",
    "list": null
+  },
+  {
+   "name": "흑 밀레니엄몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "Sparrow",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-black-millenniummon-sparrow",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101061955. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD03-03",
+     "count": 3
+    },
+    {
+     "id": "BD03-04",
+     "count": 3
+    },
+    {
+     "id": "BD03-07",
+     "count": 3
+    },
+    {
+     "id": "BD03-08",
+     "count": 3
+    },
+    {
+     "id": "BT2-054",
+     "count": 4
+    },
+    {
+     "id": "BT2-055",
+     "count": 2
+    },
+    {
+     "id": "BT2-061",
+     "count": 4
+    },
+    {
+     "id": "BT2-066",
+     "count": 1
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT2-089",
+     "count": 1
+    },
+    {
+     "id": "BT2-106",
+     "count": 1
+    },
+    {
+     "id": "BT3-005",
+     "count": 1
+    },
+    {
+     "id": "BT3-071",
+     "count": 1
+    },
+    {
+     "id": "BT3-072",
+     "count": 1
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BT3-095",
+     "count": 2
+    },
+    {
+     "id": "BT3-106",
+     "count": 1
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT4-066",
+     "count": 3
+    },
+    {
+     "id": "BT4-109",
+     "count": 1
+    },
+    {
+     "id": "ST5-01",
+     "count": 4
+    },
+    {
+     "id": "ST5-03",
+     "count": 2
+    },
+    {
+     "id": "ST5-04",
+     "count": 2
+    },
+    {
+     "id": "ST5-08",
+     "count": 4
+    },
+    {
+     "id": "ST5-09",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "청 임페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "bladespk",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-imperialdramon-bladespk",
+   "note": "Card Nexus 마스터 표기. 색은 Card Nexus 색 표기(제목은 청녹). 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT1-003",
+     "count": 1
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT2-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 1
+    },
+    {
+     "id": "BT1-030",
+     "count": 2
+    },
+    {
+     "id": "BT4-024",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-025",
+     "count": 1
+    },
+    {
+     "id": "ST2-07",
+     "count": 3
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-027",
+     "count": 3
+    },
+    {
+     "id": "BT3-055",
+     "count": 4
+    },
+    {
+     "id": "BT3-031",
+     "count": 4
+    },
+    {
+     "id": "BT4-062",
+     "count": 1
+    },
+    {
+     "id": "BT3-093",
+     "count": 3
+    },
+    {
+     "id": "BT1-089",
+     "count": 1
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "청 미라지가오가몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "ちゅん",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-miragegaogamon-chun",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101084687. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-02",
+     "count": 2
+    },
+    {
+     "id": "BD02-04",
+     "count": 3
+    },
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT3-040",
+     "count": 1
+    },
+    {
+     "id": "BT4-023",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 4
+    },
+    {
+     "id": "BT4-027",
+     "count": 1
+    },
+    {
+     "id": "BT4-032",
+     "count": 2
+    },
+    {
+     "id": "BT4-035",
+     "count": 4
+    },
+    {
+     "id": "BT4-093",
+     "count": 4
+    },
+    {
+     "id": "BT4-103",
+     "count": 1
+    },
+    {
+     "id": "SD02-02",
+     "count": 2
+    },
+    {
+     "id": "SD02-03",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-08",
+     "count": 2
+    },
+    {
+     "id": "ST2-10",
+     "count": 1
+    },
+    {
+     "id": "ST2-12",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Flash.exe has Stopped",
+   "date": "2026-12-11",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-yukinamon-flashexe",
+   "note": "Card Nexus 마스터 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 3
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT1-044",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "SD02-01",
+     "count": 2
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 1
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-07",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 3
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "IsseiRedDemon",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-yukinamon-isseireddemon",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101097778. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "ST2-02",
+     "count": 1
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BD02-03",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 2
+    },
+    {
+     "id": "SD02-03",
+     "count": 3
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 3
+    },
+    {
+     "id": "BT4-032",
+     "count": 2
+    },
+    {
+     "id": "BD02-05",
+     "count": 3
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "SD02-06",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Snow Toad",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-blue-yukinamon-snow-toad",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101063451. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 1
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT1-038",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "ST2-10",
+     "count": 3
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 3
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Gofences",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-green-vegetation-gofences",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101053962. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-004",
+     "count": 4
+    },
+    {
+     "id": "BT2-042",
+     "count": 1
+    },
+    {
+     "id": "BT1-064",
+     "count": 4
+    },
+    {
+     "id": "BT4-052",
+     "count": 1
+    },
+    {
+     "id": "BT3-046",
+     "count": 2
+    },
+    {
+     "id": "BT2-043",
+     "count": 2
+    },
+    {
+     "id": "BT1-067",
+     "count": 2
+    },
+    {
+     "id": "ST4-03",
+     "count": 3
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT3-048",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-052",
+     "count": 2
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT4-059",
+     "count": 1
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT2-049",
+     "count": 2
+    },
+    {
+     "id": "P-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 1
+    },
+    {
+     "id": "BT4-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "메가 Zoo",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "흑적",
+   "rank": "마스터",
+   "author": "Billy (BWinters)",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-megazoo-billy",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101090344. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-023",
+     "count": 2
+    },
+    {
+     "id": "BT4-018",
+     "count": 2
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT2-018",
+     "count": 4
+    },
+    {
+     "id": "BT2-019",
+     "count": 1
+    },
+    {
+     "id": "BT2-039",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 1
+    },
+    {
+     "id": "BT2-049",
+     "count": 3
+    },
+    {
+     "id": "BT3-072",
+     "count": 3
+    },
+    {
+     "id": "BT2-064",
+     "count": 1
+    },
+    {
+     "id": "BT4-073",
+     "count": 2
+    },
+    {
+     "id": "BT2-066",
+     "count": 2
+    },
+    {
+     "id": "ST5-13",
+     "count": 1
+    },
+    {
+     "id": "BT2-112",
+     "count": 1
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 2
+    },
+    {
+     "id": "ST2-15",
+     "count": 3
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "메가 Zoo",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "흑적",
+   "rank": "마스터",
+   "author": "Kagemaru656",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-megazoo-kagemaru656",
+   "note": "Card Nexus 마스터 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT2-018",
+     "count": 4
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT2-066",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT4-018",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 2
+    },
+    {
+     "id": "ST2-15",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 아누비몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "LONEY_Pronoun- ho3",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-anubismon-loney",
+   "note": "Card Nexus 마스터 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-007",
+     "count": 1
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT3-076",
+     "count": 2
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "ST6-03",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT2-074",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 3
+    },
+    {
+     "id": "BT3-085",
+     "count": 2
+    },
+    {
+     "id": "BT4-083",
+     "count": 1
+    },
+    {
+     "id": "BD02-07",
+     "count": 2
+    },
+    {
+     "id": "BT3-088",
+     "count": 3
+    },
+    {
+     "id": "BT4-087",
+     "count": 4
+    },
+    {
+     "id": "BT3-096",
+     "count": 2
+    },
+    {
+     "id": "BT4-097",
+     "count": 4
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "BT2-108",
+     "count": 3
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 마스티몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "Mizuki",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-mastemon-mizuki",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101058694. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 3
+    },
+    {
+     "id": "BT3-079",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 3
+    },
+    {
+     "id": "ST6-03",
+     "count": 2
+    },
+    {
+     "id": "BT3-083",
+     "count": 3
+    },
+    {
+     "id": "BT2-074",
+     "count": 3
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-087",
+     "count": 3
+    },
+    {
+     "id": "BT3-090",
+     "count": 2
+    },
+    {
+     "id": "BT2-081",
+     "count": 1
+    },
+    {
+     "id": "BT2-083",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "ST6-15",
+     "count": 1
+    },
+    {
+     "id": "BT2-108",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "Alyssa",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-plutomon-alyssa",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101086663. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 1
+    },
+    {
+     "id": "BT4-079",
+     "count": 3
+    },
+    {
+     "id": "BT3-077",
+     "count": 1
+    },
+    {
+     "id": "BT2-068",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-072",
+     "count": 4
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 2
+    },
+    {
+     "id": "BT4-083",
+     "count": 2
+    },
+    {
+     "id": "BT3-088",
+     "count": 2
+    },
+    {
+     "id": "BT4-086",
+     "count": 2
+    },
+    {
+     "id": "BT3-091",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "BT3-110",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "むっくゆ",
+   "date": "2026-12-09",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-purple-plutomon-mukkuyu",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101003105. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-076",
+     "count": 2
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 4
+    },
+    {
+     "id": "BT3-110",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 2
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT4-111",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "P-027",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "적 라그나로드몬",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "적",
+   "rank": "마스터",
+   "author": "岸波白野",
+   "date": "2026-12-09",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-red-ragnaloardmon-kishinami",
+   "note": "Card Nexus 마스터 표기. 덱 코드 100916047. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-001",
+     "count": 4
+    },
+    {
+     "id": "BT3-007",
+     "count": 4
+    },
+    {
+     "id": "BT3-008",
+     "count": 4
+    },
+    {
+     "id": "ST1-03",
+     "count": 4
+    },
+    {
+     "id": "BT3-010",
+     "count": 4
+    },
+    {
+     "id": "ST1-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-013",
+     "count": 4
+    },
+    {
+     "id": "BT4-015",
+     "count": 3
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT1-085",
+     "count": 2
+    },
+    {
+     "id": "ST1-14",
+     "count": 2
+    },
+    {
+     "id": "ST1-15",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "라그나로드몬 컨트롤",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "흑적",
+   "rank": "마스터",
+   "author": "Lorthanor",
+   "date": "2026-12-11",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-red-ragnaloardmon-lorthanor",
+   "note": "Card Nexus 마스터 표기. 이름은 적 라그나로드몬, 카드 구성(흑·적)으로 색 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-085",
+     "count": 2
+    },
+    {
+     "id": "BT2-054",
+     "count": 4
+    },
+    {
+     "id": "BT2-057",
+     "count": 4
+    },
+    {
+     "id": "BT2-063",
+     "count": 4
+    },
+    {
+     "id": "BT3-005",
+     "count": 4
+    },
+    {
+     "id": "BT3-008",
+     "count": 4
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT3-062",
+     "count": 4
+    },
+    {
+     "id": "BT3-064",
+     "count": 4
+    },
+    {
+     "id": "BT3-069",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "P-013",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "적 라그나로드몬",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "적",
+   "rank": "마스터",
+   "author": "楠裕",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-red-ragnaloardmon-nanyu",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101051250. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-001",
+     "count": 4
+    },
+    {
+     "id": "BT1-009",
+     "count": 4
+    },
+    {
+     "id": "BT3-008",
+     "count": 4
+    },
+    {
+     "id": "ST1-03",
+     "count": 4
+    },
+    {
+     "id": "BT3-010",
+     "count": 2
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "ST1-06",
+     "count": 4
+    },
+    {
+     "id": "ST1-07",
+     "count": 2
+    },
+    {
+     "id": "BT3-013",
+     "count": 3
+    },
+    {
+     "id": "BT4-015",
+     "count": 3
+    },
+    {
+     "id": "BT4-017",
+     "count": 2
+    },
+    {
+     "id": "BT3-016",
+     "count": 3
+    },
+    {
+     "id": "BT3-072",
+     "count": 3
+    },
+    {
+     "id": "BT3-019",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "ST1-12",
+     "count": 1
+    },
+    {
+     "id": "BT1-085",
+     "count": 2
+    },
+    {
+     "id": "BT4-099",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "적황 시큐리티 컨트롤",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "황적",
+   "rank": "마스터",
+   "author": "TJЯ",
+   "date": "2026-12-11",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-red-yellow-security-tjr",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101078831. 게시일은 Card Nexus 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-060",
+     "count": 3
+    },
+    {
+     "id": "BT1-061",
+     "count": 2
+    },
+    {
+     "id": "BT1-063",
+     "count": 1
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT1-107",
+     "count": 4
+    },
+    {
+     "id": "BT2-018",
+     "count": 1
+    },
+    {
+     "id": "BT2-034",
+     "count": 3
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 1
+    },
+    {
+     "id": "BT2-093",
+     "count": 2
+    },
+    {
+     "id": "BT2-097",
+     "count": 1
+    },
+    {
+     "id": "BT2-098",
+     "count": 4
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-011",
+     "count": 3
+    },
+    {
+     "id": "BT3-098",
+     "count": 1
+    },
+    {
+     "id": "BT4-048",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-100",
+     "count": 2
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "ST1-12",
+     "count": 3
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST3-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황자 시큐리티 컨트롤",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "황자",
+   "rank": "마스터",
+   "author": "ぬい",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-security-control-nui",
+   "note": "Card Nexus 마스터 표기. 색 표기 없어 카드 구성으로 판단(확인 필요). 덱 코드 101076017. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-001",
+     "count": 4
+    },
+    {
+     "id": "BT1-011",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "BD01-08",
+     "count": 1
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-087",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 4
+    },
+    {
+     "id": "BT4-097",
+     "count": 4
+    },
+    {
+     "id": "BT4-100",
+     "count": 4
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "BT4-106",
+     "count": 2
+    },
+    {
+     "id": "BT2-098",
+     "count": 4
+    },
+    {
+     "id": "BT1-107",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    },
+    {
+     "id": "BT2-110",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "흑 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "hitori",
+   "date": "2026-12-11",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-yellow-black-wargreymon-hitori",
+   "note": "Card Nexus 이름은 '黄/黒ウォーグレイモン'이나 카드 목록은 흑 카드 위주라 흑으로 표기(확인 필요). 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD03-01",
+     "count": 2
+    },
+    {
+     "id": "BD03-03",
+     "count": 4
+    },
+    {
+     "id": "BD03-04",
+     "count": 4
+    },
+    {
+     "id": "BD03-05",
+     "count": 1
+    },
+    {
+     "id": "BD03-07",
+     "count": 3
+    },
+    {
+     "id": "BD03-08",
+     "count": 4
+    },
+    {
+     "id": "BT2-005",
+     "count": 3
+    },
+    {
+     "id": "BT2-054",
+     "count": 4
+    },
+    {
+     "id": "BT2-055",
+     "count": 4
+    },
+    {
+     "id": "BT2-057",
+     "count": 4
+    },
+    {
+     "id": "BT2-058",
+     "count": 2
+    },
+    {
+     "id": "BT2-061",
+     "count": 4
+    },
+    {
+     "id": "BT2-063",
+     "count": 4
+    },
+    {
+     "id": "BT2-065",
+     "count": 3
+    },
+    {
+     "id": "BT2-089",
+     "count": 3
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT4-090",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "황 오메가몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "Malfuin",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-yellow-omnimon-malfuin",
+   "note": "Card Nexus 마스터 표기. 페이지 제목은 黒赤이나 카드 목록은 황 위주라 황으로 표기(확인 필요). 덱 코드 101100863. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-006",
+     "count": 4
+    },
+    {
+     "id": "BT1-052",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 4
+    },
+    {
+     "id": "BT1-107",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 3
+    },
+    {
+     "id": "BT2-039",
+     "count": 2
+    },
+    {
+     "id": "BT2-087",
+     "count": 2
+    },
+    {
+     "id": "BT3-003",
+     "count": 1
+    },
+    {
+     "id": "BT3-033",
+     "count": 4
+    },
+    {
+     "id": "BT3-034",
+     "count": 2
+    },
+    {
+     "id": "BT3-036",
+     "count": 4
+    },
+    {
+     "id": "BT3-040",
+     "count": 4
+    },
+    {
+     "id": "BT3-102",
+     "count": 3
+    },
+    {
+     "id": "BT4-036",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-105",
+     "count": 2
+    },
+    {
+     "id": "P-005",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "kor6218",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-yellow-wargreymon-kor6218",
+   "note": "Card Nexus 마스터 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-049",
+     "count": 3
+    },
+    {
+     "id": "BT1-057",
+     "count": 2
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "BT2-034",
+     "count": 3
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 2
+    },
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT4-104",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "ST3-02",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "ST3-09",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "weakling",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/d-yellow-wargreymon-weakling",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101095306. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-02",
+     "count": 1
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 3
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "ST3-02",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬/카오스몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Cristian Perez",
+   "date": "2026-12-06",
+   "source": "https://cardnexus.app/ja/digimon/decks/f-green-nidhoggmon-chaosmon-cristianperez",
+   "note": "Card Nexus 마스터 표기. 덱 코드 100709690. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-004",
+     "count": 2
+    },
+    {
+     "id": "BT2-004",
+     "count": 2
+    },
+    {
+     "id": "ST4-01",
+     "count": 1
+    },
+    {
+     "id": "BT2-042",
+     "count": 2
+    },
+    {
+     "id": "BT4-051",
+     "count": 3
+    },
+    {
+     "id": "BT4-052",
+     "count": 3
+    },
+    {
+     "id": "BT3-046",
+     "count": 2
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "BT4-053",
+     "count": 2
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-074",
+     "count": 2
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT4-059",
+     "count": 2
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT2-048",
+     "count": 2
+    },
+    {
+     "id": "BT1-080",
+     "count": 1
+    },
+    {
+     "id": "P-025",
+     "count": 1
+    },
+    {
+     "id": "ST4-13",
+     "count": 1
+    },
+    {
+     "id": "BT4-062",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "BT1-089",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "황 천사 (세라피몬 계열)",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "暇サイクル",
+   "date": "2026-12-09",
+   "source": "https://note.com/hima_cycle/n/n2a3c17d3eacd",
+   "note": "Card Nexus 마스터 표기(원문 note, 직접 확인 안 함). 덱 코드 100288217. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-003",
+     "count": 3
+    },
+    {
+     "id": "BT1-006",
+     "count": 2
+    },
+    {
+     "id": "BT3-034",
+     "count": 4
+    },
+    {
+     "id": "BT2-034",
+     "count": 4
+    },
+    {
+     "id": "P-005",
+     "count": 1
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "BT3-036",
+     "count": 4
+    },
+    {
+     "id": "ST3-09",
+     "count": 4
+    },
+    {
+     "id": "BT1-060",
+     "count": 4
+    },
+    {
+     "id": "ST3-10",
+     "count": 1
+    },
+    {
+     "id": "BT2-039",
+     "count": 1
+    },
+    {
+     "id": "BT1-062",
+     "count": 1
+    },
+    {
+     "id": "BT1-063",
+     "count": 3
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT4-097",
+     "count": 4
+    },
+    {
+     "id": "BT2-098",
+     "count": 4
+    },
+    {
+     "id": "ST3-16",
+     "count": 4
+    },
+    {
+     "id": "BT4-111",
+     "count": 1
+    },
+    {
+     "id": "BD04-10",
+     "count": 1
+    },
+    {
+     "id": "BT2-110",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "궁극체 컨트롤 (5색)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "5색",
+   "rank": "마스터",
+   "author": "kuroihasu_hasu",
+   "date": "2026-12-05",
+   "source": "https://x.com/kuroihasu_hasu/status/2129031951088841064",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT4-018",
+     "count": 1
+    },
+    {
+     "id": "BT3-016",
+     "count": 3
+    },
+    {
+     "id": "BT2-018",
+     "count": 3
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-060",
+     "count": 2
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT2-064",
+     "count": 3
+    },
+    {
+     "id": "BT2-066",
+     "count": 2
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST2-15",
+     "count": 1
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "흑적 궁극체 컨트롤",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "흑적",
+   "rank": "마스터",
+   "author": "nemeloss",
+   "date": "2026-12-06",
+   "source": "https://x.com/nemeloss/status/2129484022799872008",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT2-018",
+     "count": 3
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 2
+    },
+    {
+     "id": "BT2-065",
+     "count": 3
+    },
+    {
+     "id": "BT2-066",
+     "count": 4
+    },
+    {
+     "id": "BT2-079",
+     "count": 1
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-019",
+     "count": 2
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 3
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 4
+    },
+    {
+     "id": "BT4-073",
+     "count": 3
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-096",
+     "count": 4
+    },
+    {
+     "id": "ST2-15",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    },
+    {
+     "id": "ST5-14",
+     "count": 2
+    },
+    {
+     "id": "ST5-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "흑 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "tnxtft",
+   "date": "2026-12-06",
+   "source": "https://x.com/tnxtft/status/2129680450730053752",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT2-005",
+     "count": 4
+    },
+    {
+     "id": "ST5-01",
+     "count": 1
+    },
+    {
+     "id": "BT2-052",
+     "count": 2
+    },
+    {
+     "id": "BD03-03",
+     "count": 2
+    },
+    {
+     "id": "BT2-055",
+     "count": 4
+    },
+    {
+     "id": "BT3-061",
+     "count": 2
+    },
+    {
+     "id": "ST5-03",
+     "count": 1
+    },
+    {
+     "id": "ST5-04",
+     "count": 2
+    },
+    {
+     "id": "BT2-056",
+     "count": 1
+    },
+    {
+     "id": "BT2-057",
+     "count": 4
+    },
+    {
+     "id": "BT3-067",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 3
+    },
+    {
+     "id": "BD03-05",
+     "count": 2
+    },
+    {
+     "id": "ST5-11",
+     "count": 2
+    },
+    {
+     "id": "BD03-06",
+     "count": 1
+    },
+    {
+     "id": "BT2-063",
+     "count": 4
+    },
+    {
+     "id": "ST5-12",
+     "count": 1
+    },
+    {
+     "id": "BT3-073",
+     "count": 1
+    },
+    {
+     "id": "BT2-065",
+     "count": 1
+    },
+    {
+     "id": "BT3-018",
+     "count": 2
+    },
+    {
+     "id": "ST5-13",
+     "count": 1
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT2-089",
+     "count": 1
+    },
+    {
+     "id": "BT4-096",
+     "count": 2
+    },
+    {
+     "id": "BT4-109",
+     "count": 1
+    },
+    {
+     "id": "BT3-106",
+     "count": 1
+    },
+    {
+     "id": "ST5-16",
+     "count": 2
+    },
+    {
+     "id": "BT2-106",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "cheungsk1213",
+   "date": "2026-12-05",
+   "source": "https://x.com/cheungsk1213/status/2129361145186447559",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-027",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 2
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-030",
+     "count": 2
+    },
+    {
+     "id": "BT1-035",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT1-065",
+     "count": 4
+    },
+    {
+     "id": "BT1-110",
+     "count": 1
+    },
+    {
+     "id": "BT2-002",
+     "count": 2
+    },
+    {
+     "id": "BT2-021",
+     "count": 2
+    },
+    {
+     "id": "BT2-042",
+     "count": 1
+    },
+    {
+     "id": "BT3-002",
+     "count": 3
+    },
+    {
+     "id": "BT3-020",
+     "count": 1
+    },
+    {
+     "id": "BT3-021",
+     "count": 1
+    },
+    {
+     "id": "BT3-024",
+     "count": 2
+    },
+    {
+     "id": "BT3-025",
+     "count": 3
+    },
+    {
+     "id": "BT3-044",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 2
+    },
+    {
+     "id": "BT3-104",
+     "count": 1
+    },
+    {
+     "id": "BT4-024",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 1
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "digicaverve",
+   "date": "2026-11-29",
+   "source": "https://x.com/digicaverve/status/2126938159728783563",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 3
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 3
+    },
+    {
+     "id": "BT3-104",
+     "count": 2
+    },
+    {
+     "id": "BT4-023",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 3
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "BT4-102",
+     "count": 2
+    },
+    {
+     "id": "ST2-02",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "irohaMTGA",
+   "date": "2026-12-04",
+   "source": "https://x.com/irohaMTGA/status/2128970765794181555",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-027",
+     "count": 2
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    },
+    {
+     "id": "BT2-049",
+     "count": 3
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 3
+    },
+    {
+     "id": "BT3-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "ST2-02",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "kimori_yu",
+   "date": "2026-12-06",
+   "source": "https://x.com/kimori_yu/status/2129525460208107901",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 3
+    },
+    {
+     "id": "BT2-100",
+     "count": 2
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 3
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT3-104",
+     "count": 2
+    },
+    {
+     "id": "BT4-022",
+     "count": 2
+    },
+    {
+     "id": "BT4-023",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 3
+    },
+    {
+     "id": "BT4-050",
+     "count": 3
+    },
+    {
+     "id": "BT4-102",
+     "count": 1
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "okapi_pokemon",
+   "date": "2026-12-05",
+   "source": "https://x.com/okapi_pokemon/status/2129364533307490380",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT1-027",
+     "count": 1
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT4-023",
+     "count": 2
+    },
+    {
+     "id": "BT3-020",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT4-050",
+     "count": 3
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT1-065",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    },
+    {
+     "id": "BT3-104",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "ryo_6210",
+   "date": "2026-12-06",
+   "source": "https://x.com/ryo_6210/status/2129573462218052057",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 1
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 3
+    },
+    {
+     "id": "BT3-046",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT4-023",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 3
+    },
+    {
+     "id": "BT4-050",
+     "count": 3
+    },
+    {
+     "id": "ST2-02",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청녹 어그로",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "tennenkaeru",
+   "date": "2026-12-08",
+   "source": "https://x.com/tennenkaeru/status/2130246619455275125",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 3
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT3-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-023",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 4
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "ST2-02",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청녹 루키 러시",
+   "archetype": "어그로",
+   "archetypeId": 0,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "sumeverythingg",
+   "date": "2026-12-08",
+   "source": "https://x.com/sumeverythingg/status/2130373970994282903",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 3
+    },
+    {
+     "id": "BT1-003",
+     "count": 2
+    },
+    {
+     "id": "BT1-027",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 3
+    },
+    {
+     "id": "ST2-02",
+     "count": 3
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 3
+    },
+    {
+     "id": "BT4-050",
+     "count": 4
+    },
+    {
+     "id": "BT3-044",
+     "count": 4
+    },
+    {
+     "id": "BT1-065",
+     "count": 2
+    },
+    {
+     "id": "ST4-02",
+     "count": 2
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT1-023",
+     "count": 2
+    },
+    {
+     "id": "BT2-049",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 1
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 임페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "22Xatu",
+   "date": "2026-12-06",
+   "source": "https://x.com/22Xatu/status/2129449313021661577",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT2-002",
+     "count": 1
+    },
+    {
+     "id": "BT2-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-027",
+     "count": 4
+    },
+    {
+     "id": "BT3-031",
+     "count": 4
+    },
+    {
+     "id": "BT3-055",
+     "count": 3
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT3-111",
+     "count": 1
+    },
+    {
+     "id": "BT4-024",
+     "count": 3
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청녹 임페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "4403ha210",
+   "date": "2026-12-07",
+   "source": "https://x.com/4403ha210/status/2129785930945004015",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-028",
+     "count": 3
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT2-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-025",
+     "count": 1
+    },
+    {
+     "id": "BT3-027",
+     "count": 4
+    },
+    {
+     "id": "BT3-031",
+     "count": 4
+    },
+    {
+     "id": "BT3-055",
+     "count": 4
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "BT3-111",
+     "count": 1
+    },
+    {
+     "id": "BT4-023",
+     "count": 2
+    },
+    {
+     "id": "BT4-024",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT4-062",
+     "count": 1
+    },
+    {
+     "id": "ST2-07",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 임페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "なんで屋 (NND_cc)",
+   "date": "2026-12-10",
+   "source": "https://x.com/NND_cc/status/2131071722518725069",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-030",
+     "count": 4
+    },
+    {
+     "id": "BT1-032",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT3-025",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 2
+    },
+    {
+     "id": "BT3-027",
+     "count": 4
+    },
+    {
+     "id": "BT3-055",
+     "count": 4
+    },
+    {
+     "id": "BT3-031",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "DELTA00782",
+   "date": "2026-12-08",
+   "source": "https://x.com/DELTA00782/status/2130254941977727412",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 2
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "BD02-03",
+     "count": 3
+    },
+    {
+     "id": "BD02-04",
+     "count": 3
+    },
+    {
+     "id": "BD02-05",
+     "count": 2
+    },
+    {
+     "id": "BD02-08",
+     "count": 3
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT1-030",
+     "count": 1
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT2-028",
+     "count": 1
+    },
+    {
+     "id": "BT3-021",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 1
+    },
+    {
+     "id": "BT4-027",
+     "count": 1
+    },
+    {
+     "id": "SD02-01",
+     "count": 3
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-07",
+     "count": 1
+    },
+    {
+     "id": "ST2-13",
+     "count": 3
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "dottoe_roba",
+   "date": "2026-12-08",
+   "source": "https://x.com/dottoe_roba/status/2130429836175028375",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "BD02-05",
+     "count": 2
+    },
+    {
+     "id": "BD02-08",
+     "count": 3
+    },
+    {
+     "id": "BT1-029",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 2
+    },
+    {
+     "id": "BT1-041",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT4-030",
+     "count": 2
+    },
+    {
+     "id": "SD02-01",
+     "count": 1
+    },
+    {
+     "id": "SD02-02",
+     "count": 1
+    },
+    {
+     "id": "SD02-03",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 3
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬/반쵸레오몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Rasetu_asacchi",
+   "date": "2026-12-06",
+   "source": "https://x.com/Rasetu_asacchi/status/2129577743612510684",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-06",
+     "count": 2
+    },
+    {
+     "id": "BT1-007",
+     "count": 4
+    },
+    {
+     "id": "BT1-067",
+     "count": 4
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-074",
+     "count": 3
+    },
+    {
+     "id": "BT1-089",
+     "count": 4
+    },
+    {
+     "id": "BT1-109",
+     "count": 2
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-004",
+     "count": 1
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-058",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-051",
+     "count": 3
+    },
+    {
+     "id": "BT4-052",
+     "count": 2
+    },
+    {
+     "id": "BT4-059",
+     "count": 4
+    },
+    {
+     "id": "BT4-062",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "녹 반쵸레오몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Suobwqp",
+   "date": "2026-12-06",
+   "source": "https://x.com/Suobwqp/status/2129658998156845289",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-01",
+     "count": 4
+    },
+    {
+     "id": "BD04-03",
+     "count": 4
+    },
+    {
+     "id": "BD04-04",
+     "count": 4
+    },
+    {
+     "id": "BD04-05",
+     "count": 4
+    },
+    {
+     "id": "BD04-06",
+     "count": 4
+    },
+    {
+     "id": "BD04-08",
+     "count": 3
+    },
+    {
+     "id": "BD04-09",
+     "count": 1
+    },
+    {
+     "id": "BT1-064",
+     "count": 4
+    },
+    {
+     "id": "BT1-073",
+     "count": 3
+    },
+    {
+     "id": "BT1-089",
+     "count": 2
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    },
+    {
+     "id": "BT2-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-054",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 3
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-055",
+     "count": 2
+    },
+    {
+     "id": "BT4-057",
+     "count": 2
+    },
+    {
+     "id": "BT4-062",
+     "count": 1
+    },
+    {
+     "id": "ST4-03",
+     "count": 1
+    },
+    {
+     "id": "ST4-04",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "녹 반쵸레오몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "rei0128j",
+   "date": "2026-12-06",
+   "source": "https://x.com/rei0128j/status/2129578904424010212",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT2-004",
+     "count": 1
+    },
+    {
+     "id": "BD04-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-043",
+     "count": 4
+    },
+    {
+     "id": "BT1-067",
+     "count": 2
+    },
+    {
+     "id": "BD04-03",
+     "count": 4
+    },
+    {
+     "id": "ST4-04",
+     "count": 2
+    },
+    {
+     "id": "BT1-071",
+     "count": 2
+    },
+    {
+     "id": "BT4-055",
+     "count": 2
+    },
+    {
+     "id": "BD04-04",
+     "count": 4
+    },
+    {
+     "id": "BT2-045",
+     "count": 2
+    },
+    {
+     "id": "BT4-057",
+     "count": 2
+    },
+    {
+     "id": "BT3-054",
+     "count": 1
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BD04-05",
+     "count": 4
+    },
+    {
+     "id": "BT3-058",
+     "count": 2
+    },
+    {
+     "id": "BD04-06",
+     "count": 2
+    },
+    {
+     "id": "BT4-062",
+     "count": 1
+    },
+    {
+     "id": "BT4-090",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BD04-08",
+     "count": 3
+    },
+    {
+     "id": "BT1-089",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT1-110",
+     "count": 1
+    },
+    {
+     "id": "BD04-09",
+     "count": 3
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "녹 반쵸레오몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "XzbDz",
+   "date": "2026-12-07",
+   "source": "https://x.com/XzbDz/status/2129869921375211920",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-01",
+     "count": 4
+    },
+    {
+     "id": "BD04-03",
+     "count": 4
+    },
+    {
+     "id": "BD04-04",
+     "count": 4
+    },
+    {
+     "id": "BD04-05",
+     "count": 3
+    },
+    {
+     "id": "BD04-06",
+     "count": 4
+    },
+    {
+     "id": "BD04-08",
+     "count": 4
+    },
+    {
+     "id": "BD04-09",
+     "count": 3
+    },
+    {
+     "id": "BT1-064",
+     "count": 3
+    },
+    {
+     "id": "BT1-110",
+     "count": 1
+    },
+    {
+     "id": "BT2-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-046",
+     "count": 2
+    },
+    {
+     "id": "BT3-048",
+     "count": 2
+    },
+    {
+     "id": "BT3-054",
+     "count": 1
+    },
+    {
+     "id": "BT3-058",
+     "count": 3
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-055",
+     "count": 2
+    },
+    {
+     "id": "BT4-057",
+     "count": 2
+    },
+    {
+     "id": "BT4-059",
+     "count": 1
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "ST4-04",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "Who_k_mon",
+   "date": "2026-12-06",
+   "source": "https://x.com/Who_k_mon/status/2129548010422153286",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-064",
+     "count": 4
+    },
+    {
+     "id": "BT1-071",
+     "count": 2
+    },
+    {
+     "id": "BT1-073",
+     "count": 4
+    },
+    {
+     "id": "BT1-077",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-042",
+     "count": 4
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-004",
+     "count": 4
+    },
+    {
+     "id": "BT3-048",
+     "count": 4
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-057",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 2
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-052",
+     "count": 3
+    },
+    {
+     "id": "BT4-059",
+     "count": 1
+    },
+    {
+     "id": "BT4-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "ST4-04",
+     "count": 3
+    },
+    {
+     "id": "ST4-15",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "dai5112koba",
+   "date": "2026-12-08",
+   "source": "https://x.com/dai5112koba/status/2130286232098021786",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-06",
+     "count": 2
+    },
+    {
+     "id": "BT1-064",
+     "count": 3
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-089",
+     "count": 3
+    },
+    {
+     "id": "BT2-004",
+     "count": 3
+    },
+    {
+     "id": "BT2-042",
+     "count": 3
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT3-004",
+     "count": 2
+    },
+    {
+     "id": "BT3-050",
+     "count": 4
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-057",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 1
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-052",
+     "count": 4
+    },
+    {
+     "id": "BT4-059",
+     "count": 4
+    },
+    {
+     "id": "BT4-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "poketchikuwan",
+   "date": "2026-12-08",
+   "source": "https://x.com/poketchikuwan/status/2130302152769929406",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-004",
+     "count": 1
+    },
+    {
+     "id": "ST4-01",
+     "count": 4
+    },
+    {
+     "id": "BT1-064",
+     "count": 2
+    },
+    {
+     "id": "BT4-052",
+     "count": 3
+    },
+    {
+     "id": "BT2-043",
+     "count": 3
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "BT4-053",
+     "count": 2
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-072",
+     "count": 2
+    },
+    {
+     "id": "BT1-074",
+     "count": 1
+    },
+    {
+     "id": "ST4-08",
+     "count": 2
+    },
+    {
+     "id": "BT3-054",
+     "count": 3
+    },
+    {
+     "id": "BT4-059",
+     "count": 4
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT2-048",
+     "count": 2
+    },
+    {
+     "id": "ST4-12",
+     "count": 1
+    },
+    {
+     "id": "BT3-057",
+     "count": 2
+    },
+    {
+     "id": "BT3-058",
+     "count": 1
+    },
+    {
+     "id": "BT4-062",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 4
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "wakekekekekek",
+   "date": "2026-12-08",
+   "source": "https://x.com/wakekekekekek/status/2130098852623773722",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-064",
+     "count": 3
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-072",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-042",
+     "count": 3
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT2-048",
+     "count": 1
+    },
+    {
+     "id": "BT3-004",
+     "count": 4
+    },
+    {
+     "id": "BT3-046",
+     "count": 1
+    },
+    {
+     "id": "BT3-050",
+     "count": 2
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT3-056",
+     "count": 1
+    },
+    {
+     "id": "BT3-057",
+     "count": 4
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT4-059",
+     "count": 3
+    },
+    {
+     "id": "BT4-062",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "ST4-01",
+     "count": 1
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "ST4-04",
+     "count": 2
+    },
+    {
+     "id": "ST4-08",
+     "count": 2
+    },
+    {
+     "id": "ST4-15",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "녹 니드헤그몬/카오스몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "_SeigiNoHero_",
+   "date": "2026-12-06",
+   "source": "https://x.com/_SeigiNoHero_/status/2129625239097143666",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-004",
+     "count": 4
+    },
+    {
+     "id": "BT3-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-042",
+     "count": 1
+    },
+    {
+     "id": "BT1-064",
+     "count": 1
+    },
+    {
+     "id": "BT4-052",
+     "count": 2
+    },
+    {
+     "id": "BT3-046",
+     "count": 2
+    },
+    {
+     "id": "ST4-03",
+     "count": 4
+    },
+    {
+     "id": "ST4-04",
+     "count": 4
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT1-072",
+     "count": 2
+    },
+    {
+     "id": "BT1-073",
+     "count": 2
+    },
+    {
+     "id": "ST4-08",
+     "count": 4
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "ST4-11",
+     "count": 2
+    },
+    {
+     "id": "BT4-059",
+     "count": 1
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "P-025",
+     "count": 3
+    },
+    {
+     "id": "ST4-13",
+     "count": 1
+    },
+    {
+     "id": "BT4-062",
+     "count": 2
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 3
+    },
+    {
+     "id": "BT3-103",
+     "count": 1
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    },
+    {
+     "id": "ST4-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "흑 제파가몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "Salmon1059",
+   "date": "2026-12-07",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-mono-black-zephagamon-craniamon-salmon1059",
+   "note": "Card Nexus 마스터 표기. 원 게시물은 삭제되어 Card Nexus 저장본 기준. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD03-01",
+     "count": 4
+    },
+    {
+     "id": "ST5-01",
+     "count": 1
+    },
+    {
+     "id": "BT2-054",
+     "count": 4
+    },
+    {
+     "id": "BD03-03",
+     "count": 4
+    },
+    {
+     "id": "ST5-03",
+     "count": 2
+    },
+    {
+     "id": "ST5-04",
+     "count": 4
+    },
+    {
+     "id": "BT4-067",
+     "count": 3
+    },
+    {
+     "id": "BT2-058",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 4
+    },
+    {
+     "id": "BD03-05",
+     "count": 4
+    },
+    {
+     "id": "BD02-06",
+     "count": 3
+    },
+    {
+     "id": "BT4-072",
+     "count": 1
+    },
+    {
+     "id": "BD03-07",
+     "count": 4
+    },
+    {
+     "id": "BT3-075",
+     "count": 3
+    },
+    {
+     "id": "BD03-08",
+     "count": 4
+    },
+    {
+     "id": "BT2-089",
+     "count": 2
+    },
+    {
+     "id": "BT4-109",
+     "count": 1
+    },
+    {
+     "id": "BT2-106",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "청 유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "dradra_19",
+   "date": "2026-12-07",
+   "source": "https://x.com/dradra_19/status/2129853157903863947",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "BD02-02",
+     "count": 3
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "BD02-05",
+     "count": 2
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "BT1-003",
+     "count": 1
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 3
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 2
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "SD02-06",
+     "count": 4
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 케르베로몬/플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "S97U04",
+   "date": "2026-12-06",
+   "source": "https://x.com/S97U04/status/2129496566411186437",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-10",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-077",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 3
+    },
+    {
+     "id": "BT3-091",
+     "count": 3
+    },
+    {
+     "id": "BT3-096",
+     "count": 2
+    },
+    {
+     "id": "BT3-110",
+     "count": 4
+    },
+    {
+     "id": "BT4-079",
+     "count": 4
+    },
+    {
+     "id": "BT4-083",
+     "count": 4
+    },
+    {
+     "id": "BT4-086",
+     "count": 4
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 디지타마몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "まめこ (UFOMAMEMON)",
+   "date": "2026-12-10",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-purple-digitamamon-ufomamemon",
+   "note": "Card Nexus 마스터 표기. 덱 코드 101098046. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 1
+    },
+    {
+     "id": "BT2-008",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 3
+    },
+    {
+     "id": "BT4-079",
+     "count": 2
+    },
+    {
+     "id": "BT3-079",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 2
+    },
+    {
+     "id": "BT2-070",
+     "count": 2
+    },
+    {
+     "id": "BT3-082",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 4
+    },
+    {
+     "id": "BT2-074",
+     "count": 1
+    },
+    {
+     "id": "ST6-08",
+     "count": 2
+    },
+    {
+     "id": "BT3-085",
+     "count": 1
+    },
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BD02-07",
+     "count": 2
+    },
+    {
+     "id": "BT3-088",
+     "count": 1
+    },
+    {
+     "id": "BT4-087",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT2-107",
+     "count": 2
+    },
+    {
+     "id": "BT3-108",
+     "count": 1
+    },
+    {
+     "id": "BT2-108",
+     "count": 1
+    },
+    {
+     "id": "BT3-110",
+     "count": 1
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 메탈가루루몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "otonashi_omu",
+   "date": "2026-12-08",
+   "source": "https://x.com/otonashi_omu/status/2130142463067373964",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-07",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "BT2-074",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 4
+    },
+    {
+     "id": "BT2-110",
+     "count": 3
+    },
+    {
+     "id": "BT3-006",
+     "count": 3
+    },
+    {
+     "id": "BT3-076",
+     "count": 2
+    },
+    {
+     "id": "BT3-077",
+     "count": 3
+    },
+    {
+     "id": "BT3-083",
+     "count": 3
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-006",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 4
+    },
+    {
+     "id": "BT4-084",
+     "count": 2
+    },
+    {
+     "id": "P-027",
+     "count": 4
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "ST6-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 메탈가루루몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "toma_cardgame",
+   "date": "2026-12-06",
+   "source": "https://x.com/toma_cardgame/status/2129560114537562196",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT2-007",
+     "count": 2
+    },
+    {
+     "id": "BT2-069",
+     "count": 1
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "BT2-074",
+     "count": 3
+    },
+    {
+     "id": "BT2-075",
+     "count": 3
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT2-110",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 2
+    },
+    {
+     "id": "BT3-079",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-085",
+     "count": 3
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT3-110",
+     "count": 2
+    },
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT4-079",
+     "count": 1
+    },
+    {
+     "id": "BT4-087",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 1
+    },
+    {
+     "id": "P-027",
+     "count": 4
+    },
+    {
+     "id": "ST6-04",
+     "count": 4
+    },
+    {
+     "id": "ST6-08",
+     "count": 2
+    },
+    {
+     "id": "ST6-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "ii_gasa",
+   "date": "2026-12-08",
+   "source": "https://x.com/ii_gasa/status/2130310513280323628",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 1
+    },
+    {
+     "id": "ST6-03",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-084",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 3
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-086",
+     "count": 3
+    },
+    {
+     "id": "BT3-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT3-096",
+     "count": 4
+    },
+    {
+     "id": "BT2-090",
+     "count": 1
+    },
+    {
+     "id": "BT4-111",
+     "count": 3
+    },
+    {
+     "id": "BT3-110",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    },
+    {
+     "id": "BT2-110",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "R8bexiHzQHjv2uY",
+   "date": "2026-12-04",
+   "source": "https://cardnexus.app/ja/digimon/decks/x-purple-plutomon-r8bexihzqhjv2uy-3",
+   "note": "Card Nexus 마스터 표기, 원문 X(R8bexiHzQHjv2uY/2128693615895658843) 직접 확인 안 함. 같은 게시물의 황 시큐리티 덱과 별도 덱이라 화면에서 겹치지 않게 원문을 Card Nexus로 표기. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD02-07",
+     "count": 2
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    },
+    {
+     "id": "BT2-007",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 2
+    },
+    {
+     "id": "BT2-068",
+     "count": 2
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "BT2-073",
+     "count": 1
+    },
+    {
+     "id": "BT2-074",
+     "count": 2
+    },
+    {
+     "id": "BT2-077",
+     "count": 1
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT2-108",
+     "count": 2
+    },
+    {
+     "id": "BT2-110",
+     "count": 1
+    },
+    {
+     "id": "BT2-111",
+     "count": 1
+    },
+    {
+     "id": "BT3-077",
+     "count": 1
+    },
+    {
+     "id": "BT3-079",
+     "count": 2
+    },
+    {
+     "id": "BT3-081",
+     "count": 3
+    },
+    {
+     "id": "BT3-088",
+     "count": 3
+    },
+    {
+     "id": "BT3-091",
+     "count": 1
+    },
+    {
+     "id": "BT3-096",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 2
+    },
+    {
+     "id": "BT4-087",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 2
+    },
+    {
+     "id": "BT4-097",
+     "count": 1
+    },
+    {
+     "id": "BT4-111",
+     "count": 3
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "Runaluna05",
+   "date": "2026-12-06",
+   "source": "https://x.com/Runaluna05/status/2129417426362368283",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-10",
+     "count": 4
+    },
+    {
+     "id": "BT2-069",
+     "count": 3
+    },
+    {
+     "id": "BT2-070",
+     "count": 3
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 1
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-077",
+     "count": 3
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT3-091",
+     "count": 1
+    },
+    {
+     "id": "BT3-096",
+     "count": 3
+    },
+    {
+     "id": "BT3-110",
+     "count": 4
+    },
+    {
+     "id": "BT4-006",
+     "count": 1
+    },
+    {
+     "id": "BT4-086",
+     "count": 3
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT4-111",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    },
+    {
+     "id": "ST6-05",
+     "count": 3
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "tetrara_",
+   "date": "2026-12-06",
+   "source": "https://x.com/tetrara_/status/2129380313013109241",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-10",
+     "count": 4
+    },
+    {
+     "id": "BT2-067",
+     "count": 1
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 4
+    },
+    {
+     "id": "BT2-077",
+     "count": 3
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-076",
+     "count": 1
+    },
+    {
+     "id": "BT3-077",
+     "count": 3
+    },
+    {
+     "id": "BT3-082",
+     "count": 4
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT3-096",
+     "count": 3
+    },
+    {
+     "id": "BT3-110",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 4
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "ST6-15",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "자 플루토몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "ZPhoenix94",
+   "date": "2026-12-09",
+   "source": "https://x.com/ZPhoenix94/status/2130625570278899787",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT3-077",
+     "count": 1
+    },
+    {
+     "id": "BT3-079",
+     "count": 3
+    },
+    {
+     "id": "BT2-069",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT3-083",
+     "count": 4
+    },
+    {
+     "id": "BT2-072",
+     "count": 2
+    },
+    {
+     "id": "ST6-08",
+     "count": 4
+    },
+    {
+     "id": "BD04-07",
+     "count": 4
+    },
+    {
+     "id": "BD02-07",
+     "count": 1
+    },
+    {
+     "id": "BT3-088",
+     "count": 2
+    },
+    {
+     "id": "BT3-091",
+     "count": 1
+    },
+    {
+     "id": "BT4-089",
+     "count": 4
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT3-096",
+     "count": 3
+    },
+    {
+     "id": "BT2-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-111",
+     "count": 2
+    },
+    {
+     "id": "BT3-110",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 3
+    },
+    {
+     "id": "BD04-10",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "적 그레이몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "Lin_3124",
+   "date": "2026-12-06",
+   "source": "https://x.com/Lin_3124/status/2129424495861711275",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD03-02",
+     "count": 3
+    },
+    {
+     "id": "BT1-001",
+     "count": 4
+    },
+    {
+     "id": "BT1-010",
+     "count": 4
+    },
+    {
+     "id": "BT1-025",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT1-114",
+     "count": 4
+    },
+    {
+     "id": "BT3-011",
+     "count": 4
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "BT4-092",
+     "count": 4
+    },
+    {
+     "id": "P-009",
+     "count": 4
+    },
+    {
+     "id": "P-010",
+     "count": 4
+    },
+    {
+     "id": "ST1-01",
+     "count": 1
+    },
+    {
+     "id": "ST1-03",
+     "count": 4
+    },
+    {
+     "id": "ST1-07",
+     "count": 4
+    },
+    {
+     "id": "ST1-11",
+     "count": 4
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "적 오메가몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "テラ扇風機 (terasen250)",
+   "date": "2026-12-10",
+   "source": "https://x.com/terasen250/status/2131052124641673448",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT2-001",
+     "count": 4
+    },
+    {
+     "id": "ST1-01",
+     "count": 1
+    },
+    {
+     "id": "ST1-03",
+     "count": 3
+    },
+    {
+     "id": "P-009",
+     "count": 3
+    },
+    {
+     "id": "ST1-02",
+     "count": 3
+    },
+    {
+     "id": "BT2-010",
+     "count": 3
+    },
+    {
+     "id": "BT1-009",
+     "count": 3
+    },
+    {
+     "id": "ST1-06",
+     "count": 4
+    },
+    {
+     "id": "BT1-019",
+     "count": 4
+    },
+    {
+     "id": "BT4-010",
+     "count": 3
+    },
+    {
+     "id": "BT4-015",
+     "count": 1
+    },
+    {
+     "id": "BT1-020",
+     "count": 4
+    },
+    {
+     "id": "BT2-016",
+     "count": 4
+    },
+    {
+     "id": "BT4-018",
+     "count": 1
+    },
+    {
+     "id": "BT4-019",
+     "count": 3
+    },
+    {
+     "id": "BT3-018",
+     "count": 2
+    },
+    {
+     "id": "ST1-10",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 3
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT4-092",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "적 루베우스드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "적",
+   "rank": "마스터",
+   "author": "gaku3939",
+   "date": "2026-12-09",
+   "source": "https://x.com/gaku3939/status/2130665912173019228",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "SD01-01",
+     "count": 4
+    },
+    {
+     "id": "BT2-010",
+     "count": 3
+    },
+    {
+     "id": "BT1-010",
+     "count": 3
+    },
+    {
+     "id": "BD01-02",
+     "count": 4
+    },
+    {
+     "id": "SD01-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-011",
+     "count": 2
+    },
+    {
+     "id": "BD01-03",
+     "count": 3
+    },
+    {
+     "id": "ST1-07",
+     "count": 3
+    },
+    {
+     "id": "SD01-03",
+     "count": 3
+    },
+    {
+     "id": "BD01-05",
+     "count": 3
+    },
+    {
+     "id": "SD01-04",
+     "count": 3
+    },
+    {
+     "id": "BT4-017",
+     "count": 3
+    },
+    {
+     "id": "BD01-06",
+     "count": 3
+    },
+    {
+     "id": "SD01-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BD01-10",
+     "count": 2
+    },
+    {
+     "id": "SD01-06",
+     "count": 4
+    },
+    {
+     "id": "SD01-07",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "황 엔젤우몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "Nifroth",
+   "date": "2026-12-08",
+   "source": "https://x.com/Nifroth/status/2130447792028168379",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-02",
+     "count": 1
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 3
+    },
+    {
+     "id": "BT3-039",
+     "count": 4
+    },
+    {
+     "id": "BT3-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "P-005",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "황 시큐리티 컨트롤",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "황",
+   "rank": "마스터",
+   "author": "pisuTCG",
+   "date": "2026-12-07",
+   "source": "https://x.com/pisuTCG/status/2129857412169662528",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-011",
+     "count": 4
+    },
+    {
+     "id": "BT1-059",
+     "count": 4
+    },
+    {
+     "id": "BT1-060",
+     "count": 4
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-097",
+     "count": 2
+    },
+    {
+     "id": "BT2-098",
+     "count": 2
+    },
+    {
+     "id": "BT3-001",
+     "count": 4
+    },
+    {
+     "id": "BT4-043",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 4
+    },
+    {
+     "id": "BT4-100",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST3-10",
+     "count": 4
+    },
+    {
+     "id": "ST3-12",
+     "count": 4
+    },
+    {
+     "id": "ST3-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "황 시큐리티 컨트롤",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "황",
+   "rank": "마스터",
+   "author": "R8bexiHzQHjv2uY",
+   "date": "2026-12-04",
+   "source": "https://x.com/R8bexiHzQHjv2uY/status/2128693615895658843",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-049",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT1-102",
+     "count": 2
+    },
+    {
+     "id": "BT1-107",
+     "count": 4
+    },
+    {
+     "id": "BT2-003",
+     "count": 3
+    },
+    {
+     "id": "BT2-018",
+     "count": 2
+    },
+    {
+     "id": "BT2-034",
+     "count": 2
+    },
+    {
+     "id": "BT2-039",
+     "count": 3
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT2-087",
+     "count": 2
+    },
+    {
+     "id": "BT2-098",
+     "count": 4
+    },
+    {
+     "id": "BT2-099",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 1
+    },
+    {
+     "id": "BT3-036",
+     "count": 2
+    },
+    {
+     "id": "BT3-112",
+     "count": 1
+    },
+    {
+     "id": "BT4-017",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-094",
+     "count": 2
+    },
+    {
+     "id": "BT4-105",
+     "count": 1
+    },
+    {
+     "id": "BT4-106",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 3
+    },
+    {
+     "id": "ST3-12",
+     "count": 3
+    },
+    {
+     "id": "ST3-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "황 시큐리티 컨트롤",
+   "archetype": "벽덱",
+   "archetypeId": 5,
+   "color": "황",
+   "rank": "마스터",
+   "author": "asamaru_poke",
+   "date": "2026-12-06",
+   "source": "https://x.com/asamaru_poke/status/2129563319170412873",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-006",
+     "count": 1
+    },
+    {
+     "id": "BT1-060",
+     "count": 4
+    },
+    {
+     "id": "BT1-061",
+     "count": 3
+    },
+    {
+     "id": "BT1-063",
+     "count": 4
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT1-107",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 4
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-098",
+     "count": 4
+    },
+    {
+     "id": "BT2-099",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-098",
+     "count": 1
+    },
+    {
+     "id": "BT4-038",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "ST1-12",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST3-16",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "황 샤인그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "DifferentFight",
+   "date": "2026-12-08",
+   "source": "https://x.com/DifferentFight/status/2130322007783047300",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-087",
+     "count": 4
+    },
+    {
+     "id": "BT2-034",
+     "count": 2
+    },
+    {
+     "id": "BT2-038",
+     "count": 4
+    },
+    {
+     "id": "BT2-041",
+     "count": 4
+    },
+    {
+     "id": "BT2-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-098",
+     "count": 2
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT4-003",
+     "count": 1
+    },
+    {
+     "id": "BT4-017",
+     "count": 4
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 1
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "P-005",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "ST3-12",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "hisya_tanuki",
+   "date": "2026-12-08",
+   "source": "https://x.com/hisya_tanuki/status/2130139987996021213",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "ST3-02",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 1
+    },
+    {
+     "id": "BT1-048",
+     "count": 1
+    },
+    {
+     "id": "BT1-049",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 1
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "ST3-05",
+     "count": 2
+    },
+    {
+     "id": "ST3-07",
+     "count": 4
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 2
+    },
+    {
+     "id": "ST3-09",
+     "count": 3
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BT4-046",
+     "count": 3
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "naganegi_tcg",
+   "date": "2026-12-08",
+   "source": "https://x.com/naganegi_tcg/status/2130165621648408946",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-034",
+     "count": 1
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-038",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "P-005",
+     "count": 1
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "ST3-09",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "nuzi_oubaku",
+   "date": "2026-12-09",
+   "source": "https://x.com/nuzi_oubaku/status/2130666927165227346",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-045",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 4
+    },
+    {
+     "id": "ST3-04",
+     "count": 3
+    },
+    {
+     "id": "BT4-038",
+     "count": 3
+    },
+    {
+     "id": "BT3-035",
+     "count": 4
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BD04-02",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 3
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 4
+    },
+    {
+     "id": "BT4-104",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "rurugus_f",
+   "date": "2026-12-09",
+   "source": "https://x.com/rurugus_f/status/2130658148684013572",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-003",
+     "count": 1
+    },
+    {
+     "id": "BT1-045",
+     "count": 1
+    },
+    {
+     "id": "ST3-02",
+     "count": 4
+    },
+    {
+     "id": "BT1-049",
+     "count": 1
+    },
+    {
+     "id": "ST3-04",
+     "count": 4
+    },
+    {
+     "id": "BT2-034",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BD04-02",
+     "count": 2
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT2-039",
+     "count": 1
+    },
+    {
+     "id": "BT1-062",
+     "count": 2
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "shinkws2008",
+   "date": "2026-12-08",
+   "source": "https://x.com/shinkws2008/status/2130147195030843771",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-02",
+     "count": 4
+    },
+    {
+     "id": "BT1-045",
+     "count": 3
+    },
+    {
+     "id": "BT1-049",
+     "count": 2
+    },
+    {
+     "id": "BT1-062",
+     "count": 1
+    },
+    {
+     "id": "BT1-087",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 3
+    },
+    {
+     "id": "BT3-036",
+     "count": 2
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 2
+    },
+    {
+     "id": "BT3-090",
+     "count": 3
+    },
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-017",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 2
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "BT4-097",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 3
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "ImF1qWyIMp85lKC",
+   "date": "2026-12-06",
+   "source": "https://x.com/ImF1qWyIMp85lKC/status/2129452285180961039",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BD04-02",
+     "count": 2
+    },
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-051",
+     "count": 2
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 2
+    },
+    {
+     "id": "BT2-034",
+     "count": 2
+    },
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT3-033",
+     "count": 2
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BT4-003",
+     "count": 1
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-042",
+     "count": 3
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT4-104",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "ST3-02",
+     "count": 2
+    },
+    {
+     "id": "ST3-04",
+     "count": 1
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "minashinokiki",
+   "date": "2026-12-06",
+   "source": "https://x.com/minashinokiki/status/2129575807299596766",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 4
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT2-034",
+     "count": 1
+    },
+    {
+     "id": "BT3-003",
+     "count": 1
+    },
+    {
+     "id": "BT3-033",
+     "count": 3
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT4-048",
+     "count": 3
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT4-104",
+     "count": 2
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "ST3-04",
+     "count": 3
+    },
+    {
+     "id": "ST3-07",
+     "count": 4
+    },
+    {
+     "id": "ST3-09",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "메가 Zoo",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "흑적",
+   "rank": "마스터",
+   "author": "ryoimaizumi",
+   "date": "2026-12-08",
+   "source": "https://x.com/ryoimaizumi/status/2130309833459122359",
+   "note": "Card Nexus 마스터 표기, 원문 X 직접 확인 안 함. 게시일은 랭크 표기(추정)",
+   "list": [
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT2-018",
+     "count": 2
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT2-064",
+     "count": 2
+    },
+    {
+     "id": "BT2-066",
+     "count": 2
+    },
+    {
+     "id": "BT2-083",
+     "count": 1
+    },
+    {
+     "id": "BT2-112",
+     "count": 1
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT4-018",
+     "count": 2
+    },
+    {
+     "id": "BT4-060",
+     "count": 1
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "name": "니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ(flower34**)",
+   "date": "2026-12-09",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=524589",
+   "note": "제목 '니즈헤그 마스터 등반 끝' (본문 확인, 이미지 3장 미확인, 색 미확인, 계열은 기존 니드헤그몬 분류 참고)",
+   "list": null
   }
  ]
 }
