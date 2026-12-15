@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-14",
- "masterDecks": 489,
+ "asOf": "2026-12-15",
+ "masterDecks": 495,
  "thresholds": {
   "S": 12,
   "A": 6,
@@ -51,7 +51,7 @@
    "archetypeId": 2,
    "archetype": "컨트롤",
    "color": "황",
-   "count": 95,
+   "count": 96,
    "listCount": 78,
    "latest": "2026-12-11",
    "keyCard": "BT4-048",
@@ -213,6 +213,7 @@
     405,
     406,
     463,
+    519,
     408,
     455,
     456,
@@ -3171,9 +3172,9 @@
    "archetypeId": 6,
    "archetype": "기타",
    "color": "확인 안 됨",
-   "count": 88,
+   "count": 93,
    "listCount": 8,
-   "latest": "2026-12-14",
+   "latest": "2026-12-15",
    "keyCard": "BT2-039",
    "cards": [
     {
@@ -3328,8 +3329,13 @@
     }
    ],
    "decks": [
+    522,
+    523,
+    524,
     513,
     514,
+    520,
+    521,
     498,
     499,
     501,

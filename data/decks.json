@@ -34204,6 +34204,78 @@
    "source": "https://note.com/suraimudaisuki_9/n/n8bd969042522",
    "note": "note 본문에서 본인 마스터 달성. 덱 코드 100166434 (목록 미확인)",
    "list": null
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "レンボ",
+   "date": "2026-12-10",
+   "source": "https://note.com/rennbo915/n/n404d3ffdc581",
+   "note": "note 본문에서 본인 마스터 달성, 마지막 덱 황 워그레이몬 (덱 이미지만 있어 목록 미확인)",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "iRuka",
+   "date": "2026-12-14",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=527148",
+   "note": "제목 기준(마스터지만 빡겜함). 본문에 덱 언급 없음",
+   "list": null
+  },
+  {
+   "name": "청녹 어그로 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "ㅇㅇ(drown42**)",
+   "date": "2026-12-14",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=527207",
+   "note": "본문: 본계정에서 청녹 어그로로 마스터 달성, 제목의 '적하브'는 부계정에서 만든 덱(적하브 표현 의미 불명, 달성 여부 불명). 덱리스트 없음",
+   "list": null
+  },
+  {
+   "name": "적알리 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "적",
+   "rank": "마스터",
+   "author": "벨붕쿤",
+   "date": "2026-12-15",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=527316",
+   "note": "본문: 적(레드) 알리시온 덱으로 마스터 달성. 제목 '적하브' 의미 불명. 덱리스트는 이미지만 있어 미확인",
+   "list": null
+  },
+  {
+   "name": "황워그 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "황",
+   "rank": "마스터",
+   "author": "ㅇㅇ(royal16**)",
+   "date": "2026-12-15",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=527506",
+   "note": "제목 '뉴비 마스터 찍음', 이미지 캡션 '황워그로 찍음'. 덱리스트 없음",
+   "list": null
+  },
+  {
+   "name": "레오몬 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "크시임",
+   "date": "2026-12-15",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=527536",
+   "note": "제목 기준(레오몬 마스터 완). 본문·덱리스트 없음, 이미지 미확인",
+   "list": null
   }
  ]
 }
