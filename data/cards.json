@@ -1632,6 +1632,56 @@
   }
  },
  {
+  "id": "BT1-035",
+  "name": {
+   "ko": "레오몬",
+   "ja": "レオモン",
+   "en": "Leomon"
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 4,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-035",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-035.webp?v=en"
+  }
+ },
+ {
+  "id": "BT1-036",
+  "name": {
+   "ko": "가루몬",
+   "ja": "ガルルモン",
+   "en": "Garurumon"
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 4,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT1-036",
+   "image": "https://cardnexus.app/digimon-cards/small/BT1-036.webp?v=en"
+  }
+ },
+ {
   "id": "BT1-037",
   "name": {
    "ko": "고리몬",
@@ -4003,6 +4053,31 @@
   }
  },
  {
+  "id": "BT2-046",
+  "name": {
+   "ko": "메탈티라노몬",
+   "ja": "メタルティラノモン",
+   "en": "MetalTyrannomon"
+  },
+  "color": "Green",
+  "colorKo": "녹",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT2-046",
+   "image": "https://cardnexus.app/digimon-cards/small/BT2-046.webp?v=en"
+  }
+ },
+ {
   "id": "BT2-047",
   "name": {
    "ko": "아르고몬",
@@ -5762,6 +5837,31 @@
    "game8": "https://game8.jp/digimonalysion/842792",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT3-028",
    "image": "https://cardnexus.app/digimon-cards/small/BT3-028.webp?v=en"
+  }
+ },
+ {
+  "id": "BT3-030",
+  "name": {
+   "ko": "두프트몬",
+   "ja": "ドゥフトモン",
+   "en": "Leopardmon"
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 6,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT3-030",
+   "image": "https://cardnexus.app/digimon-cards/small/BT3-030.webp?v=en"
   }
  },
  {
@@ -8129,6 +8229,31 @@
    "game8": "https://game8.jp/digimonalysion/842709",
    "cardnexus": "https://cardnexus.app/digimon/cards/BT4-033",
    "image": "https://cardnexus.app/digimon-cards/small/BT4-033.webp?v=en"
+  }
+ },
+ {
+  "id": "BT4-034",
+  "name": {
+   "ko": "레가렉스몬",
+   "ja": "レガレクスモン",
+   "en": "Regalecusmon"
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 6,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/BT4-034",
+   "image": "https://cardnexus.app/digimon-cards/small/BT4-034.webp?v=en"
   }
  },
  {
@@ -10766,6 +10891,31 @@
    "game8": "https://game8.jp/digimonalysion/844411",
    "cardnexus": "https://cardnexus.app/digimon/cards/ST2-07",
    "image": "https://cardnexus.app/digimon-cards/small/ST2-07.webp?v=en"
+  }
+ },
+ {
+  "id": "ST2-09",
+  "name": {
+   "ko": "쥬드몬",
+   "ja": "ズドモン",
+   "en": "Zudomon"
+  },
+  "color": "Blue",
+  "colorKo": "청",
+  "type": "digimon",
+  "typeKo": "디지몬",
+  "level": 5,
+  "form": null,
+  "playCost": null,
+  "evoCost": null,
+  "dp": null,
+  "rarity": null,
+  "pack": null,
+  "effect": [],
+  "links": {
+   "game8": null,
+   "cardnexus": "https://cardnexus.app/digimon/cards/ST2-09",
+   "image": "https://cardnexus.app/digimon-cards/small/ST2-09.webp?v=en"
   }
  },
  {
