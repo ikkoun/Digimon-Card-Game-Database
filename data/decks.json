@@ -35040,6 +35040,713 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528197",
    "note": "제목 '마스터 찍었으니'. 달성에 쓴 덱 언급 없음",
    "list": null
+  },
+  {
+   "name": "인페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "dudemonangel",
+   "date": "2026-12-14",
+   "source": "https://x.com/dudemonangel/status/2132484358372208845",
+   "note": "Card Nexus 마스터 표기 덱",
+   "list": [
+    {
+     "id": "BT4-002",
+     "count": 1
+    },
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT1-027",
+     "count": 1
+    },
+    {
+     "id": "BT1-028",
+     "count": 1
+    },
+    {
+     "id": "BT4-021",
+     "count": 1
+    },
+    {
+     "id": "BT4-023",
+     "count": 2
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "SD02-02",
+     "count": 2
+    },
+    {
+     "id": "BT1-031",
+     "count": 1
+    },
+    {
+     "id": "BT4-024",
+     "count": 1
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BT4-026",
+     "count": 1
+    },
+    {
+     "id": "BT3-024",
+     "count": 1
+    },
+    {
+     "id": "BT3-025",
+     "count": 1
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "BT4-027",
+     "count": 1
+    },
+    {
+     "id": "BT1-036",
+     "count": 1
+    },
+    {
+     "id": "BT1-038",
+     "count": 2
+    },
+    {
+     "id": "ST2-09",
+     "count": 1
+    },
+    {
+     "id": "BT4-030",
+     "count": 1
+    },
+    {
+     "id": "BT3-027",
+     "count": 1
+    },
+    {
+     "id": "BT4-032",
+     "count": 1
+    },
+    {
+     "id": "BT3-055",
+     "count": 2
+    },
+    {
+     "id": "BT4-033",
+     "count": 1
+    },
+    {
+     "id": "BT4-034",
+     "count": 1
+    },
+    {
+     "id": "BT4-035",
+     "count": 1
+    },
+    {
+     "id": "BT3-031",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT4-093",
+     "count": 1
+    },
+    {
+     "id": "BT3-093",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 2
+    },
+    {
+     "id": "BT1-097",
+     "count": 1
+    },
+    {
+     "id": "BT2-095",
+     "count": 1
+    },
+    {
+     "id": "ST2-15",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "오메가몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Lockon",
+   "date": "2026-12-16",
+   "source": "https://x.com/CrownedClown0/status/2133257445887611076",
+   "note": "Card Nexus 마스터 표기 덱",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT1-030",
+     "count": 4
+    },
+    {
+     "id": "ST2-03",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 3
+    },
+    {
+     "id": "BT1-035",
+     "count": 4
+    },
+    {
+     "id": "ST2-07",
+     "count": 4
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT1-038",
+     "count": 4
+    },
+    {
+     "id": "ST2-09",
+     "count": 4
+    },
+    {
+     "id": "ST2-10",
+     "count": 4
+    },
+    {
+     "id": "BT1-044",
+     "count": 3
+    },
+    {
+     "id": "BT1-084",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Juanucio99",
+   "date": "2026-12-15",
+   "source": "https://x.com/Juanucio99/status/2132774197508071509",
+   "note": "Card Nexus 마스터 표기 덱",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "SD02-01",
+     "count": 1
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BD02-03",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 3
+    },
+    {
+     "id": "BT1-037",
+     "count": 2
+    },
+    {
+     "id": "SD02-03",
+     "count": 2
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "BT1-044",
+     "count": 2
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 1
+    },
+    {
+     "id": "SD02-06",
+     "count": 2
+    },
+    {
+     "id": "ST2-13",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "烏丸英",
+   "date": "2026-12-16",
+   "source": "https://x.com/KarasumaEi/status/2133025156549489104",
+   "note": "Card Nexus 마스터 표기 덱",
+   "list": [
+    {
+     "id": "BD02-01",
+     "count": 4
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 3
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "BD02-03",
+     "count": 3
+    },
+    {
+     "id": "ST2-07",
+     "count": 3
+    },
+    {
+     "id": "BT1-037",
+     "count": 1
+    },
+    {
+     "id": "SD02-03",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 4
+    },
+    {
+     "id": "BT1-044",
+     "count": 1
+    },
+    {
+     "id": "BD02-05",
+     "count": 2
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "SD02-06",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 3
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "유키나몬/두프트몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "茶々",
+   "date": "2026-12-15",
+   "source": "https://x.com/tyatyauniroy/status/2132804309649969412",
+   "note": "Card Nexus 마스터 표기 덱. 황 샤코우몬 4장 포함",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 1
+    },
+    {
+     "id": "BD02-02",
+     "count": 4
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "BT4-024",
+     "count": 4
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "BT4-032",
+     "count": 1
+    },
+    {
+     "id": "BT3-040",
+     "count": 4
+    },
+    {
+     "id": "BT3-030",
+     "count": 3
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "BT1-086",
+     "count": 3
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "니드헤그몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "녹",
+   "rank": "마스터",
+   "author": "jellyspams",
+   "date": "2026-12-15",
+   "source": "https://x.com/jellyspams/status/2132953346667638933",
+   "note": "Card Nexus 마스터 표기 덱",
+   "list": [
+    {
+     "id": "BT3-004",
+     "count": 1
+    },
+    {
+     "id": "BT2-004",
+     "count": 4
+    },
+    {
+     "id": "BT2-042",
+     "count": 4
+    },
+    {
+     "id": "BT1-064",
+     "count": 4
+    },
+    {
+     "id": "BT3-046",
+     "count": 2
+    },
+    {
+     "id": "BT2-043",
+     "count": 4
+    },
+    {
+     "id": "BT1-071",
+     "count": 4
+    },
+    {
+     "id": "BT3-048",
+     "count": 3
+    },
+    {
+     "id": "BT2-045",
+     "count": 4
+    },
+    {
+     "id": "BT1-073",
+     "count": 3
+    },
+    {
+     "id": "BT3-054",
+     "count": 4
+    },
+    {
+     "id": "BT2-046",
+     "count": 2
+    },
+    {
+     "id": "BT2-047",
+     "count": 1
+    },
+    {
+     "id": "BT2-048",
+     "count": 3
+    },
+    {
+     "id": "BT3-056",
+     "count": 3
+    },
+    {
+     "id": "BT3-058",
+     "count": 2
+    },
+    {
+     "id": "BT4-062",
+     "count": 2
+    },
+    {
+     "id": "BT1-089",
+     "count": 3
+    },
+    {
+     "id": "BT1-110",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "궁극체 컨트롤 (라그나로드몬)",
+   "archetype": "궁컨",
+   "archetypeId": 4,
+   "color": "5색",
+   "rank": "마스터",
+   "author": "花咲シロユキ",
+   "date": "2026-12-16",
+   "source": "https://x.com/JyudaiYuki4nyo9/status/2133324318415413539",
+   "note": "Card Nexus 마스터 표기 덱. 원문 제목은 '적/청(흑적) 궁극체 컨트롤', 색은 카드 구성 기준",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT4-018",
+     "count": 3
+    },
+    {
+     "id": "BT3-016",
+     "count": 4
+    },
+    {
+     "id": "BT2-018",
+     "count": 3
+    },
+    {
+     "id": "BT2-039",
+     "count": 4
+    },
+    {
+     "id": "BT4-060",
+     "count": 2
+    },
+    {
+     "id": "BT2-049",
+     "count": 4
+    },
+    {
+     "id": "BT3-072",
+     "count": 4
+    },
+    {
+     "id": "BT2-066",
+     "count": 1
+    },
+    {
+     "id": "BT3-019",
+     "count": 4
+    },
+    {
+     "id": "BT4-090",
+     "count": 2
+    },
+    {
+     "id": "BT4-091",
+     "count": 1
+    },
+    {
+     "id": "BT3-112",
+     "count": 2
+    },
+    {
+     "id": "BT1-084",
+     "count": 2
+    },
+    {
+     "id": "ST1-16",
+     "count": 4
+    },
+    {
+     "id": "ST2-15",
+     "count": 2
+    },
+    {
+     "id": "ST2-16",
+     "count": 3
+    },
+    {
+     "id": "BT4-106",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "레오몬 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "곤충맨",
+   "date": "2026-12-16",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528653",
+   "note": "제목 '갤평 마스터 등반성공 레오몬'. 덱리스트는 이미지만 있어 미확인",
+   "list": null
+  },
+  {
+   "name": "덱 확인 안 됨",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "한또비",
+   "date": "2026-12-16",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528667",
+   "note": "본문 '드디어 마스터 달성'. 덱 언급 없음, 이미지 미확인",
+   "list": null
+  },
+  {
+   "name": "적알리 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "ㅇㅇ(14.40)",
+   "date": "2026-12-17",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528809",
+   "note": "제목 '적알리로 마스터 찍었어'. 덱리스트는 이미지만 있어 미확인",
+   "list": null
   }
  ]
 }
