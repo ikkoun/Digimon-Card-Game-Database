@@ -35747,6 +35747,289 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528809",
    "note": "제목 '적알리로 마스터 찍었어'. 덱리스트는 이미지만 있어 미확인",
    "list": null
+  },
+  {
+   "name": "디아볼로몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "흑",
+   "rank": "마스터",
+   "author": "エニクス",
+   "date": "2026-12-17",
+   "source": "https://x.com/eniks_digimon/status/2133427661443911863",
+   "note": "Card Nexus 마스터 표기 덱 (12/17)",
+   "list": [
+    {
+     "id": "BT2-006",
+     "count": 4
+    },
+    {
+     "id": "BT2-053",
+     "count": 4
+    },
+    {
+     "id": "BT2-054",
+     "count": 4
+    },
+    {
+     "id": "BT2-055",
+     "count": 4
+    },
+    {
+     "id": "BT2-057",
+     "count": 4
+    },
+    {
+     "id": "BT3-065",
+     "count": 2
+    },
+    {
+     "id": "BT2-059",
+     "count": 4
+    },
+    {
+     "id": "ST5-08",
+     "count": 2
+    },
+    {
+     "id": "BT2-062",
+     "count": 4
+    },
+    {
+     "id": "BD02-06",
+     "count": 2
+    },
+    {
+     "id": "BT2-063",
+     "count": 4
+    },
+    {
+     "id": "P-016",
+     "count": 3
+    },
+    {
+     "id": "BT2-082",
+     "count": 3
+    },
+    {
+     "id": "BT4-096",
+     "count": 2
+    },
+    {
+     "id": "BT3-105",
+     "count": 2
+    },
+    {
+     "id": "BT2-105",
+     "count": 1
+    },
+    {
+     "id": "BT2-106",
+     "count": 1
+    },
+    {
+     "id": "BD02-10",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "인페리얼드라몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청녹",
+   "rank": "마스터",
+   "author": "Hyo",
+   "date": "2026-12-17",
+   "source": "https://x.com/SUPAHJamie/status/2133425723344068930",
+   "note": "Card Nexus 마스터 표기 덱 (12/17), 청녹 구성",
+   "list": [
+    {
+     "id": "BT3-002",
+     "count": 4
+    },
+    {
+     "id": "BT1-003",
+     "count": 1
+    },
+    {
+     "id": "BT1-028",
+     "count": 4
+    },
+    {
+     "id": "BT3-021",
+     "count": 4
+    },
+    {
+     "id": "BT2-021",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BT4-024",
+     "count": 2
+    },
+    {
+     "id": "BT4-025",
+     "count": 3
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-027",
+     "count": 4
+    },
+    {
+     "id": "BT3-055",
+     "count": 4
+    },
+    {
+     "id": "BT4-035",
+     "count": 1
+    },
+    {
+     "id": "BT3-031",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 1
+    },
+    {
+     "id": "BT3-093",
+     "count": 4
+    },
+    {
+     "id": "ST2-13",
+     "count": 4
+    },
+    {
+     "id": "SD02-07",
+     "count": 1
+    },
+    {
+     "id": "ST2-16",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "name": "워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "vicky",
+   "date": "2026-12-16",
+   "source": "https://x.com/vickydizimon/status/2133160411591803192",
+   "note": "Card Nexus 마스터 표기 덱 (12/16)",
+   "list": [
+    {
+     "id": "BT3-003",
+     "count": 4
+    },
+    {
+     "id": "BT4-003",
+     "count": 1
+    },
+    {
+     "id": "BT3-033",
+     "count": 4
+    },
+    {
+     "id": "BT2-034",
+     "count": 2
+    },
+    {
+     "id": "BT1-049",
+     "count": 4
+    },
+    {
+     "id": "BT1-045",
+     "count": 2
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "ST3-09",
+     "count": 2
+    },
+    {
+     "id": "BT3-039",
+     "count": 3
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 2
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT4-104",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "name": "황워그 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "황",
+   "rank": "마스터",
+   "author": "자살백두",
+   "date": "2026-12-17",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528869",
+   "note": "제목 '뉴비 마스터 찍음', 본문: 황워그로 달성. 덱리스트는 이미지만 있어 미확인",
+   "list": null
+  },
+  {
+   "name": "그린 레오몬 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "저주받은하인",
+   "date": "2026-12-17",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=528874",
+   "note": "본문: 그린 레오몬으로 마스터 달성. 덱리스트는 이미지만 있어 미확인",
+   "list": null
   }
  ]
 }
