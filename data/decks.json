@@ -36348,6 +36348,127 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=529613",
    "note": "제목 '마스터 다니까…' 기준(본문 확인, 덱 언급 없음)",
    "list": null
+  },
+  {
+   "name": "황 워그레이몬",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "황",
+   "rank": "마스터",
+   "author": "Nain12119",
+   "date": "2026-12-19",
+   "source": "https://x.com/Nain12119/status/2134173395868950651",
+   "note": "Card Nexus 마스터 표기 덱 (12/19). 목록은 본덱 50+디지타마 5 합산",
+   "list": [
+    {
+     "id": "BT4-003",
+     "count": 3
+    },
+    {
+     "id": "BT3-003",
+     "count": 2
+    },
+    {
+     "id": "BT1-045",
+     "count": 1
+    },
+    {
+     "id": "BT3-033",
+     "count": 2
+    },
+    {
+     "id": "BT1-049",
+     "count": 3
+    },
+    {
+     "id": "ST3-04",
+     "count": 2
+    },
+    {
+     "id": "P-005",
+     "count": 3
+    },
+    {
+     "id": "BT4-038",
+     "count": 2
+    },
+    {
+     "id": "BT4-115",
+     "count": 1
+    },
+    {
+     "id": "ST3-07",
+     "count": 3
+    },
+    {
+     "id": "BT4-042",
+     "count": 4
+    },
+    {
+     "id": "BT3-037",
+     "count": 4
+    },
+    {
+     "id": "BT3-039",
+     "count": 4
+    },
+    {
+     "id": "BD04-02",
+     "count": 1
+    },
+    {
+     "id": "BT4-046",
+     "count": 4
+    },
+    {
+     "id": "BT1-062",
+     "count": 3
+    },
+    {
+     "id": "BT4-048",
+     "count": 4
+    },
+    {
+     "id": "BT4-091",
+     "count": 3
+    },
+    {
+     "id": "BT1-087",
+     "count": 3
+    },
+    {
+     "id": "BT4-104",
+     "count": 2
+    },
+    {
+     "id": "BT2-098",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "녹니즈 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "hRun",
+   "date": "2026-12-20",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=529797",
+   "note": "제목 '마스터 달았다!'. 본문에 다이아까지 녹니즈 덱이라고만 언급, 마스터 달성 덱은 불명(이미지 미확인). 덱리스트 없음",
+   "list": null
+  },
+  {
+   "name": "4코 설녀몬 덱 (덱 명칭 확인 필요)",
+   "archetype": "기타",
+   "archetypeId": 6,
+   "color": "확인 안 됨",
+   "rank": "마스터",
+   "author": "쿠온지",
+   "date": "2026-12-20",
+   "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=529868",
+   "note": "제목 '마스터 막차 탑승성공', 랭크 18전 16승 2패. 본문에 '4코 설녀몬 스캠 같은 덱'이라고만 언급, 덱 이미지 미확인. 덱리스트 없음",
+   "list": null
   }
  ]
 }
