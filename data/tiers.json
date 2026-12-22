@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "masterDecks": 538,
+ "asOf": "2026-12-22",
+ "masterDecks": 543,
  "thresholds": {
   "S": 12,
   "A": 6,
@@ -3207,9 +3207,9 @@
    "archetypeId": 6,
    "archetype": "기타",
    "color": "확인 안 됨",
-   "count": 110,
+   "count": 113,
    "listCount": 8,
-   "latest": "2026-12-20",
+   "latest": "2026-12-22",
    "keyCard": "BT2-039",
    "cards": [
     {
@@ -3364,6 +3364,9 @@
     }
    ],
    "decks": [
+    572,
+    569,
+    570,
     566,
     567,
     562,
@@ -3492,9 +3495,9 @@
    "archetypeId": 4,
    "archetype": "궁컨",
    "color": "확인 안 됨",
-   "count": 18,
+   "count": 19,
    "listCount": 13,
-   "latest": "2026-12-13",
+   "latest": "2026-12-21",
    "keyCard": "BT3-016",
    "cards": [
     {
@@ -3649,6 +3652,7 @@
     }
    ],
    "decks": [
+    568,
     500,
     353,
     331,
@@ -4514,6 +4518,25 @@
    ],
    "decks": [
     291
+   ],
+   "guide": null,
+   "note": null
+  },
+  {
+   "key": "0|확인 안 됨",
+   "tier": "C",
+   "name": "무과금 어그로 (덱 명칭 확인 필요)",
+   "aliases": [],
+   "archetypeId": 0,
+   "archetype": "어그로",
+   "color": "확인 안 됨",
+   "count": 1,
+   "listCount": 0,
+   "latest": "2026-12-22",
+   "keyCard": null,
+   "cards": [],
+   "decks": [
+    571
    ],
    "guide": null,
    "note": null
