@@ -36529,6 +36529,184 @@
    "source": "https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no=530740",
    "note": "제목 '부계 마스터 등반 끝'. 부계정으로 마스터 달성, 본인 덱은 언급 없음(상대 시큐컨만 언급, 이미지 4장 미확인). 덱리스트 없음",
    "list": null
+  },
+  {
+   "name": "유키나몬",
+   "archetype": "미드레인지",
+   "archetypeId": 1,
+   "color": "청",
+   "rank": "마스터",
+   "author": "Pearl",
+   "date": "2026-12-19",
+   "source": "https://x.com/superstarpearl6/status/2134290514971115534",
+   "note": "Card Nexus 마스터 표기 덱 (12/19). 덱 코드 101569620",
+   "list": [
+    {
+     "id": "BT1-003",
+     "count": 4
+    },
+    {
+     "id": "BT1-029",
+     "count": 2
+    },
+    {
+     "id": "BD02-02",
+     "count": 2
+    },
+    {
+     "id": "SD02-02",
+     "count": 4
+    },
+    {
+     "id": "P-004",
+     "count": 4
+    },
+    {
+     "id": "BT4-025",
+     "count": 2
+    },
+    {
+     "id": "ST2-07",
+     "count": 2
+    },
+    {
+     "id": "BT1-037",
+     "count": 4
+    },
+    {
+     "id": "SD02-03",
+     "count": 4
+    },
+    {
+     "id": "BD02-04",
+     "count": 4
+    },
+    {
+     "id": "SD02-04",
+     "count": 3
+    },
+    {
+     "id": "BT3-040",
+     "count": 1
+    },
+    {
+     "id": "BD02-05",
+     "count": 2
+    },
+    {
+     "id": "SD02-05",
+     "count": 4
+    },
+    {
+     "id": "BT1-084",
+     "count": 3
+    },
+    {
+     "id": "BD02-08",
+     "count": 2
+    },
+    {
+     "id": "SD02-06",
+     "count": 2
+    },
+    {
+     "id": "BT3-093",
+     "count": 1
+    },
+    {
+     "id": "ST2-13",
+     "count": 3
+    },
+    {
+     "id": "ST2-16",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "name": "자 컨트롤 (베엘제몬·릴리스몬)",
+   "archetype": "컨트롤",
+   "archetypeId": 2,
+   "color": "자",
+   "rank": "마스터",
+   "author": "チュートン",
+   "date": "2026-12-19",
+   "source": "https://x.com/KentoEria/status/2134478793758966013",
+   "note": "Card Nexus 마스터 표기 덱 (12/19). 리스트 54장(디지타마 4장 포함, 어느 카드인지 페이지에 표시 없음)",
+   "list": [
+    {
+     "id": "BT3-006",
+     "count": 4
+    },
+    {
+     "id": "BT4-115",
+     "count": 2
+    },
+    {
+     "id": "BT4-079",
+     "count": 4
+    },
+    {
+     "id": "BT2-068",
+     "count": 4
+    },
+    {
+     "id": "BT2-070",
+     "count": 4
+    },
+    {
+     "id": "BT3-082",
+     "count": 3
+    },
+    {
+     "id": "BT2-072",
+     "count": 4
+    },
+    {
+     "id": "BT2-074",
+     "count": 2
+    },
+    {
+     "id": "BD02-07",
+     "count": 3
+    },
+    {
+     "id": "BT3-088",
+     "count": 4
+    },
+    {
+     "id": "BT4-087",
+     "count": 2
+    },
+    {
+     "id": "BT3-091",
+     "count": 2
+    },
+    {
+     "id": "BT2-111",
+     "count": 3
+    },
+    {
+     "id": "BT2-083",
+     "count": 2
+    },
+    {
+     "id": "BT2-090",
+     "count": 3
+    },
+    {
+     "id": "BT4-111",
+     "count": 4
+    },
+    {
+     "id": "ST6-15",
+     "count": 2
+    },
+    {
+     "id": "BT4-112",
+     "count": 2
+    }
+   ]
   }
  ]
 }
