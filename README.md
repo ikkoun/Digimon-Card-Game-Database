@@ -10,7 +10,8 @@
 | `index.html`, `assets/` | 검색 웹 페이지 (빌드 없이 그대로 열림) |
 | `data/cards.json` | 카드 409장: 이름(한·일·영), 색, 종류, 레벨, 코스트, DP, 레어도, 수록 팩, 효과(한국어 번역), 링크 |
 | `data/decks.json` | 마스터·다이아 덱: 계열, 색, 랭크, 플레이어, 게시일, 원문 링크, 덱 리스트 |
-| `data/tiers.json` | 마스터 달성 덱을 계열·색으로 묶은 티어(S/A/B/C), 채용률, 운영법 |
+| `data/tiers.json` | 현재 시즌의 마스터 달성 덱을 계열·색으로 묶은 티어(S/A/B/C), 채용률, 운영법 |
+| `data/tiers-s1.json` | 끝난 시즌1의 티어 (시즌이 바뀌면 `tiers-s<번호>.json`으로 남음) |
 | `data/tier-history.json` | 일일 갱신 때 티어가 바뀐 기록 |
 | `data/db/*.jsonl` | 아티팩트 DB 덤프 (일일 갱신이 채움) |
 | `scripts/extract_from_artifact.py` | Claude 아티팩트 「알리시온 마스터 덱 티어」 HTML에서 위 JSON을 다시 뽑는 스크립트 |
@@ -50,5 +51,5 @@ python scripts/extract_from_artifact.py path/to/index.html data --db data/db
 
 - 카드 효과는 일본어 원문(Game8)을 한국어로 옮긴 번역이라 공식 한국어 표기와 다를 수 있어요.
 - 카드 이미지는 Card Nexus에서 불러와요.
-- 덱 정보는 X, 디시인사이드, Card Nexus 등에 공개된 글을 모은 거예요.
+- 덱 정보는 X, 디시인사이드(디지몬 TCG·젬몬 갤러리), Card Nexus 등에 공개된 글을 모은 거예요.
 - 카드 이미지와 명칭의 권리는 각 권리자에게 있어요.

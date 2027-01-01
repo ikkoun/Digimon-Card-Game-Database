@@ -48,6 +48,7 @@
 <main class="wrap" id="app">
   <section id="sec-tier" class="sec">
     <div class="sec-h"><h2>티어표</h2><small id="tier-asof"></small></div>
+    <div class="chips season-chips" role="group" aria-label="시즌"></div>
     <details class="basis">
       <summary>티어를 정한 기준</summary>
       <div id="tier-basis"></div>
@@ -64,6 +65,7 @@
 
   <section id="sec-decks" class="sec" hidden>
     <div class="sec-h"><h2>최신 마스터 덱</h2><small id="deck-count"></small></div>
+    <div class="chips season-chips" role="group" aria-label="시즌"></div>
     <div class="searchbox"><span>⌕</span><input id="dq" type="search" placeholder="덱 이름, 플레이어, 들어간 카드 이름으로 검색" autocomplete="off"></div>
     <div class="chips" id="d-period"></div>
     <div class="chips" id="d-color"></div>
@@ -108,7 +110,7 @@
     <div class="sec-h"><h2>자료·안내</h2></div>
     <div class="agrid">
       <div class="panel"><h3>데이터는 어디서 오나요</h3><ul class="ul">
-        <li>X, 디시인사이드, Card Nexus 등에 공개된 <b>마스터 달성 덱</b>을 모아 둔 Claude 아티팩트 「알리시온 마스터 덱 티어」가 원본이에요.</li>
+        <li>X, 디시인사이드(디지몬 TCG·젬몬 갤러리), Card Nexus 등에 공개된 <b>마스터 달성 덱</b>을 모아 둔 Claude 아티팩트 「알리시온 마스터 덱 티어」가 원본이에요.</li>
         <li>그 아티팩트는 매일 오후 6시에 새 덱과 카드 효과를 보완하고, 이 사이트는 오후 6시 40분에 그 결과를 받아 다시 만들어요.</li>
         <li>카드 효과는 일본어 원문(Game8)을 한국어로 옮긴 번역이라 공식 한국어 표기와 다를 수 있어요.</li>
         <li>운영법은 카드 효과와 리스트 채용 통계로 정리한 분석이에요. 덱 작성자의 설명이 아니에요.</li>
