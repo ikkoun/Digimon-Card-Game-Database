@@ -11,7 +11,7 @@ const TIER_INFO = {S: ['환경 최상위', 'var(--S)'], A: ['상위권', 'var(--
 const EFF_LABELS = ['진화원 효과', '진화시·소멸시', '진화시', '등장시', '어택 종료시', '어택시', '소멸시', '시큐리티', '메인', '내 턴 시작시', '자신의 턴 개시시', '자신의 메인 페이즈 시작시', '자신의 턴 종료시', '자신의 턴', '내 턴', '상대 턴', '상대의 턴', '양 턴', '서로의 턴', '효과'];
 const PAGE = 120, DPAGE = 60;
 
-let CARDS = [], BYID = {}, DECKS = [], TIERS = null, HIST = [], USE = {};
+let CARDS = [], BYID = {}, DECKS = [], TIERS = null, HIST = [], USE = {}, ALL = {};
 const S = {
   tierColor: '',
   dq: '', dperiod: 0, dcolor: new Set(), darch: new Set(), dlist: false, ddia: false, dshown: DPAGE,
@@ -33,6 +33,8 @@ async function load() {
     const get = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
     const [c, d, t, h] = await Promise.all([get('data/cards.json'), get('data/decks.json'), get('data/tiers.json'), get('data/tier-history.json').catch(() => [])]);
     CARDS = c; DECKS = d.decks; TIERS = t; HIST = h;
+    const past = await Promise.all((t.pastSeasons || []).map(s => get(`data/tiers-s${s}.json`)));
+    for (const x of [t, ...past]) ALL[x.season || 1] = x;
   } catch (e) {
     $('#tiers').innerHTML = '<p class="empty">데이터를 불러오지 못했어요. 파일을 직접 열었다면 로컬 서버(python -m http.server)로 열어 주세요.</p>';
     return;
@@ -43,7 +45,7 @@ async function load() {
     d._s = norm([d.name, d.author, d.archetype, colorWord(d.color), d.color, ...(d.list || []).map(x => BYID[x.id]?.name.ko || x.id)].join(' '));
     if (d.list && d.rank === '마스터') for (const x of d.list) USE[x.id] = (USE[x.id] || 0) + 1;
   });
-  TIERS.groups.forEach((g, i) => { g._i = i; });
+  for (const x of Object.values(ALL)) x.groups.forEach((g, i) => { g._i = i; });
   heroStats(); buildTier(); buildDecks(); buildArch(); buildCards(); buildAbout(); bindGlobal();
   route(); window.addEventListener('hashchange', route);
 }
@@ -78,24 +80,45 @@ function basisHtml() {
 }
 
 /* ---------- tier ---------- */
+const seasonOf = x => x.season || 1;
+const isPast = s => s !== Math.max(...Object.keys(ALL).map(Number));
+/* 시즌을 바꾸면 티어표·최신 덱·계열 가이드·머리말을 그 시즌으로 다시 그려요 */
+function setSeason(s) {
+  TIERS = ALL[s]; S._latest = TIERS.asOf; S.tierColor = ''; S.dshown = DPAGE;
+  heroStats(); tierHead(); S._drawTierColors(); renderTier(); renderHist(); renderArch(); renderDecks();
+  document.querySelectorAll('.season-chips .chip').forEach(b => { const on = +b.dataset.season === s; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+}
+function buildSeasons() {
+  const ss = Object.keys(ALL).map(Number).sort((a, b) => b - a);
+  if (ss.length < 2) return;
+  document.querySelectorAll('.season-chips').forEach(el => {
+    el.innerHTML = ss.map(s => `<button type="button" class="chip${s === seasonOf(TIERS) ? ' on' : ''}" data-season="${s}" aria-pressed="${s === seasonOf(TIERS)}">시즌${s}${isPast(s) ? ' (종료)' : ''}</button>`).join('');
+    el.addEventListener('click', e => { const b = e.target.closest('[data-season]'); if (b) setSeason(+b.dataset.season); });
+  });
+}
+const tierCounts = () => { const n = {}; for (const g of TIERS.groups) for (const ch of new Set(g.color)) if (BY_KO[ch]) n[ch] = (n[ch] || 0) + 1; return n; };
+function tierHead() {
+  $('#tier-asof').textContent = `시즌${seasonOf(TIERS)} · ${TIERS.asOf || ''} 게시분까지 · 마스터 달성 ${TIERS.masterDecks}건`;
+}
 function buildTier() {
-  $('#tier-asof').textContent = `${TIERS.asOf || ''} 게시분까지 · 마스터 달성 ${TIERS.masterDecks}건`;
+  buildSeasons();
+  tierHead();
   $('#tier-basis').innerHTML = basisHtml();
-  const counts = {};
-  for (const g of TIERS.groups) for (const ch of new Set(g.color)) if (BY_KO[ch]) counts[ch] = (counts[ch] || 0) + 1;
-  chipRow($('#tier-colors'), () => [{v: '', html: `전체 <span class="n">${TIERS.groups.length}</span>`},
-    ...COLORS.slice(0, 6).filter(c => counts[c[1]]).map(c => ({v: c[1], html: `${dot(c[3])}${c[2]} <span class="n">${counts[c[1]]}</span>`}))],
+  S._drawTierColors = chipRow($('#tier-colors'), () => [{v: '', html: `전체 <span class="n">${TIERS.groups.length}</span>`},
+    ...COLORS.slice(0, 6).filter(c => tierCounts()[c[1]]).map(c => ({v: c[1], html: `${dot(c[3])}${c[2]} <span class="n">${tierCounts()[c[1]]}</span>`}))],
   v => S.tierColor === v, v => { S.tierColor = v; renderTier(); });
   $('#tiers').addEventListener('click', e => { const t = e.target.closest('[data-g]'); if (t) openGroup(+t.dataset.g); });
+  $('#hist').addEventListener('click', e => { const a = e.target.closest('[data-g]'); if (a) { e.preventDefault(); openGroup(+a.dataset.g); } });
   renderTier(); renderHist();
 }
+const hist = () => HIST.filter(h => seasonOf(h) === seasonOf(TIERS));
 function groupDesc(g) {
   if (g.note) return g.note.replace(/^Game8 티어표 기준:\s*/, '');
   if (g.guide?.deck) return g.guide.deck;
   return TIERS.archetypes[g.archetypeId]?.desc || '';
 }
 function tileHtml(g) {
-  const last = HIST[HIST.length - 1];
+  const last = hist().at(-1);
   const change = last && !last.start ? last.changes.find(c => c.key === g.key) : null;
   const badge = !change ? '' : !change.from ? 'NEW' : 'SABC'.indexOf(change.to) < 'SABC'.indexOf(change.from) ? '▲ 상승' : '▼ 하락';
   const img = g.keyCard && BYID[g.keyCard] ? `<img loading="lazy" alt="" src="${esc(BYID[g.keyCard].links.image)}" onerror="this.remove()">` : '';
@@ -117,9 +140,9 @@ function renderTier() {
   }).join('') || '<p class="empty">이 색이 들어간 덱이 없어요.</p>';
 }
 function renderHist() {
-  if (!HIST.length) { $('#hist').innerHTML = '<p class="small">아직 기록이 없어요.</p>'; return; }
+  if (!hist().length) { $('#hist').innerHTML = '<p class="small">아직 기록이 없어요.</p>'; return; }
   const byKey = Object.fromEntries(TIERS.groups.map(g => [g.key, g]));
-  $('#hist').innerHTML = HIST.slice().reverse().map(day => {
+  $('#hist').innerHTML = hist().reverse().map(day => {
     const items = day.changes.map(c => {
       const g = byKey[c.key];
       const name = `${koDots(c.color)}${g ? `<a href="#tier" data-g="${g._i}">${esc(c.name)}</a>` : esc(c.name)}`;
@@ -131,7 +154,6 @@ function renderHist() {
     if (day.start) items.push(`<span>기록 시작 (덱 묶음 ${day.start}개)</span>`);
     return `<div class="hist-day"><time>${esc(day.date)}</time><div class="hist-ch">${items.join('')}</div></div>`;
   }).join('');
-  $('#hist').addEventListener('click', e => { const a = e.target.closest('[data-g]'); if (a) { e.preventDefault(); openGroup(+a.dataset.g); } });
 }
 
 /* ---------- sheet ---------- */
@@ -153,7 +175,7 @@ function openGroup(i) {
   const secs = [];
   secs.push(`<div class="panel" id="gs-guide"><h3>운영 방향</h3><p style="margin:0 0 6px"><span class="tag">${esc(g.archetype)}</span> ${esc(TIERS.archetypes[g.archetypeId]?.desc || '')}</p>` +
     (g.note ? `<p style="margin:6px 0 0">${esc(g.note)}</p>` : '') +
-    (g.guide ? `${opsHtml(g.guide)}<p class="small" style="margin-top:10px">카드 효과와 리스트 채용 통계로 정리한 분석이에요. 덱 작성자의 설명이 아니에요.</p>` : '<p class="note" style="margin-top:10px">이 묶음은 보고가 적어 운영법을 따로 쓰지 않았어요.</p>') + '</div>');
+    (g.guide ? `${opsHtml(g.guide)}<p class="small" style="margin-top:10px">카드 효과와 리스트 채용 통계로 정리한 분석이에요. 덱 작성자의 설명이 아니에요.</p>` : '<p class="note" style="margin-top:10px">' + (seasonOf(TIERS) === 1 ? '이 묶음은 보고가 적어 운영법을 따로 쓰지 않았어요.' : `시즌${seasonOf(TIERS)} 운영법은 아직 정리하지 않았어요.`) + '</p>') + '</div>');
   if (g.cards.length) secs.push(`<div class="panel" id="gs-cards"><h3>채용률 높은 카드 <span class="small">덱 리스트 ${g.listCount}개 기준 · 왼쪽 위 채용률, 오른쪽 아래 평균 매수</span></h3>
     <div class="rgrid">${g.cards.slice(0, 24).map(c => cardFace(c.id, {pc: Math.round(c.rate * 100) + '%', n: c.avg.toFixed(1).replace(/\.0$/, '')})).join('')}</div></div>`);
   if (recipe) secs.push(`<div class="panel" id="gs-recipe"><h3>대표 레시피 <span class="small">${esc(recipe.author || '')} · ${fmtDate(recipe.date)} · ${recipe.list.reduce((s, x) => s + x.count, 0)}장</span></h3>
@@ -169,10 +191,11 @@ function openGroup(i) {
 }
 function openDeck(i) {
   const d = DECKS[i]; if (!d) return;
+  if (ALL[seasonOf(d)] && seasonOf(d) !== seasonOf(TIERS)) setSeason(seasonOf(d)); // 카드 시트에서 다른 시즌 덱을 열 때
   const g = TIERS.groups.find(x => x.decks.includes(i));
   const total = d.list ? d.list.reduce((s, x) => s + x.count, 0) : 0;
   openSheet(`<div class="sheet-h"><div><h2>${koDots(d.color)}${esc(d.name)} ${g ? tbadge(g.tier) : ''}</h2>
-    <div class="sub">${esc(d.author || '')} · ${fmtDate(d.date)} · ${esc(d.archetype || '')} · ${esc(d.rank || '')}${d.list ? ` · ${total}장` : ''}</div></div>
+    <div class="sub">${esc(d.author || '')} · ${fmtDate(d.date)} · ${esc(d.archetype || '')} · ${esc(d.rank || '')} · 시즌${seasonOf(d)}${d.list ? ` · ${total}장` : ''}</div></div>
     <button type="button" class="xbtn" data-close aria-label="닫기">×</button></div>
     <div class="sheet-b">${d.note ? `<p class="note">${esc(d.note)}</p>` : ''}
     <div class="panel"><h3>덱 리스트</h3>${d.list ? `<div class="rgrid">${d.list.map(x => cardFace(x.id, {n: x.count})).join('')}</div>` : '<p class="small">공개된 덱 리스트를 확인하지 못했어요. 원문에서 확인해 주세요.</p>'}</div>
@@ -228,7 +251,7 @@ function buildDecks() {
 function renderDecks() {
   const since = S.dperiod && S._latest ? new Date(Date.parse(S._latest) - (S.dperiod - 1) * 864e5).toISOString().slice(0, 10) : '';
   const r = DECKS.filter(d =>
-    (S.ddia || d.rank === '마스터') && (!S.dq || d._s.includes(S.dq)) && (!since || (d.date && d.date >= since)) &&
+    seasonOf(d) === seasonOf(TIERS) && (S.ddia || d.rank === '마스터') && (!S.dq || d._s.includes(S.dq)) && (!since || (d.date && d.date >= since)) &&
     (!S.dcolor.size || [...S.dcolor].every(ch => (d.color || '').includes(ch))) &&
     (!S.darch.size || S.darch.has(d.archetype)) && (!S.dlist || d.list)
   ).sort((a, b) => (b.date || '').localeCompare(a.date || '') || b._i - a._i);
@@ -243,13 +266,16 @@ function renderDecks() {
 }
 
 /* ---------- archetypes ---------- */
-function buildArch() {
+function renderArch() {
   $('#arch-list').innerHTML = TIERS.archetypes.map((a, i) => {
     const gs = TIERS.groups.filter(g => g.archetypeId === i);
     const n = gs.reduce((s, g) => s + g.count, 0);
     return `<div class="panel acard"><h3>${esc(a.name)} <small>${n}건</small></h3><p>${esc(a.desc)}</p>
       <div class="alinks">${gs.slice(0, 10).map(g => `<button type="button" data-g="${g._i}">${koDots(g.color)}${esc(g.name)} ${tbadge(g.tier)}</button>`).join('')}</div></div>`;
   }).join('');
+}
+function buildArch() {
+  renderArch();
   $('#arch-list').addEventListener('click', e => { const b = e.target.closest('[data-g]'); if (b) openGroup(+b.dataset.g); });
 }
 

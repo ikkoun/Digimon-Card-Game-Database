@@ -45,6 +45,8 @@ def src_url(s):
         return f"https://x.com/{user}/status/{sid}"
     if t == "DC":
         return f"https://gall.dcinside.com/mgallery/board/view/?id=digimontcg&no={v}"
+    if t == "JM":  # 디시인사이드 젬몬 마이너 갤러리
+        return f"https://gall.dcinside.com/mgallery/board/view/?id=futre&no={v}"
     if t == "CN":
         return f"https://cardnexus.app/ja/digimon/decks/{v}"
     if t == "WEB" and v.startswith("https://"):
@@ -65,12 +67,12 @@ def id_rank(cid):
     return (int(m.group(2)) if m.group(1) == "BT" and m.group(2) else 0) * 1000 + int(m.group(3))
 
 
-def build_tiers(decks, raw, arch, arch_desc, guides, notes):
+def build_tiers(decks, raw, arch, arch_desc, guides, notes, season=1):
     """마스터 달성 덱을 계열·색으로 묶어 티어를 매긴다 (아티팩트 티어표와 같은 규칙)."""
     other = len(arch) - 1
     groups = {}
     for i, d in enumerate(decks):
-        if d["rank"] != "마스터":
+        if d["rank"] != "마스터" or d["season"] != season:
             continue
         a = d["archetypeId"]
         color = d["color"] or "확인 안 됨"
@@ -120,10 +122,11 @@ def build_tiers(decks, raw, arch, arch_desc, guides, notes):
             "note": notes.get(g["key"]) or notes.get(f"{a}|*"),
         })
     out.sort(key=lambda g: (TIER_NAMES.index(g["tier"]), -g["count"], g["key"]))
-    all_dates = [d["date"] for d in decks if d["date"]]
+    all_dates = [d["date"] for d in decks if d["date"] and d["season"] == season]
     return {
+        "season": season,
         "asOf": max(all_dates) if all_dates else None,
-        "masterDecks": sum(1 for d in decks if d["rank"] == "마스터"),
+        "masterDecks": sum(1 for d in decks if d["rank"] == "마스터" and d["season"] == season),
         "thresholds": {"S": TIER_TH[0], "A": TIER_TH[1], "B": TIER_TH[2]},
         "archetypes": [{"name": n, "desc": d} for n, d in zip(arch, arch_desc)],
         "groups": out,
@@ -141,7 +144,13 @@ def update_history(out, tiers):
             history.append({"date": today, "start": len(tiers["groups"]), "changes": []})
             hist_path.write_text(json.dumps(history, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         return
-    prev = {g["key"]: g for g in json.loads(prev_path.read_text(encoding="utf-8")).get("groups", [])}
+    prev_data = json.loads(prev_path.read_text(encoding="utf-8"))
+    if prev_data.get("season", 1) != tiers["season"]:
+        # 새 시즌은 지난 시즌과 비교하지 않고 새로 기록을 시작한다
+        history.append({"date": today, "season": tiers["season"], "start": len(tiers["groups"]), "changes": []})
+        hist_path.write_text(json.dumps(history, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        return
+    prev = {g["key"]: g for g in prev_data.get("groups", [])}
     changes = []
     for g in tiers["groups"]:
         p = prev.get(g["key"])
@@ -155,10 +164,10 @@ def update_history(out, tiers):
             changes.append({"key": k, "name": p["name"], "color": p["color"], "from": p["tier"], "to": None})
     if not changes:
         return
-    if history and history[-1]["date"] == today:
+    if history and history[-1]["date"] == today and history[-1].get("season", 1) == tiers["season"] and not history[-1].get("start"):
         history[-1]["changes"].extend(changes)
     else:
-        history.append({"date": today, "changes": changes})
+        history.append({"date": today, "season": tiers["season"], "changes": changes})
     hist_path.write_text(json.dumps(history, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
@@ -231,19 +240,20 @@ def main():
             },
         })
 
-    def deck(a, name, author, src, color, note, rank, lst, date=None):
+    def deck(a, name, author, src, color, note, rank, lst, date=None, season=1):
         return {
             "name": name,
             "archetype": arch[a] if isinstance(a, int) and 0 <= a < len(arch) else None,
             "archetypeId": a if isinstance(a, int) and 0 <= a < len(arch) else len(arch) - 1,
             "color": color,
             "rank": rank,
+            "season": season,
             "author": author,
             "date": date or dates.get(src) or x_date(src),
             "source": src_url(src),
             "note": note or None,
             "list": [{"id": i, "count": n} for i, n in lst] if lst else None,
-            "_key": (src, author),
+            "_key": (src, author, season),
         }
 
     decks = []
@@ -254,7 +264,8 @@ def main():
     for d in sorted(db_decks.values(), key=lambda d: d.get("addedAt") or ""):
         lst = [(x["id"], x["n"]) for x in d.get("list") or []]
         new = deck(d.get("a"), d.get("deck"), d.get("author"), d.get("src", ""), d.get("color"), d.get("note"),
-                   d.get("rank"), lst, d.get("date") or (d.get("addedAt") or "")[:10] or None)
+                   d.get("rank"), lst, d.get("date") or (d.get("addedAt") or "")[:10] or None,
+                   d.get("season") or 1)
         key = new["_key"]
         if key in index:
             old = decks[index[key]]
@@ -276,7 +287,15 @@ def main():
         notes = read_const(html, "G8")
     except Exception:
         notes = {}
-    tiers = build_tiers(decks, raw, arch, arch_desc, guides, notes)
+    # 시즌마다 따로 집계한다. tiers.json 은 현재(가장 최근) 시즌, 지난 시즌은 tiers-s<번호>.json
+    seasons = sorted({d["season"] for d in decks})
+    for s in seasons[:-1]:
+        # 운영법과 Game8 설명은 시즌1 환경 기준이라 시즌1에만 붙인다
+        past = build_tiers(decks, raw, arch, arch_desc, guides if s == 1 else {}, notes if s == 1 else {}, s)
+        (out / f"tiers-s{s}.json").write_text(json.dumps(past, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    cur = seasons[-1]
+    tiers = build_tiers(decks, raw, arch, arch_desc, guides if cur == 1 else {}, notes if cur == 1 else {}, cur)
+    tiers["pastSeasons"] = seasons[:-1][::-1]
     update_history(out, tiers)
 
     out.mkdir(parents=True, exist_ok=True)
@@ -286,7 +305,7 @@ def main():
         "decks": decks,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / "tiers.json").write_text(json.dumps(tiers, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"tiers: {len(tiers['groups'])} groups (as of {tiers['asOf']})")
+    print(f"tiers: season {cur}, {len(tiers['groups'])} groups, {tiers['masterDecks']} master decks (as of {tiers['asOf']})")
     print(f"cards: {len(cards)} (with effect: {sum(1 for c in cards if c['effect'])}), "
           f"decks: {len(decks)} (with list: {sum(1 for d in decks if d['list'])}), "
           f"db: {len(db_cards)} cards / {len(db_decks)} decks")
